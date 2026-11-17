@@ -1,26 +1,27 @@
 # Release-Gate — Post-Release (MARKETING-02 + DESIGN-02)
 
 **Stand:** 17. November 2026
-**Status:** **PRODUCTION 6c960c4 / GSC-01 LIVE / GSC-02 LOKAL VORBEREITET**
+**Status:** **PRODUCTION 8dc8e13 / GSC-01 + GSC-02 LIVE & VERIFIED**
 **Restrisiken:** Externe Plattform-Previews, Soft-404, CSP, DPA/KI-Training, Bildrechte-Dritte.
 
 ## 1. Git und CI
 
-- `origin/main` / Produktion: `6c960c4` (GSC-01-Release).
-- MARKETING-02, DESIGN-02 und die Google-Verifizierungsdatei sind live und
+- `origin/main` / Produktion: `8dc8e13` (GSC-02-Release).
+- MARKETING-02, DESIGN-02 und beide Google-Verifizierungsdateien sind live und
   produktiv geprüft.
-- Fast-Forward `304a6e3..6c960c4`, keine History-Rewrites, kein Force-Push.
-- CI: Release-Lauf `43948954612` **success**.
+- Fast-Forward `6c960c4..8dc8e13`, keine History-Rewrites, kein Force-Push.
+- CI: Release-Lauf `44063381407` **success**.
 - Lokal: 39 Unit-Tests, 192 E2E / 6 Skips, Build PASS.
 - Release-Reports: `docs/reports/12-01-...`, `docs/reports/14-01-...`.
 
 ## 2. Production
 
-- Deployment `dpl_GZ817a2xBBxLkV6nkjSRi88M5bZY`, Commit `6c960c4`, READY.
+- Deployment `dpl_Er3ta4iZDbG1aFs4qdoHFza861u1`, Commit `8dc8e13`, READY.
 - Domain `https://mays-reportage.vercel.app` liefert die neue Version.
-- GSC-Verifizierungsdatei: `https://mays-reportage.vercel.app/google426c8ebaa607666d.html`,
-  HTTP 200, `text/html`, 53 Bytes, SHA-256
-  `4ddd9841d3de4229eeb61181ee9cca0004bb2311675abaeb11f4e9595d268691`.
+- GSC-01: `https://mays-reportage.vercel.app/google426c8ebaa607666d.html`,
+  HTTP 200, 53 Bytes, SHA-256 `4ddd9841...d268691`.
+- GSC-02: `https://mays-reportage.vercel.app/googlea37c2005c0abca88.html`,
+  HTTP 200, 53 Bytes, SHA-256 `36f65e04...5e99`.
 - Alle öffentlichen Routen 200: `/`, `/reportagen`, Reportage, `/impressum`,
   `/datenschutz`, `/bildnachweis`; `robots.txt` und `sitemap.xml` 200 (7 URLs).
 - Statische HTML-Metadaten für 7 Routen ohne JavaScript geprüft: 0 Fehler über
@@ -62,10 +63,9 @@ Vollständig: `docs/SEO-AUDIT-MARKETING-01.md`.
 - **Offen:** unbekannte Slugs liefern HTTP 200 (Soft-404) mit JS-`noindex`.
 - **Live:** GSC-01-Verifizierungsdatei ist unter
   `https://mays-reportage.vercel.app/google426c8ebaa607666d.html` ausgeliefert.
-- **Vorbereitet:** GSC-02-Datei `googlea37c2005c0abca88.html` liegt unter
-  `public/`; Deploy und Search-Console-Bestätigung stehen aus.
-- **Offen:** Bestätigung der Property in der Google Search Console, Sitemap-
-  Einreichung und URL-Prüfung.
+- **Live:** GSC-02-Datei `googlea37c2005c0abca88.html` ist ausgeliefert.
+- **Offen:** Bestätigung der neuen Property in der Google Search Console,
+  Sitemap-Einreichung und URL-Prüfung.
 - **Offen:** CSP.
 
 ## 6. Entscheidungen / nächste Schritte

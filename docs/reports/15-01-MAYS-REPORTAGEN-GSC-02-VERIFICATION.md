@@ -2,9 +2,10 @@
 
 ## 1. Status
 
-**GREEN LOKAL — ZWEITE VERIFIZIERUNGSDATEI VORBEREITET / DEPLOYMENT AUSSTEHEND.**
+**GREEN LIVE — ZWEITE VERIFIZIERUNGSDATEI AUSGELIEFERT UND PRODUKTIV GEPRÜFT.**
 
-Kein Push, kein Deployment und keine Google-Verifikation in diesem Schritt.
+Die Datei ist seit 17.11.2026 auf der Produktionsdomain verfügbar. Die
+Search-Console-Bestätigung ist noch nicht erfolgt und wird nicht behauptet.
 
 ## 2. Audit-Zeitpunkt
 
@@ -154,3 +155,32 @@ Keine Cloud-Infrastruktur geändert.
 Lokal ist alles für die Betreiberfreigabe vorbereitet. Nächster Schritt ist die
 ausdrückliche Freigabe für Push und Deployment; danach Datei-Smoke-Test und
 Search-Console-Verifikation. Production bleibt bis dahin auf `6c960c4`.
+
+
+## 17. Production-Release-Nachtrag (17.11.2026)
+
+- Push: `6c960c4..8dc8e13 main -> main` als Fast-Forward.
+- CI-Run `44063381407`: **success** (5m13s).
+- Vercel-Deployment `dpl_Er3ta4iZDbG1aFs4qdoHFza861u1`: **READY**.
+- Deployment-Commit: `8dc8e13`.
+- Alias: `https://mays-reportage.vercel.app`.
+- Beide Verifizierungsdateien produktiv geprüft:
+
+| Datei | Status | Typ | Bytes | SHA-256 |
+| --- | ---: | --- | ---: | --- |
+| `google426c8ebaa607666d.html` | 200 | `text/html; charset=utf-8` | 53 | `4ddd9841d3de4229eeb61181ee9cca0004bb2311675abaeb11f4e9595d268691` |
+| `googlea37c2005c0abca88.html` | 200 | `text/html; charset=utf-8` | 53 | `36f65e045c42254850b0170a827dc7b25a970597f80a6fe3bcd17f88ef775e99` |
+
+- Beide Responses enthalten den jeweiligen Originalinhalt und **kein** `<title>`
+  der SPA.
+- Sieben öffentliche Routen: alle HTTP 200; Titel und Canonicals unverändert.
+- `sitemap.xml`: 200, 7 URLs; `robots.txt`: 200, unverändert.
+- Startseite und Phagen-Reportage: keine Konsolen-/Seitenfehler.
+- Keine Google-Verifikation durchgeführt; keine Indexierung behauptet.
+- Dokumentation wird nur lokal committed; kein weiterer Push/Deploy.
+
+### Offene Schritte
+
+1. Betreiberin bestätigt die neue Property in der Google Search Console.
+2. Sitemap einreichen.
+3. Startseite und Phagen-Reportage per URL-Prüftool kontrollieren.

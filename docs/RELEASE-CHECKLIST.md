@@ -1,6 +1,6 @@
 # Release-Checkliste — Mays-Reportagen
 
-Stand: 17. November 2026. **PRODUCTION 6c960c4 VERIFIED / GSC-02 VORBEREITET.**
+Stand: 17. November 2026. **PRODUCTION 8dc8e13 VERIFIED / GSC-01 + GSC-02 LIVE.**
 Details: `docs/RELEASE-GATE.md`, `docs/SEO-AUDIT-MARKETING-01.md`.
 
 ## 1. Vercel
@@ -8,7 +8,7 @@ Details: `docs/RELEASE-GATE.md`, `docs/SEO-AUDIT-MARKETING-01.md`.
 - [x] Plan Hobby, Projekt `mays-reportage`, Production-Branch `main`.
 - [x] Nicht-kommerzielle Nutzung von der Betreiberin bestätigt.
 - [x] Auto-Deployment nach `main` verifiziert.
-- [x] Produktionsdeployment `dpl_GZ817a2xBBxLkV6nkjSRi88M5bZY` / `6c960c4` READY; Domain verifiziert.
+- [x] Produktionsdeployment `dpl_Er3ta4iZDbG1aFs4qdoHFza861u1` / `8dc8e13` READY; Domain verifiziert.
 - [x] Runtime-Logs Hobby (1 h), Region `iad1`, Edge-Auslieferung dokumentiert.
 - [ ] KI-Modelltraining durch Betreiberin prüfen.
 - [ ] DPA-Status für Hobby klären (Enterprise/Pro-DPA).
@@ -56,7 +56,7 @@ Details: `docs/RELEASE-GATE.md`, `docs/SEO-AUDIT-MARKETING-01.md`.
 - [x] Lighthouse mobil 100/100/100/100; axe 0.
 - [ ] Search Console verifizieren, Sitemap einreichen.
 - [x] GSC-01-Verifizierungsdatei bytegenau eingebunden und live ausgeliefert.
-- [x] GSC-02-Verifizierungsdatei bytegenau eingebunden; Deploy ausstehend.
+- [x] GSC-02-Verifizierungsdatei bytegenau eingebunden und live ausgeliefert.
 - [ ] Search-Console-Property bestätigen, Sitemap einreichen, URL-Prüfung.
 - [x] Statische Social-/No-JS-Metadaten für 7 Routen; Live-Test 0 Fehler.
 - [ ] Soft-404-Entscheidung.
