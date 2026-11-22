@@ -236,5 +236,23 @@ test.describe('German/English internationalization', () => {
     await page.locator('#faktencheck').evaluate((element) => element.scrollIntoView({ block: 'start' }));
     await page.locator('.site-header.is-scrolled').waitFor();
     await page.screenshot({ path: `${SHOT_DIR}/faktencheck-en-1440.png` });
+
+    await page.goto('/en');
+    await page.locator('.site-footer').scrollIntoViewIfNeeded();
+    await page.locator('.site-header.is-scrolled').waitFor();
+    await page.screenshot({ path: `${SHOT_DIR}/footer-en-1440.png` });
+
+    await page.goto('/en/reportages/bacteriophages');
+    await page.locator('#biologie').evaluate((element) => element.scrollIntoView({ block: 'start' }));
+    await page.getByRole('button', { name: 'Terms explained' }).click();
+    await expect(page.getByRole('dialog')).toBeVisible();
+    await page.screenshot({ path: `${SHOT_DIR}/phage-dialog-en-1440.png` });
+
+    await page.setViewportSize({ width: 390, height: 900 });
+    await page.goto('/en');
+    await page.getByRole('button', { name: 'Open menu' }).click();
+    await expect(page.getByRole('navigation', { name: 'Mobile navigation' })).toBeVisible();
+    await page.waitForTimeout(400);
+    await page.screenshot({ path: `${SHOT_DIR}/mobile-menu-en-390.png` });
   });
 });

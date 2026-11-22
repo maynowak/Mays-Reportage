@@ -1,0 +1,17 @@
+PASS / lang=de og=de_DE jsonld=WebSite
+PASS /reportagen lang=de og=de_DE jsonld=CollectionPage
+PASS /reportagen/bakteriophagen lang=de og=de_DE jsonld=NewsArticle
+PASS /ueber-uns lang=de og=de_DE jsonld=WebPage
+PASS /impressum lang=de og=de_DE jsonld=WebPage
+PASS /datenschutz lang=de og=de_DE jsonld=WebPage
+PASS /bildnachweis lang=de og=de_DE jsonld=WebPage
+PASS /en lang=en og=en_US jsonld=WebSite
+PASS /en/reportages lang=en og=en_US jsonld=CollectionPage
+PASS /en/reportages/bacteriophages lang=en og=en_US jsonld=NewsArticle
+PASS /en/about lang=en og=en_US jsonld=WebPage
+PASS /en/imprint lang=en og=en_US jsonld=WebPage
+PASS /en/privacy lang=en og=en_US jsonld=WebPage
+PASS /en/image-credits lang=en og=en_US jsonld=WebPage
+Publication HTML files in dist: 14
+
+RESULT: PASS (0 failures)
