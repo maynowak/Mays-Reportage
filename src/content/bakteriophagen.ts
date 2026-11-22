@@ -69,7 +69,7 @@ export const phagenSources: Source[] = [
   {
     id: 'S11',
     label: 'Bundestag, Wissenschaftliche Dienste – Rechtliche Grundlagen der Phagentherapie (Sachstand, Januar 2025)',
-    labelEn: 'Bundestag, Research Services – legal basis of phage therapy (status report, January 2025)',
+    labelEn: 'Bundestag, Research Services – “Rechtliche Grundlagen der Phagentherapie” (status report, January 2025)',
     url: 'https://www.bundestag.de/resource/blob/1038326/WD-8-086-24-pdf.pdf',
   },
   {
@@ -87,7 +87,7 @@ export const phagenSources: Source[] = [
   {
     id: 'S14',
     label: 'Willy & Bröcker, Bundesgesundheitsblatt 2025 – Phagentherapie in Deutschland, Update 2025',
-    labelEn: 'Willy & Bröcker, Bundesgesundheitsblatt 2025 – phage therapy in Germany, update 2025',
+    labelEn: 'Willy & Bröcker, Bundesgesundheitsblatt 2025 – “Phagentherapie in Deutschland, Update 2025”',
     url: 'https://link.springer.com/article/10.1007/s00103-025-04063-z',
   },
 ];
@@ -393,7 +393,7 @@ export const phagenEnContent: ReportageContent = {
           kind: 'callout',
           tone: 'fact',
           title: 'The pond-water trail: concretely documented',
-          text: 'In the Deutschlandfunk reportage “Die Wiederentdeckung” (23 Dec 2018), microbiologist Christine Rohde and a reporter collect pond water on an institute site to isolate new phages. She says: “Wir schöpfen jetzt mal einen Liter Teichwasser!”',
+          text: 'In the Deutschlandfunk reportage “Die Wiederentdeckung” (23 Dec 2018), microbiologist Christine Rohde and a reporter collect pond water on an institute site to isolate new phages. She says in German: “Wir schöpfen jetzt mal einen Liter Teichwasser!” – in English: “Let’s scoop a litre of pond water now!”',
           source: 'S1',
         },
         {

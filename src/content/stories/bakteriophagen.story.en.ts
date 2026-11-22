@@ -26,7 +26,7 @@ export const phagenStoryEn: Story = {
       ],
       pullquote: {
         text: 'Humankind’s victory over bacteria does not last.',
-        attribution: 'Deutschlandfunk, 23 Dec 2018 · Source S1',
+        attribution: 'Deutschlandfunk, 23 Dec 2018 · Source S1 · translated from German',
       },
     },
     {
@@ -400,7 +400,7 @@ export const phagenStoryEn: Story = {
           id: 'fact-approved',
           question: 'Is phage therapy generally approved?',
           answer:
-            'No. In the EU it is not an approved standard procedure. Treatments take place as individual compassionate use or within research; the EMA is consulting on quality requirements, and a consensus guideline was published in 2026.',
+            'No. In the EU it is not an approved standard procedure. Treatments take place as individual compassionate use or within research; the EMA consulted on quality requirements, and a consensus guideline was published in 2026.',
           sourceIds: ['S4', 'S5', 'S8', 'S9'],
         },
         {

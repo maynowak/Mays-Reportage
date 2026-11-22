@@ -82,6 +82,11 @@ describe('localized reportage registry', () => {
       expect(source.url).toMatch(/^https:\/\//);
       expect(source.labelEn.length).toBeGreaterThan(10);
     });
+
+    const s11 = de.sources.find((source) => source.id === 'S11');
+    const s14 = de.sources.find((source) => source.id === 'S14');
+    expect(s11?.labelEn).toContain('Rechtliche Grundlagen der Phagentherapie');
+    expect(s14?.labelEn).toContain('Phagentherapie in Deutschland, Update 2025');
   });
 
   it('provides localized upcoming teasers without published links', () => {
@@ -109,6 +114,15 @@ describe('localized reportage registry', () => {
         expect(section.blocks.length).toBeGreaterThan(0);
       });
     }
+  });
+
+  it('marks translated quotations in the English story', async () => {
+    const { phagenStoryEn } = await import('./stories/bakteriophagen.story.en');
+    const intro = phagenStoryEn.chapters[0];
+    expect(intro.kind).toBe('intro');
+    expect(intro.kind === 'intro' ? intro.pullquote?.attribution : '').toContain(
+      'translated from German',
+    );
   });
 
   it('keeps the scientific caveat for 77.2 % and 61.3 % in English', () => {
