@@ -1,0 +1,30 @@
+npm notice run mays-reportagen@0.1.0 verify
+npm notice run npm run lint && npm run typecheck && npm run test && npm run build
+npm notice run mays-reportagen@0.1.0 lint
+npm notice run eslint .
+npm notice run mays-reportagen@0.1.0 typecheck
+npm notice run tsc --noEmit
+npm notice run mays-reportagen@0.1.0 test
+npm notice run vitest run
+
+ RUN  v5.1.0 /home/dci-student/projects/Mays-Reportage
+
+
+ Test Files  8 passed (8)
+      Tests  53 passed (53)
+   Start at  18:02:11
+   Duration  6.71s (environment 52%, tests 28%, setup 10%, import 5%, transform 5%, worker 1%)
+
+npm notice run mays-reportagen@0.1.0 build
+npm notice run tsc --noEmit && vite build && node scripts/generate-static-pages.mjs
+vite v8.3.8 building client environment for production...
+transforming...
+✓ 91 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   2.48 kB │ gzip:   0.84 kB
+dist/assets/index-CshNn8H2.css   72.51 kB │ gzip:  14.21 kB
+dist/assets/index-CbKFOCdQ.js   431.00 kB │ gzip: 131.55 kB
+
+✓ built in 338ms
+Statische Metadaten geschrieben: 14 Routen (7 DE, 7 EN).

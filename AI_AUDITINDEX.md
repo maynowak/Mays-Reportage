@@ -23,3 +23,9 @@ Last updated: 2026-11-22
 | GSC-01 | [14-01-MAYS-REPORTAGEN-GSC-01-VERIFICATION.md](docs/reports/14-01-MAYS-REPORTAGEN-GSC-01-VERIFICATION.md) | GREEN live — Verifizierungsdatei produktiv geprüft; Search-Console-Bestätigung ausstehend |
 | GSC-02 | [15-01-MAYS-REPORTAGEN-GSC-02-VERIFICATION.md](docs/reports/15-01-MAYS-REPORTAGEN-GSC-02-VERIFICATION.md) | GREEN live — zweite Verifizierungsdatei produktiv geprüft; Search-Console-Bestätigung ausstehend |
 | MAYS-REPORTAGEN-I18N-01 | [16-01-MAYS-REPORTAGEN-I18N-01-EXECUTION_LOG.md](docs/reports/16-01-MAYS-REPORTAGEN-I18N-01-EXECUTION_LOG.md) | LOCAL VERIFIED — DE/EN lokal grün, 14 URLs; WebKit-Host-Dependency, Rechtsreview/Deployment offen |
+| MAYS-REPORTAGEN-I18N-02 | [17-01-MAYS-REPORTAGEN-I18N-02-FINAL-QUALITY-GATE.md](docs/reports/17-01-MAYS-REPORTAGEN-I18N-02-FINAL-QUALITY-GATE.md) | READY WITH DOCUMENTED EXCEPTIONS — 53 Unit-Tests, 277/8 E2E inkl. WebKit, 14/14 SEO; Rechtsreview/Deployment offen |
+
+I18N-02 workstream reports:
+[Scientific Translation Review](docs/reports/17-02-MAYS-REPORTAGEN-I18N-02-SCIENTIFIC-TRANSLATION-REVIEW.md),
+[Legal & SEO Review](docs/reports/17-03-MAYS-REPORTAGEN-I18N-02-LEGAL-AND-SEO-REVIEW.md),
+[WebKit & Regression](docs/reports/17-04-MAYS-REPORTAGEN-I18N-02-WEBKIT-AND-REGRESSION.md).

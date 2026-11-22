@@ -78,7 +78,8 @@ Partikel, Zoom, Sheen und Scroll-Reveals; ohne JavaScript bleiben alle Inhalte s
 
 `useSeo` setzt Titel, Description, Canonical, `og:locale`, `og:locale:alternate`,
 `html lang`, hreflang (`de`, `en`, optional `x-default` für die Startseite),
-Open Graph, Twitter Cards und JSON-LD (`NewsArticle`, `inLanguage`). Jede
+Open Graph, Twitter Cards und JSON-LD (`WebSite`, `CollectionPage`,
+`NewsArticle`, `WebPage`, jeweils mit `inLanguage`). Jede
 Sprachversion hat eine eigene Canonical-URL; die englische Seite wird niemals auf
 die deutsche kanonisiert. Das Hero-Bild wird per `<link rel="preload">` vorgeladen.
 

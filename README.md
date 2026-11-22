@@ -13,13 +13,13 @@ eigenes Titelmotiv, ihre eigene Akzentfarbe und ihre eigenen Quellen mit.
 ```bash
 npm install
 npm run dev        # http://localhost:5173
-npm run verify     # ESLint + TypeScript + 52 Unit-Tests + Produktions-Build
+npm run verify     # ESLint + TypeScript + 53 Unit-Tests + Produktions-Build
 npm run e2e        # Playwright: Chromium, Firefox, WebKit; Port 4317
 npm run sitemap    # 14 URLs aus static-meta.ts, bestätigte Domain in site.config.json
 ```
 
-`npm run e2e` (95 Tests pro Browser; Chromium+Firefox: 186 passed / 4 skipped;
-WebKit benötigt `libavif16` und ist auf diesem Host nicht lauffähig) schreibt Abnahme-Screenshots nach
+`npm run e2e` (95 Tests pro Browser; zuletzt 277 passed / 8 skipped in
+Chromium, Firefox und WebKit) schreibt Abnahme-Screenshots nach
 `docs/reports/assets/MAYS-REPORTAGEN-01A/` (Hero/Reportage) und
 `docs/reports/assets/MAYS-REPORTAGEN-02/` (Archiv/Rechtliches) und
 `docs/reports/assets/MAYS-REPORTAGEN-03/` (Story-Kapitel, Interaktionen) sowie
@@ -28,7 +28,8 @@ WebKit benötigt `libavif16` und ist auf diesem Host nicht lauffähig) schreibt 
 `docs/reports/assets/MAYS-REPORTAGEN-DESIGN-02/` (Living-Science-Hintergrund,
 Typografie-Vorher/Nachher) und
 `docs/reports/assets/MAYS-REPORTAGEN-I18N-01/` (DE/EN, Desktop/Mobile,
-Phagenzyklus, Faktencheck).
+Phagenzyklus, Faktencheck, Footer, Dialog, Mobile-Menü) und
+`docs/reports/assets/MAYS-REPORTAGEN-I18N-02/` (SEO-Audit, Testlogs).
 
 ## Seiten
 
@@ -70,9 +71,11 @@ Designregeln: `docs/DESIGN-SYSTEM.md`.
 **LIVE — Production `304a6e3` / MARKETING-02 + DESIGN-02 verifiziert.**
 Die Produktion läuft unter `https://mays-reportage.vercel.app`. Positionierung,
 statische Social-Metadaten und das Living-Science-Redesign sind live und geprüft.
-Restpunkte: Search Console, reale Social-Previews, Soft-404, CSP,
-Vercel-DPA/KI-Training. Keine Rechts- oder Ranking-Garantie. Details:
-`docs/RELEASE-GATE.md`, `docs/SEO-AUDIT-MARKETING-01.md`.
+Die DE/EN-Ausgabe ist lokal **READY WITH DOCUMENTED EXCEPTIONS**, aber noch nicht
+deployt. Restpunkte: englische Rechtsreview, Deployment-Freigabe, Search Console,
+reale Social-Previews, Soft-404, CSP, Vercel-DPA/KI-Training. Keine Rechts- oder
+Ranking-Garantie. Details: `docs/RELEASE-GATE.md`,
+`docs/reports/17-01-MAYS-REPORTAGEN-I18N-02-FINAL-QUALITY-GATE.md`.
 
 ## Struktur
 
