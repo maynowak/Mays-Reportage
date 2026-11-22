@@ -152,7 +152,8 @@ Screenshots:
 | `52dcf23` | `fix(i18n)`: Originaltitel S11/S14, Zitatkennzeichnung, EMA-Zeitform |
 | `0c89f27` | `fix(i18n)`: DE/EN-Flags auf Mobile sichtbar, kompakter Header |
 | `035c7d5` | `test(i18n)`: visuelle Evidenz, Footer-/Dialog-/Mobile-Menü-Screenshots |
-| dieser Commit | Abschlussberichte, Evidence-Indizes, Logs, Auditindex |
+| `5d5d145` | `docs(i18n)`: Abschlussberichte, Evidence-Indizes, Logs, Auditindex |
+| dieser Nachtrag | Commit-Hash-Finalisierung |
 
 Keine Architekturänderung, keine neue Reportage, kein neues Framework.
 Kein Push, Merge oder Deployment.
