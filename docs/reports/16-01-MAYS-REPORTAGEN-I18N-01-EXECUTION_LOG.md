@@ -179,7 +179,8 @@ nicht zusätzlich zu verbreiten; die Seiten sind über E2E/A11y geprüft.
 
 - Code/Inhalt/SEO: `003b4ca` — `feat(i18n): add German and English edition`
 - Tests/Screenshots: `3ba8885` — `test(i18n): cover bilingual routing, story, SEO and accessibility`
-- Doku: dieser Commit (Hash im Git-Log; `docs(i18n): record architecture and verification`)
+- Doku/Report: `c578d26` — `docs(i18n): record architecture and verification`
+- Doku-Finalisierung (dieser Nachtrag): Hash im Git-Log
 
 Kein Push, Merge oder Deployment.
 
