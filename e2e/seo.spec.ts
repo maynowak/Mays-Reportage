@@ -13,6 +13,36 @@ test.describe('SEO release preparation', () => {
     await expect(page.locator('meta[property="og:image"]')).toHaveAttribute('content', 'https://mays-reportage.vercel.app/media/phagen/og-phagen.jpg');
     await expect(page.locator('meta[name="twitter:card"]')).toHaveAttribute('content', 'summary_large_image');
     await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', 'index,follow');
+    await expect(page.locator('meta[property="og:locale"]')).toHaveAttribute('content', 'de_DE');
+    await expect(page.locator('html')).toHaveAttribute('lang', 'de');
+    await expect(page.locator('link[rel="alternate"][hreflang="en"]')).toHaveAttribute(
+      'href',
+      'https://mays-reportage.vercel.app/en',
+    );
+  });
+
+  test('English home exposes its own canonical, locale and hreflang', async ({ page }) => {
+    await page.goto('/en');
+
+    await expect(page).toHaveTitle('Mays-Reportagen — Stories that move.');
+    await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+    await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
+      'href',
+      'https://mays-reportage.vercel.app/en',
+    );
+    await expect(page.locator('meta[property="og:locale"]')).toHaveAttribute('content', 'en_US');
+    await expect(page.locator('meta[property="og:locale:alternate"]')).toHaveAttribute(
+      'content',
+      'de_DE',
+    );
+    await expect(page.locator('link[rel="alternate"][hreflang="de"]')).toHaveAttribute(
+      'href',
+      'https://mays-reportage.vercel.app/',
+    );
+    await expect(page.locator('link[rel="alternate"][hreflang="x-default"]')).toHaveAttribute(
+      'href',
+      'https://mays-reportage.vercel.app/',
+    );
   });
 
   test('reportage exposes NewsArticle JSON-LD and preloads the hero', async ({ page }) => {
@@ -47,17 +77,23 @@ test.describe('SEO release preparation', () => {
     execFileSync('node', ['scripts/generate-sitemap.mjs'], { env: baseEnv });
     const legalXml = fs.readFileSync(out, 'utf8');
     expect(legalXml).toContain('<loc>https://example.org/reportagen/bakteriophagen</loc>');
-    expect(legalXml.match(/<url>/g)?.length).toBe(7);
+    expect(legalXml).toContain('<loc>https://example.org/en/reportages/bacteriophages</loc>');
+    expect(legalXml.match(/<url>/g)?.length).toBe(14);
     expect(legalXml).toContain('<loc>https://example.org/impressum</loc>');
     expect(legalXml).toContain('<loc>https://example.org/datenschutz</loc>');
+    expect(legalXml).toContain('<loc>https://example.org/en/imprint</loc>');
+    expect(legalXml).toContain('<loc>https://example.org/en/privacy</loc>');
+    expect(legalXml).toContain('hreflang="en"');
 
     execFileSync('node', ['scripts/generate-sitemap.mjs'], {
       env: { ...baseEnv, EXCLUDE_LEGAL: 'true' },
     });
     const draftXml = fs.readFileSync(out, 'utf8');
-    expect(draftXml.match(/<url>/g)?.length).toBe(5);
+    expect(draftXml.match(/<url>/g)?.length).toBe(10);
     expect(draftXml).not.toContain('/impressum');
     expect(draftXml).not.toContain('/datenschutz');
+    expect(draftXml).not.toContain('/en/imprint');
+    expect(draftXml).not.toContain('/en/privacy');
   });
 
   test('sitemap rejects a missing or non-HTTPS domain', async () => {

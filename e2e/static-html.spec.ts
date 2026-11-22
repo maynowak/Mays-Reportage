@@ -4,16 +4,28 @@ import fs from 'node:fs';
 const SITE = 'https://mays-reportage.vercel.app';
 
 const PAGES = [
-  { path: '/', title: 'Mays-Reportagen — Geschichten, die bewegen.' },
-  { path: '/reportagen', title: 'Alle Reportagen — Mays-Reportagen' },
+  { path: '/', title: 'Mays-Reportagen — Geschichten, die bewegen.', lang: 'de' },
+  { path: '/reportagen', title: 'Alle Reportagen — Mays-Reportagen', lang: 'de' },
   {
     path: '/reportagen/bakteriophagen',
     title: 'Bakteriophagen gegen resistente Bakterien — Mays-Reportagen',
+    lang: 'de',
   },
-  { path: '/ueber-uns', title: 'Über uns — Mays-Reportagen' },
-  { path: '/impressum', title: 'Impressum — Mays-Reportagen' },
-  { path: '/datenschutz', title: 'Datenschutz — Mays-Reportagen' },
-  { path: '/bildnachweis', title: 'Bildnachweis — Mays-Reportagen' },
+  { path: '/ueber-uns', title: 'Über uns — Mays-Reportagen', lang: 'de' },
+  { path: '/impressum', title: 'Impressum — Mays-Reportagen', lang: 'de' },
+  { path: '/datenschutz', title: 'Datenschutz — Mays-Reportagen', lang: 'de' },
+  { path: '/bildnachweis', title: 'Bildnachweis — Mays-Reportagen', lang: 'de' },
+  { path: '/en', title: 'Mays-Reportagen — Stories that move.', lang: 'en' },
+  { path: '/en/reportages', title: 'All reportages — Mays-Reportagen', lang: 'en' },
+  {
+    path: '/en/reportages/bacteriophages',
+    title: 'Bacteriophages against resistant bacteria — Mays-Reportagen',
+    lang: 'en',
+  },
+  { path: '/en/about', title: 'About us — Mays-Reportagen', lang: 'en' },
+  { path: '/en/imprint', title: 'Imprint — Mays-Reportagen', lang: 'en' },
+  { path: '/en/privacy', title: 'Privacy — Mays-Reportagen', lang: 'en' },
+  { path: '/en/image-credits', title: 'Image credits — Mays-Reportagen', lang: 'en' },
 ];
 
 test.describe('static HTML metadata (no JavaScript)', () => {
@@ -24,13 +36,16 @@ test.describe('static HTML metadata (no JavaScript)', () => {
       const html = await response.text();
 
       expect(html).toContain(`<title>${page.title}</title>`);
+      expect(html).toContain(`<html lang="${page.lang}"`);
       expect(html).toContain(`<link rel="canonical" href="${SITE}${page.path}">`);
       expect(html).toContain('property="og:title"');
       expect(html).toContain('property="og:description"');
       expect(html).toContain(`property="og:url" content="${SITE}${page.path}"`);
+      expect(html).toContain(`property="og:locale" content="${page.lang === 'de' ? 'de_DE' : 'en_US'}"`);
       expect(html).toContain('property="og:image"');
       expect(html).toContain('name="twitter:card"');
       expect(html).toContain('name="robots" content="index,follow"');
+      expect(html).toContain(`hreflang="${page.lang === 'de' ? 'en' : 'de'}"`);
       expect(html).not.toContain('noindex,follow');
     });
   }
@@ -54,6 +69,26 @@ test.describe('static HTML metadata (no JavaScript)', () => {
     expect(jsonLd.image[0]).toContain('/media/phagen/og-phagen.jpg');
   });
 
+  test('English article exposes English NewsArticle metadata without German canonical', async ({ request }) => {
+    const html = await (await request.get('/en/reportages/bacteriophages')).text();
+
+    expect(html).toContain('property="og:type" content="article"');
+    expect(html).toContain('property="og:locale" content="en_US"');
+    expect(html).toContain('property="article:published_time" content="2026-11-14"');
+    expect(html).toContain(
+      'property="og:url" content="https://mays-reportage.vercel.app/en/reportages/bacteriophages"',
+    );
+
+    const match = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+    expect(match).not.toBeNull();
+    const jsonLd = JSON.parse(match?.[1] ?? '{}');
+    expect(jsonLd['@type']).toBe('NewsArticle');
+    expect(jsonLd.inLanguage).toBe('en');
+    expect(jsonLd.headline).toBe('Bacteriophages against resistant bacteria');
+    expect(jsonLd.url).toBe(`${SITE}/en/reportages/bacteriophages`);
+    expect(jsonLd.url).not.toContain('/reportagen/bakteriophagen');
+  });
+
   test('social crawlers receive the reportage-specific card', async ({ request }) => {
     const response = await request.get('/reportagen/bakteriophagen', {
       headers: { 'user-agent': 'Twitterbot/1.0' },
@@ -74,6 +109,8 @@ test.describe('static HTML metadata (no JavaScript)', () => {
 
   test('unpublished reportages do not get a static HTML entry', () => {
     expect(fs.existsSync('dist/reportagen/entwurf.html')).toBe(false);
+    expect(fs.existsSync('dist/en/reportages/entwurf.html')).toBe(false);
     expect(fs.existsSync('dist/reportagen/bakteriophagen.html')).toBe(true);
+    expect(fs.existsSync('dist/en/reportages/bacteriophages.html')).toBe(true);
   });
 });

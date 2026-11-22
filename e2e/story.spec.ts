@@ -43,7 +43,7 @@ test.describe('cinematic story engine', () => {
     await expect(page.getByRole('button', { name: /Weiter/ })).toBeDisabled();
 
     const stageText = await page.locator('.phage-panel p[aria-live="polite"]').textContent();
-    expect(stageText).toContain('Schritt 5 von 5');
+    expect(stageText).toContain('Schritt 5 / 5');
   });
 
   test('timeline station links jump to the verified event card', async ({ page }) => {
