@@ -3,19 +3,52 @@
 Das Magazin ist datengetrieben. Die Hero-Komponente, die Startseite und die Route
 `/reportagen/:slug` kennen keine Phagen-Spezifika; alles kommt aus der Registry.
 
+## Sprachen (DE/EN)
+
+Die Sprache wird ausschließlich aus der URL abgeleitet (`/en` und `/en/…` sind
+Englisch, alle anderen Pfade Deutsch). Es gibt keinen Browser-Sprach-Redirect und
+keine Persistenz. Die explizite Routentabelle steht in `src/i18n/routes.ts`;
+Reportage-Slugs werden nicht automatisch übersetzt, sondern in der Registry
+nachgeschlagen.
+
+- `src/i18n/messages/{de,en}.ts` — typisierte UI-Texte (Navigation, Buttons,
+  Dialoge, rechtliche Seiten, SEO-Titel).
+- `src/i18n/LocaleProvider.tsx` — leitet Locale, Texte und Pfade aus `useLocation`.
+- `src/i18n/LanguageSwitch.tsx` — tastaturbedienbarer Umschalter im Header.
+- `src/i18n/alternate.ts` — bildet die aktuelle URL auf die andere Sprache ab und
+  erhält Kapitelanker; fehlende Übersetzungen fallen aufs Archiv zurück.
+- `src/i18n/RichText.tsx` — rendert rechtliche Absätze mit internen/externen Links.
+
+### Reportagen-Registry
+
+`ReportageEntry` existiert genau einmal pro Titelgeschichte und bündelt
+sprachunabhängige Daten (`priority`, `accent`, `hero`-Medien, `sources`) sowie
+`translations: Record<Locale, ReportageTranslation>`. Eine Übersetzung ist
+`published`, `draft` oder `missing`. Nur `published` erscheint in Hero, Archiv,
+Routing, Sitemap und statischem HTML. Beide Sprachen referenzieren dieselbe
+Quellenliste (S1–S14); `Source.label` bleibt die deutsche Beschreibung,
+`Source.labelEn` die englische.
+
+`listPublishedReportagen(locale)`, `getReportage(locale, slug)` und
+`getFeaturedReportage(locale)` liefern die locale-spezifische Laufzeitansicht.
+`getTranslationStatus(id, locale)` macht den Übersetzungsstand zentral sichtbar.
+
 ## Neue Titelgeschichte ergänzen
 
 1. Bildmaterial aufbereiten und unter `public/media/<thema>/` ablegen:
    `hero-640.webp`, `hero-960.webp`, `hero-1280.webp`, `hero-1672.webp` sowie
    ein OG-Bild (1200 × 630). Originale bleiben in `assets/source/`.
-2. In `src/content/bakteriophagen.ts` (oder einer neuen Datei) ein `Reportage`-Objekt
-   anlegen: `slug`, `status: 'published'`, `title`, `headlineLead`, `headlineAccent`,
-   `subheadline`, `teaser`, `priority`, `accent`, `hero`, `facts`, `sections`, `sources`,
-   `medicalNote`.
-3. Das Objekt in `src/content/reportagen.ts` zu `publishedReportagen` hinzufügen.
+2. In `src/content/bakteriophagen.ts` (oder einer neuen Datei) eine `ReportageEntry`
+   anlegen: sprachunabhängig `id`, `priority`, `publishedAt`, `accent`, `hero`,
+   `sources`; pro Sprache `ReportageContent` mit `slug`, `title`, `headlineLead`,
+   `headlineAccent`, `subheadline`, `teaser`, `heroAlt`, `facts`, `sections`,
+   `medicalNote`. Die Übersetzungsstände stehen als `published`/`draft`/`missing`
+   in `translations`.
+3. Den Entry in `src/content/reportagen.ts` zu `reportageRegistry` hinzufügen.
    Die höchste `priority` wird automatisch zum Startseiten-Hero; alle anderen
-   Reportagen bleiben über `/reportagen/<slug>` erreichbar. `status: 'draft'` schließt
-   eine Reportage aus Hero, Archiv und Routing aus.
+   Reportagen bleiben über ihre locale-spezifische URL erreichbar. `draft` oder
+   `missing` schließt eine Sprachversion aus Hero, Archiv, Routing, Sitemap und
+   statischem HTML aus.
 4. Optional `upcomingReportagen` für angekündigte Themen pflegen (nicht verlinkt).
 5. Neue Route in `scripts/generate-sitemap.mjs` ergänzen und den Quellen-Audit
    aktualisieren.
@@ -43,8 +76,11 @@ Partikel, Zoom, Sheen und Scroll-Reveals; ohne JavaScript bleiben alle Inhalte s
 
 ## SEO
 
-`useSeo` setzt Titel, Description, Canonical, Open Graph, Twitter Cards und
-JSON-LD (`NewsArticle`). Das Hero-Bild wird per `<link rel="preload">` vorgeladen.
+`useSeo` setzt Titel, Description, Canonical, `og:locale`, `og:locale:alternate`,
+`html lang`, hreflang (`de`, `en`, optional `x-default` für die Startseite),
+Open Graph, Twitter Cards und JSON-LD (`NewsArticle`, `inLanguage`). Jede
+Sprachversion hat eine eigene Canonical-URL; die englische Seite wird niemals auf
+die deutsche kanonisiert. Das Hero-Bild wird per `<link rel="preload">` vorgeladen.
 
 ## Veröffentlichungsstatus und Archiv
 
@@ -78,14 +114,18 @@ oder langformig gerendert wird; die Startseite importiert keine Story-Renderer.
 
 `npm run build` führt nach Vite den Generator `scripts/generate-static-pages.mjs` aus.
 Er bündelt `src/content/static-meta.ts` mit esbuild, erzeugt für jede veröffentlichte
-Route eine statische HTML-Datei (`dist/<route>.html`) auf Basis von `dist/index.html`
-und schreibt Titel, Description, Canonical, Open Graph, Twitter Cards und JSON-LD
-bereits ins HTTP-HTML. Entwürfe werden nicht ausgegeben.
+Route beider Sprachen eine statische HTML-Datei (`dist/<route>.html`) auf Basis von
+`dist/index.html` und schreibt `html lang`, Titel, Description, Canonical,
+hreflang, Open Graph, Twitter Cards und JSON-LD bereits ins HTTP-HTML. Entwürfe und
+fehlende Übersetzungen werden nicht ausgegeben. `scripts/generate-sitemap.mjs`
+verwendet dieselbe Quelle und erzeugt 14 URLs (7 DE + 7 EN) plus gegenseitige
+hreflang-Verweise.
 
 `vercel.json` mappt die sauberen URLs explizit auf die HTML-Dateien; der letzte Rewrite
 bleibt der SPA-Fallback. `src/content/static-meta.test.ts` prüft, dass statische Seiten,
 Sitemap und Vercel-Rewrites synchron sind. Eine neue Reportage benötigt daher:
-`published`-Status, Sitemap-Eintrag und einen expliziten Rewrite.
+einen `published`-Status in der gewünschten Sprache und einen expliziten Rewrite;
+Sitemap und statische Metadaten entstehen automatisch aus der Registry.
 
 Vite Preview simuliert diese Rewrites über `previewStaticRoutes()` in `vite.config.ts`,
 damit die No-JS-/Social-Metadaten lokal auf denselben URLs getestet werden können.

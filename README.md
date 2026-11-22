@@ -13,19 +13,22 @@ eigenes Titelmotiv, ihre eigene Akzentfarbe und ihre eigenen Quellen mit.
 ```bash
 npm install
 npm run dev        # http://localhost:5173
-npm run verify     # ESLint + TypeScript + 39 Unit-Tests + Produktions-Build
+npm run verify     # ESLint + TypeScript + 52 Unit-Tests + Produktions-Build
 npm run e2e        # Playwright: Chromium, Firefox, WebKit; Port 4317
-npm run sitemap    # bestätigte Domain in site.config.json
+npm run sitemap    # 14 URLs aus static-meta.ts, bestätigte Domain in site.config.json
 ```
 
-`npm run e2e` (66 Chromium- bzw. 63 Firefox/WebKit-Tests, 6 Skips) schreibt Abnahme-Screenshots nach
+`npm run e2e` (95 Tests pro Browser; Chromium+Firefox: 186 passed / 4 skipped;
+WebKit benötigt `libavif16` und ist auf diesem Host nicht lauffähig) schreibt Abnahme-Screenshots nach
 `docs/reports/assets/MAYS-REPORTAGEN-01A/` (Hero/Reportage) und
 `docs/reports/assets/MAYS-REPORTAGEN-02/` (Archiv/Rechtliches) und
 `docs/reports/assets/MAYS-REPORTAGEN-03/` (Story-Kapitel, Interaktionen) sowie
 `docs/reports/assets/MAYS-REPORTAGEN-DESIGN-01/` (Vorher/Nachher, Light Design) und
 `docs/reports/assets/MAYS-REPORTAGEN-MARKETING-02/` (Positionierung/Trust) und
 `docs/reports/assets/MAYS-REPORTAGEN-DESIGN-02/` (Living-Science-Hintergrund,
-Typografie-Vorher/Nachher).
+Typografie-Vorher/Nachher) und
+`docs/reports/assets/MAYS-REPORTAGEN-I18N-01/` (DE/EN, Desktop/Mobile,
+Phagenzyklus, Faktencheck).
 
 ## Seiten
 
@@ -35,8 +38,18 @@ Typografie-Vorher/Nachher).
 | `/reportagen` | Archiv aller veröffentlichten Reportagen + geplante Themen |
 | `/reportagen/bakteriophagen` | interaktive Titelgeschichte mit 7 Kapiteln und 14 Quellen |
 | `/ueber-uns` | Arbeitsweise und medizinischer Hinweis |
-| `/impressum`, `/datenschutz` | Entwürfe mit Platzhaltern, bis Angaben vorliegen `noindex` |
+| `/impressum`, `/datenschutz` | Anbieterkennzeichnung und Datenschutzhinweise |
 | `/bildnachweis` | Herkunft und KI-Kennzeichnung der Illustrationen |
+| `/en` | englische Startseite |
+| `/en/reportages` | englisches Archiv |
+| `/en/reportages/bacteriophages` | englische interaktive Titelgeschichte |
+| `/en/about` | englische Arbeitsweise |
+| `/en/imprint`, `/en/privacy` | englische Rechtsseiten (deutsche Fassung maßgeblich) |
+| `/en/image-credits` | englischer Bildnachweis |
+
+Die Sprache wird ausschließlich aus der URL abgeleitet. Es gibt keinen
+Browser-Sprach-Redirect, keine Cookies und keine Persistenz. Der Umschalter im Header
+erhält vorhandene Kapitelanker.
 
 ## Interaktive Reportage
 
@@ -65,8 +78,9 @@ Vercel-DPA/KI-Training. Keine Rechts- oder Ranking-Garantie. Details:
 
 | Pfad | Inhalt |
 | --- | --- |
-| `src/content/reportagen.ts` | Reportage-Registry, Status, Featured-Priorität |
-| `src/content/bakteriophagen.ts` | Inhalt, Quellen und Akzentfarben der Titelgeschichte |
+| `src/content/reportagen.ts` | zweisprachige Reportage-Registry, Status, Featured-Priorität |
+| `src/content/bakteriophagen.ts` | DE/EN-Inhalt, zentrale 14 Quellen, Akzentfarben |
+| `src/i18n/` | Locale-Typen, explizite Routen, UI-Texte, Sprachumschalter |
 | `src/content/legal.ts` | Betreiberangaben (bewusst unvollständig) |
 | `src/components/hero/CinematicHero.tsx` | responsiver Hero, Partikel, CTAs |
 | `src/styles/fonts.css` | selbst gehostete Fonts (preloaded, CLS-frei) |

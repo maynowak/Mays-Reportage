@@ -9,16 +9,28 @@ deren Texte nicht. Die Magazin-Startseite, das Archiv und der Hero bleiben unabh
 | Pfad | Aufgabe |
 | --- | --- |
 | `src/story/types.ts` | Datenmodell für Story und sieben Kapiteltypen |
-| `src/content/stories/*.story.ts` | konkrete Kapitel, Quellen, medizinischer Hinweis |
+| `src/content/stories/*.story.ts` | konkrete Kapitel, Quellen, medizinischer Hinweis (DE) |
+| `src/content/stories/*.story.en.ts` | englische Übersetzung derselben Kapitelstruktur |
 | `src/story/StoryReader.tsx` | Layout, Kapitel, Quellen, Hinweis, Teilen |
 | `src/story/components/StoryChapterNav.tsx` | Desktop-Rail, mobile Kapitelauswahl |
 | `src/story/components/chapters/*` | Renderer je Kapiteltyp |
 | `src/story/components/SourceChips.tsx` | kontextuelle Quellenlinks |
 
-`ReportagePage` wählt anhand des Slugs: Gibt es eine Story, rendert `StoryReader`;
-andere Reportagen fallen auf den klassischen Artikel-Renderer zurück. So bleibt die
-Magazinarchitektur unverändert und künftige Reportagen können wahlweise langformig
-oder interaktiv erscheinen.
+`ReportagePage` wählt anhand von Locale und Slug: Gibt es eine Story, rendert
+`StoryReader`; andere Reportagen fallen auf den klassischen Artikel-Renderer zurück.
+So bleibt die Magazinarchitektur unverändert und künftige Reportagen können wahlweise
+langformig oder interaktiv erscheinen. `getStory(locale, slug)` trennt die
+Sprachfassungen; die Engine selbst bleibt inhalts- und sprachunabhängig.
+
+## Zweisprachigkeit
+
+Die Story-Engine enthält keine sichtbaren deutschen Texte mehr. Kapitel-, Step-,
+Quellen-, Dialog- und Stepper-Labels kommen aus `src/i18n/messages/{de,en}.ts`.
+Englische Kapitel verwenden **dieselben IDs** wie die deutsche Fassung
+(`bedrohung`, `biologie`, `teichwasser`, `militaer`, `forschung`, `zentren`,
+`faktencheck`, `quellen`), damit der Sprachumschalter Deep Links wie
+`#forschung` mitnimmt. Die deutschen Anführungszeichen der Kapitelfragen und
+Pull-Quotes werden per `html[lang="en"]` auf englische Zeichen umgestellt.
 
 ## Kapiteltypen
 

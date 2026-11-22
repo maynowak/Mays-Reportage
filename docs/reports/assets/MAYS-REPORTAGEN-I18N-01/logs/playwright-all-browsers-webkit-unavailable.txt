@@ -1,0 +1,1535 @@
+npm notice run mays-reportagen@0.1.0 e2e
+npm notice run playwright test
+[WebServer] npm notice run mays-reportagen@0.1.0 build
+[WebServer] npm notice run tsc --noEmit && vite build && node scripts/generate-static-pages.mjs
+[WebServer] npm notice run mays-reportagen@0.1.0 preview
+[WebServer] npm notice run vite preview --host 127.0.0.1 --port 4317 --strictPort
+
+Running 285 tests using 1 worker
+
+  ✓    1 [chromium] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › home (de) has no serious or critical violations (2.0s)
+  ✓    2 [chromium] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › archiv (de) has no serious or critical violations (1.5s)
+  ✓    3 [chromium] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › reportage (de) has no serious or critical violations (3.2s)
+  ✓    4 [chromium] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › ueber-uns (de) has no serious or critical violations (1.6s)
+  ✓    5 [chromium] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › impressum (de) has no serious or critical violations (1.8s)
+  ✓    6 [chromium] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › datenschutz (de) has no serious or critical violations (1.8s)
+  ✓    7 [chromium] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › bildnachweis (de) has no serious or critical violations (1.6s)
+  ✓    8 [chromium] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › home (en) has no serious or critical violations (1.9s)
+  ✓    9 [chromium] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › archive (en) has no serious or critical violations (1.6s)
+  ✓   10 [chromium] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › reportage (en) has no serious or critical violations (3.6s)
+  ✓   11 [chromium] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › about (en) has no serious or critical violations (1.5s)
+  ✓   12 [chromium] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › imprint (en) has no serious or critical violations (1.5s)
+  ✓   13 [chromium] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › privacy (en) has no serious or critical violations (1.6s)
+  ✓   14 [chromium] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › image credits (en) has no serious or critical violations (1.5s)
+  ✓   15 [chromium] › e2e/accessibility.spec.ts:44:3 › accessibility (axe-core, WCAG 2.1 A/AA) › language switch is keyboard accessible and announces the current language (482ms)
+  ✓   16 [chromium] › e2e/accessibility.spec.ts:63:3 › accessibility (axe-core, WCAG 2.1 A/AA) › mobile menu is accessible at 390px (1.5s)
+  ✓   17 [chromium] › e2e/i18n.spec.ts:11:3 › German/English internationalization › switches from the German story to the English story and keeps the anchor (728ms)
+  ✓   18 [chromium] › e2e/i18n.spec.ts:26:3 › German/English internationalization › switches back from English to German and keeps the anchor (599ms)
+  ✓   19 [chromium] › e2e/i18n.spec.ts:41:3 › German/English internationalization › English navigation reaches every English page (769ms)
+  ✓   20 [chromium] › e2e/i18n.spec.ts:66:3 › German/English internationalization › English story contains all seven chapters and every source (493ms)
+  ✓   21 [chromium] › e2e/i18n.spec.ts:91:3 › German/English internationalization › English phage cycle and fact check are fully interactive (641ms)
+  ✓   22 [chromium] › e2e/i18n.spec.ts:107:3 › German/English internationalization › English science numbers keep their denominator and caveat (500ms)
+  ✓   23 [chromium] › e2e/i18n.spec.ts:117:3 › German/English internationalization › direct English URLs serve English HTML before hydration (84ms)
+  ✓   24 [chromium] › e2e/i18n.spec.ts:144:3 › German/English internationalization › both Google verification files stay reachable (22ms)
+  ✓   25 [chromium] › e2e/i18n.spec.ts:152:3 › German/English internationalization › unpublished translations do not render or get indexed (324ms)
+  ✓   26 [chromium] › e2e/i18n.spec.ts:166:3 › German/English internationalization › English pages avoid horizontal overflow from 320 to 1440 px (2.3s)
+  ✓   27 [chromium] › e2e/i18n.spec.ts:182:3 › German/English internationalization › English story works with reduced motion and keeps all content visible (541ms)
+  ✓   28 [chromium] › e2e/i18n.spec.ts:194:3 › German/English internationalization › captures visual acceptance screenshots in Chromium (13.5s)
+CLS (lokal): 0.0000
+  ✓   29 [chromium] › e2e/performance.spec.ts:7:3 › performance fundamentals › home keeps cumulative layout shift below 0.1 (2.3s)
+CLS Story (lokal): 0.0000
+  ✓   30 [chromium] › e2e/performance.spec.ts:27:3 › performance fundamentals › story page keeps cumulative layout shift below 0.1 (2.3s)
+Bundle-Budget: JS 127.3 kB gzip, CSS 13.8 kB gzip
+  ✓   31 [chromium] › e2e/performance.spec.ts:47:3 › performance fundamentals › JS and CSS bundles stay within budget (17ms)
+  ✓   32 [chromium] › e2e/performance.spec.ts:66:3 › performance fundamentals › hero image variants use responsive widths (8ms)
+  ✓   33 [chromium] › e2e/release.spec.ts:11:3 › release readiness screenshots › archive at 1440px (664ms)
+  ✓   34 [chromium] › e2e/release.spec.ts:20:3 › release readiness screenshots › archive at 390px without overflow (431ms)
+  ✓   35 [chromium] › e2e/release.spec.ts:33:3 › release readiness screenshots › image credits at 1440px (435ms)
+  ✓   36 [chromium] › e2e/release.spec.ts:41:3 › release readiness screenshots › unknown reportage shows the 404 page with noindex (343ms)
+  ✓   37 [chromium] › e2e/release.spec.ts:51:3 › release readiness screenshots › reportage stays free of horizontal overflow at 768px (1.6s)
+  ✓   38 [chromium] › e2e/reportagen.spec.ts:13:5 › cinematic home hero › renders without horizontal overflow at 320px (667ms)
+  ✓   39 [chromium] › e2e/reportagen.spec.ts:13:5 › cinematic home hero › renders without horizontal overflow at 390px (743ms)
+  ✓   40 [chromium] › e2e/reportagen.spec.ts:13:5 › cinematic home hero › renders without horizontal overflow at 768px (964ms)
+  ✓   41 [chromium] › e2e/reportagen.spec.ts:13:5 › cinematic home hero › renders without horizontal overflow at 1024px (1.1s)
+  ✓   42 [chromium] › e2e/reportagen.spec.ts:13:5 › cinematic home hero › renders without horizontal overflow at 1440px (1.4s)
+  ✓   43 [chromium] › e2e/reportagen.spec.ts:38:3 › cinematic home hero › CTA opens the phagen reportage (482ms)
+  ✓   44 [chromium] › e2e/reportagen.spec.ts:48:3 › cinematic home hero › secondary CTA scrolls to the explainer (339ms)
+  ✓   45 [chromium] › e2e/reportagen.spec.ts:57:3 › cinematic home hero › mobile menu navigates to the about page (419ms)
+  ✓   46 [chromium] › e2e/reportagen.spec.ts:70:3 › cinematic home hero › disables decorative particles for reduced motion (315ms)
+  ✓   47 [chromium] › e2e/reportagen.spec.ts:79:3 › cinematic home hero › every image exposes a non-empty alt text (232ms)
+  ✓   48 [chromium] › e2e/reportagen.spec.ts:90:3 › reportage page › shows all sections, 14 linked sources and the medical note (429ms)
+  ✓   49 [chromium] › e2e/reportagen.spec.ts:104:3 › reportage page › keeps deep links below the fixed header (400ms)
+  ✓   50 [chromium] › e2e/reportagen.spec.ts:111:3 › reportage page › has no horizontal overflow at 390px and captures the page (1.3s)
+  ✓   51 [chromium] › e2e/reportagen.spec.ts:126:3 › reportage page › captures the desktop reportage (2.5s)
+  ✓   52 [chromium] › e2e/reportagen.spec.ts:136:3 › about page › captures the editorial page at 1440px (711ms)
+  ✓   53 [chromium] › e2e/science.spec.ts:11:3 › living science background › flows downward continuously and is decorative (729ms)
+  ✓   54 [chromium] › e2e/science.spec.ts:36:3 › living science background › becomes static with reduced motion (691ms)
+  ✓   55 [chromium] › e2e/science.spec.ts:47:3 › living science background › appears in selected story gaps and keeps content above it (923ms)
+  ✓   56 [chromium] › e2e/science.spec.ts:65:3 › living science background › captures before/after evidence at 1440 and 390 (4.2s)
+  ✓   57 [chromium] › e2e/seo.spec.ts:5:3 › SEO release preparation › home exposes canonical, Open Graph, Twitter and robots metadata (314ms)
+  ✓   58 [chromium] › e2e/seo.spec.ts:24:3 › SEO release preparation › English home exposes its own canonical, locale and hreflang (260ms)
+  ✓   59 [chromium] › e2e/seo.spec.ts:48:3 › SEO release preparation › reportage exposes NewsArticle JSON-LD and preloads the hero (361ms)
+  ✓   60 [chromium] › e2e/seo.spec.ts:63:3 › SEO release preparation › robots.txt is shipped and allows crawling (16ms)
+
+  ✓   61 [chromium] › e2e/seo.spec.ts:72:3 › SEO release preparation › sitemap includes legal pages and can exclude drafts (364ms)
+  ✓   62 [chromium] › e2e/seo.spec.ts:99:3 › SEO release preparation › sitemap rejects a missing or non-HTTPS domain (94ms)
+  ✓   63 [chromium] › e2e/seo.spec.ts:109:3 › SEO release preparation › hero image stays below the LCP budget (3ms)
+LCP (lokal, chromium): 228 ms
+  ✓   64 [chromium] › e2e/seo.spec.ts:116:3 › SEO release preparation › largest contentful paint is measured locally (2.8s)
+  ✓   65 [chromium] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › / has its own head before hydration (32ms)
+  ✓   66 [chromium] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /reportagen has its own head before hydration (21ms)
+  ✓   67 [chromium] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /reportagen/bakteriophagen has its own head before hydration (26ms)
+  ✓   68 [chromium] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /ueber-uns has its own head before hydration (23ms)
+  ✓   69 [chromium] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /impressum has its own head before hydration (16ms)
+  ✓   70 [chromium] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /datenschutz has its own head before hydration (17ms)
+  ✓   71 [chromium] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /bildnachweis has its own head before hydration (18ms)
+  ✓   72 [chromium] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /en has its own head before hydration (14ms)
+  ✓   73 [chromium] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /en/reportages has its own head before hydration (13ms)
+  ✓   74 [chromium] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /en/reportages/bacteriophages has its own head before hydration (18ms)
+  ✓   75 [chromium] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /en/about has its own head before hydration (13ms)
+  ✓   76 [chromium] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /en/imprint has its own head before hydration (20ms)
+  ✓   77 [chromium] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /en/privacy has its own head before hydration (17ms)
+  ✓   78 [chromium] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /en/image-credits has its own head before hydration (13ms)
+  ✓   79 [chromium] › e2e/static-html.spec.ts:53:3 › static HTML metadata (no JavaScript) › reportage exposes article OG, image dimensions and NewsArticle JSON-LD (14ms)
+  ✓   80 [chromium] › e2e/static-html.spec.ts:72:3 › static HTML metadata (no JavaScript) › English article exposes English NewsArticle metadata without German canonical (15ms)
+  ✓   81 [chromium] › e2e/static-html.spec.ts:92:3 › static HTML metadata (no JavaScript) › social crawlers receive the reportage-specific card (11ms)
+  ✓   82 [chromium] › e2e/static-html.spec.ts:104:3 › static HTML metadata (no JavaScript) › the generated OG image is reachable (278ms)
+  ✓   83 [chromium] › e2e/static-html.spec.ts:110:3 › static HTML metadata (no JavaScript) › unpublished reportages do not get a static HTML entry (3ms)
+  ✓   84 [chromium] › e2e/story.spec.ts:11:3 › cinematic story engine › chapter navigation marks the active chapter and scrolls to it (529ms)
+  ✓   85 [chromium] › e2e/story.spec.ts:28:3 › cinematic story engine › phage cycle is manually steppable and never auto-plays (574ms)
+  ✓   86 [chromium] › e2e/story.spec.ts:49:3 › cinematic story engine › timeline station links jump to the verified event card (496ms)
+  ✓   87 [chromium] › e2e/story.spec.ts:59:3 › cinematic story engine › institution filter separates research from treatment offers (564ms)
+  ✓   88 [chromium] › e2e/story.spec.ts:73:3 › cinematic story engine › fact check opens and closes all answers (518ms)
+  ✓   89 [chromium] › e2e/story.spec.ts:85:3 › cinematic story engine › sharing copies the link without external scripts (472ms)
+  ✓   90 [chromium] › e2e/story.spec.ts:96:3 › cinematic story engine › mobile chapter dialog navigates without blocking reading (561ms)
+  ✓   91 [chromium] › e2e/story.spec.ts:110:3 › cinematic story engine › keyboard users can drive the story controls (489ms)
+  ✓   92 [chromium] › e2e/story.spec.ts:125:3 › cinematic story engine › light theme keeps every chapter visible before scrolling (306ms)
+  ✓   93 [chromium] › e2e/story.spec.ts:153:3 › cinematic story engine › works with reduced motion and keeps all content (430ms)
+  ✓   94 [chromium] › e2e/story.spec.ts:161:3 › cinematic story engine › has no horizontal overflow at all target widths (1.7s)
+  ✓   95 [chromium] › e2e/story.spec.ts:181:3 › cinematic story engine › captures the desktop chapters for the report (1.9s)
+  ✓   96 [firefox] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › home (de) has no serious or critical violations (4.5s)
+  ✓   97 [firefox] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › archiv (de) has no serious or critical violations (2.3s)
+  ✓   98 [firefox] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › reportage (de) has no serious or critical violations (4.7s)
+  ✓   99 [firefox] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › ueber-uns (de) has no serious or critical violations (2.7s)
+  ✓  100 [firefox] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › impressum (de) has no serious or critical violations (2.3s)
+  ✓  101 [firefox] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › datenschutz (de) has no serious or critical violations (2.3s)
+  ✓  102 [firefox] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › bildnachweis (de) has no serious or critical violations (2.2s)
+  ✓  103 [firefox] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › home (en) has no serious or critical violations (2.8s)
+  ✓  104 [firefox] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › archive (en) has no serious or critical violations (2.3s)
+  ✓  105 [firefox] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › reportage (en) has no serious or critical violations (6.4s)
+  ✓  106 [firefox] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › about (en) has no serious or critical violations (2.3s)
+  ✓  107 [firefox] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › imprint (en) has no serious or critical violations (2.2s)
+  ✓  108 [firefox] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › privacy (en) has no serious or critical violations (2.2s)
+  ✓  109 [firefox] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › image credits (en) has no serious or critical violations (2.6s)
+  ✓  110 [firefox] › e2e/accessibility.spec.ts:44:3 › accessibility (axe-core, WCAG 2.1 A/AA) › language switch is keyboard accessible and announces the current language (1.0s)
+  ✓  111 [firefox] › e2e/accessibility.spec.ts:63:3 › accessibility (axe-core, WCAG 2.1 A/AA) › mobile menu is accessible at 390px (2.6s)
+  ✓  112 [firefox] › e2e/i18n.spec.ts:11:3 › German/English internationalization › switches from the German story to the English story and keeps the anchor (1.2s)
+  ✓  113 [firefox] › e2e/i18n.spec.ts:26:3 › German/English internationalization › switches back from English to German and keeps the anchor (1.3s)
+  ✓  114 [firefox] › e2e/i18n.spec.ts:41:3 › German/English internationalization › English navigation reaches every English page (1.6s)
+  ✓  115 [firefox] › e2e/i18n.spec.ts:66:3 › German/English internationalization › English story contains all seven chapters and every source (2.9s)
+  ✓  116 [firefox] › e2e/i18n.spec.ts:91:3 › German/English internationalization › English phage cycle and fact check are fully interactive (1.5s)
+  ✓  117 [firefox] › e2e/i18n.spec.ts:107:3 › German/English internationalization › English science numbers keep their denominator and caveat (1.2s)
+  ✓  118 [firefox] › e2e/i18n.spec.ts:117:3 › German/English internationalization › direct English URLs serve English HTML before hydration (85ms)
+  ✓  119 [firefox] › e2e/i18n.spec.ts:144:3 › German/English internationalization › both Google verification files stay reachable (23ms)
+  ✓  120 [firefox] › e2e/i18n.spec.ts:152:3 › German/English internationalization › unpublished translations do not render or get indexed (941ms)
+  ✓  121 [firefox] › e2e/i18n.spec.ts:166:3 › German/English internationalization › English pages avoid horizontal overflow from 320 to 1440 px (4.3s)
+  ✓  122 [firefox] › e2e/i18n.spec.ts:182:3 › German/English internationalization › English story works with reduced motion and keeps all content visible (1.2s)
+  -  123 [firefox] › e2e/i18n.spec.ts:194:3 › German/English internationalization › captures visual acceptance screenshots in Chromium
+CLS (lokal): 0.0000
+  ✓  124 [firefox] › e2e/performance.spec.ts:7:3 › performance fundamentals › home keeps cumulative layout shift below 0.1 (2.8s)
+CLS Story (lokal): 0.0000
+  ✓  125 [firefox] › e2e/performance.spec.ts:27:3 › performance fundamentals › story page keeps cumulative layout shift below 0.1 (3.0s)
+Bundle-Budget: JS 127.3 kB gzip, CSS 13.8 kB gzip
+  ✓  126 [firefox] › e2e/performance.spec.ts:47:3 › performance fundamentals › JS and CSS bundles stay within budget (17ms)
+  ✓  127 [firefox] › e2e/performance.spec.ts:66:3 › performance fundamentals › hero image variants use responsive widths (9ms)
+  ✓  128 [firefox] › e2e/release.spec.ts:11:3 › release readiness screenshots › archive at 1440px (1.6s)
+  ✓  129 [firefox] › e2e/release.spec.ts:20:3 › release readiness screenshots › archive at 390px without overflow (2.2s)
+  ✓  130 [firefox] › e2e/release.spec.ts:33:3 › release readiness screenshots › image credits at 1440px (901ms)
+  ✓  131 [firefox] › e2e/release.spec.ts:41:3 › release readiness screenshots › unknown reportage shows the 404 page with noindex (962ms)
+  ✓  132 [firefox] › e2e/release.spec.ts:51:3 › release readiness screenshots › reportage stays free of horizontal overflow at 768px (983ms)
+  ✓  133 [firefox] › e2e/reportagen.spec.ts:13:5 › cinematic home hero › renders without horizontal overflow at 320px (1.1s)
+  ✓  134 [firefox] › e2e/reportagen.spec.ts:13:5 › cinematic home hero › renders without horizontal overflow at 390px (1.1s)
+  ✓  135 [firefox] › e2e/reportagen.spec.ts:13:5 › cinematic home hero › renders without horizontal overflow at 768px (1.3s)
+  ✓  136 [firefox] › e2e/reportagen.spec.ts:13:5 › cinematic home hero › renders without horizontal overflow at 1024px (1.2s)
+  ✓  137 [firefox] › e2e/reportagen.spec.ts:13:5 › cinematic home hero › renders without horizontal overflow at 1440px (1.4s)
+  ✓  138 [firefox] › e2e/reportagen.spec.ts:38:3 › cinematic home hero › CTA opens the phagen reportage (1.8s)
+  ✓  139 [firefox] › e2e/reportagen.spec.ts:48:3 › cinematic home hero › secondary CTA scrolls to the explainer (3.6s)
+  ✓  140 [firefox] › e2e/reportagen.spec.ts:57:3 › cinematic home hero › mobile menu navigates to the about page (1.4s)
+  ✓  141 [firefox] › e2e/reportagen.spec.ts:70:3 › cinematic home hero › disables decorative particles for reduced motion (1.0s)
+  ✓  142 [firefox] › e2e/reportagen.spec.ts:79:3 › cinematic home hero › every image exposes a non-empty alt text (867ms)
+  ✓  143 [firefox] › e2e/reportagen.spec.ts:90:3 › reportage page › shows all sections, 14 linked sources and the medical note (1.2s)
+  ✓  144 [firefox] › e2e/reportagen.spec.ts:104:3 › reportage page › keeps deep links below the fixed header (1.1s)
+  ✓  145 [firefox] › e2e/reportagen.spec.ts:111:3 › reportage page › has no horizontal overflow at 390px and captures the page (1.0s)
+  ✓  146 [firefox] › e2e/reportagen.spec.ts:126:3 › reportage page › captures the desktop reportage (1.0s)
+  ✓  147 [firefox] › e2e/reportagen.spec.ts:136:3 › about page › captures the editorial page at 1440px (891ms)
+  ✓  148 [firefox] › e2e/science.spec.ts:11:3 › living science background › flows downward continuously and is decorative (1.7s)
+  ✓  149 [firefox] › e2e/science.spec.ts:36:3 › living science background › becomes static with reduced motion (6.2s)
+  ✓  150 [firefox] › e2e/science.spec.ts:47:3 › living science background › appears in selected story gaps and keeps content above it (1.6s)
+  -  151 [firefox] › e2e/science.spec.ts:65:3 › living science background › captures before/after evidence at 1440 and 390
+  ✓  152 [firefox] › e2e/seo.spec.ts:5:3 › SEO release preparation › home exposes canonical, Open Graph, Twitter and robots metadata (1.0s)
+  ✓  153 [firefox] › e2e/seo.spec.ts:24:3 › SEO release preparation › English home exposes its own canonical, locale and hreflang (1.1s)
+  ✓  154 [firefox] › e2e/seo.spec.ts:48:3 › SEO release preparation › reportage exposes NewsArticle JSON-LD and preloads the hero (1.3s)
+  ✓  155 [firefox] › e2e/seo.spec.ts:63:3 › SEO release preparation › robots.txt is shipped and allows crawling (36ms)
+
+  ✓  156 [firefox] › e2e/seo.spec.ts:72:3 › SEO release preparation › sitemap includes legal pages and can exclude drafts (462ms)
+  ✓  157 [firefox] › e2e/seo.spec.ts:99:3 › SEO release preparation › sitemap rejects a missing or non-HTTPS domain (111ms)
+  ✓  158 [firefox] › e2e/seo.spec.ts:109:3 › SEO release preparation › hero image stays below the LCP budget (6ms)
+LCP (lokal, firefox): 344 ms
+  ✓  159 [firefox] › e2e/seo.spec.ts:116:3 › SEO release preparation › largest contentful paint is measured locally (3.5s)
+  ✓  160 [firefox] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › / has its own head before hydration (41ms)
+  ✓  161 [firefox] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /reportagen has its own head before hydration (29ms)
+  ✓  162 [firefox] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /reportagen/bakteriophagen has its own head before hydration (27ms)
+  ✓  163 [firefox] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /ueber-uns has its own head before hydration (32ms)
+  ✓  164 [firefox] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /impressum has its own head before hydration (27ms)
+  ✓  165 [firefox] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /datenschutz has its own head before hydration (17ms)
+  ✓  166 [firefox] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /bildnachweis has its own head before hydration (21ms)
+  ✓  167 [firefox] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /en has its own head before hydration (27ms)
+  ✓  168 [firefox] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /en/reportages has its own head before hydration (25ms)
+  ✓  169 [firefox] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /en/reportages/bacteriophages has its own head before hydration (30ms)
+  ✓  170 [firefox] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /en/about has its own head before hydration (27ms)
+  ✓  171 [firefox] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /en/imprint has its own head before hydration (28ms)
+  ✓  172 [firefox] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /en/privacy has its own head before hydration (21ms)
+  ✓  173 [firefox] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /en/image-credits has its own head before hydration (23ms)
+  ✓  174 [firefox] › e2e/static-html.spec.ts:53:3 › static HTML metadata (no JavaScript) › reportage exposes article OG, image dimensions and NewsArticle JSON-LD (20ms)
+  ✓  175 [firefox] › e2e/static-html.spec.ts:72:3 › static HTML metadata (no JavaScript) › English article exposes English NewsArticle metadata without German canonical (20ms)
+  ✓  176 [firefox] › e2e/static-html.spec.ts:92:3 › static HTML metadata (no JavaScript) › social crawlers receive the reportage-specific card (13ms)
+  ✓  177 [firefox] › e2e/static-html.spec.ts:104:3 › static HTML metadata (no JavaScript) › the generated OG image is reachable (251ms)
+  ✓  178 [firefox] › e2e/static-html.spec.ts:110:3 › static HTML metadata (no JavaScript) › unpublished reportages do not get a static HTML entry (3ms)
+  ✓  179 [firefox] › e2e/story.spec.ts:11:3 › cinematic story engine › chapter navigation marks the active chapter and scrolls to it (1.4s)
+  ✓  180 [firefox] › e2e/story.spec.ts:28:3 › cinematic story engine › phage cycle is manually steppable and never auto-plays (1.6s)
+  ✓  181 [firefox] › e2e/story.spec.ts:49:3 › cinematic story engine › timeline station links jump to the verified event card (1.4s)
+  ✓  182 [firefox] › e2e/story.spec.ts:59:3 › cinematic story engine › institution filter separates research from treatment offers (3.3s)
+  ✓  183 [firefox] › e2e/story.spec.ts:73:3 › cinematic story engine › fact check opens and closes all answers (1.7s)
+  -  184 [firefox] › e2e/story.spec.ts:85:3 › cinematic story engine › sharing copies the link without external scripts
+  ✓  185 [firefox] › e2e/story.spec.ts:96:3 › cinematic story engine › mobile chapter dialog navigates without blocking reading (1.4s)
+  ✓  186 [firefox] › e2e/story.spec.ts:110:3 › cinematic story engine › keyboard users can drive the story controls (1.8s)
+  ✓  187 [firefox] › e2e/story.spec.ts:125:3 › cinematic story engine › light theme keeps every chapter visible before scrolling (1.1s)
+  ✓  188 [firefox] › e2e/story.spec.ts:153:3 › cinematic story engine › works with reduced motion and keeps all content (1.3s)
+  ✓  189 [firefox] › e2e/story.spec.ts:161:3 › cinematic story engine › has no horizontal overflow at all target widths (2.4s)
+  -  190 [firefox] › e2e/story.spec.ts:181:3 › cinematic story engine › captures the desktop chapters for the report
+  ✘  191 [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › home (de) has no serious or critical violations (9ms)
+  ✘  192 [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › archiv (de) has no serious or critical violations (7ms)
+  ✘  193 [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › reportage (de) has no serious or critical violations (8ms)
+  ✘  194 [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › ueber-uns (de) has no serious or critical violations (8ms)
+  ✘  195 [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › impressum (de) has no serious or critical violations (7ms)
+  ✘  196 [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › datenschutz (de) has no serious or critical violations (8ms)
+  ✘  197 [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › bildnachweis (de) has no serious or critical violations (8ms)
+  ✘  198 [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › home (en) has no serious or critical violations (8ms)
+  ✘  199 [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › archive (en) has no serious or critical violations (9ms)
+  ✘  200 [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › reportage (en) has no serious or critical violations (7ms)
+  ✘  201 [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › about (en) has no serious or critical violations (9ms)
+  ✘  202 [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › imprint (en) has no serious or critical violations (8ms)
+  ✘  203 [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › privacy (en) has no serious or critical violations (8ms)
+  ✘  204 [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › image credits (en) has no serious or critical violations (6ms)
+  ✘  205 [webkit] › e2e/accessibility.spec.ts:44:3 › accessibility (axe-core, WCAG 2.1 A/AA) › language switch is keyboard accessible and announces the current language (8ms)
+  ✘  206 [webkit] › e2e/accessibility.spec.ts:63:3 › accessibility (axe-core, WCAG 2.1 A/AA) › mobile menu is accessible at 390px (7ms)
+  ✘  207 [webkit] › e2e/i18n.spec.ts:11:3 › German/English internationalization › switches from the German story to the English story and keeps the anchor (5ms)
+  ✘  208 [webkit] › e2e/i18n.spec.ts:26:3 › German/English internationalization › switches back from English to German and keeps the anchor (3ms)
+  ✘  209 [webkit] › e2e/i18n.spec.ts:41:3 › German/English internationalization › English navigation reaches every English page (5ms)
+  ✘  210 [webkit] › e2e/i18n.spec.ts:66:3 › German/English internationalization › English story contains all seven chapters and every source (5ms)
+  ✘  211 [webkit] › e2e/i18n.spec.ts:91:3 › German/English internationalization › English phage cycle and fact check are fully interactive (5ms)
+  ✘  212 [webkit] › e2e/i18n.spec.ts:107:3 › German/English internationalization › English science numbers keep their denominator and caveat (4ms)
+  ✓  213 [webkit] › e2e/i18n.spec.ts:117:3 › German/English internationalization › direct English URLs serve English HTML before hydration (131ms)
+  ✓  214 [webkit] › e2e/i18n.spec.ts:144:3 › German/English internationalization › both Google verification files stay reachable (35ms)
+  ✘  215 [webkit] › e2e/i18n.spec.ts:152:3 › German/English internationalization › unpublished translations do not render or get indexed (3ms)
+  ✘  216 [webkit] › e2e/i18n.spec.ts:166:3 › German/English internationalization › English pages avoid horizontal overflow from 320 to 1440 px (4ms)
+  ✘  217 [webkit] › e2e/i18n.spec.ts:182:3 › German/English internationalization › English story works with reduced motion and keeps all content visible (5ms)
+  ✘  218 [webkit] › e2e/i18n.spec.ts:194:3 › German/English internationalization › captures visual acceptance screenshots in Chromium (4ms)
+  ✘  219 [webkit] › e2e/performance.spec.ts:7:3 › performance fundamentals › home keeps cumulative layout shift below 0.1 (9ms)
+  ✘  220 [webkit] › e2e/performance.spec.ts:27:3 › performance fundamentals › story page keeps cumulative layout shift below 0.1 (8ms)
+Bundle-Budget: JS 127.3 kB gzip, CSS 13.8 kB gzip
+  ✓  221 [webkit] › e2e/performance.spec.ts:47:3 › performance fundamentals › JS and CSS bundles stay within budget (28ms)
+  ✓  222 [webkit] › e2e/performance.spec.ts:66:3 › performance fundamentals › hero image variants use responsive widths (15ms)
+  ✘  223 [webkit] › e2e/release.spec.ts:11:3 › release readiness screenshots › archive at 1440px (3ms)
+  ✘  224 [webkit] › e2e/release.spec.ts:20:3 › release readiness screenshots › archive at 390px without overflow (4ms)
+  ✘  225 [webkit] › e2e/release.spec.ts:33:3 › release readiness screenshots › image credits at 1440px (5ms)
+  ✘  226 [webkit] › e2e/release.spec.ts:41:3 › release readiness screenshots › unknown reportage shows the 404 page with noindex (6ms)
+  ✘  227 [webkit] › e2e/release.spec.ts:51:3 › release readiness screenshots › reportage stays free of horizontal overflow at 768px (4ms)
+  ✘  228 [webkit] › e2e/reportagen.spec.ts:13:5 › cinematic home hero › renders without horizontal overflow at 320px (5ms)
+  ✘  229 [webkit] › e2e/reportagen.spec.ts:13:5 › cinematic home hero › renders without horizontal overflow at 390px (4ms)
+  ✘  230 [webkit] › e2e/reportagen.spec.ts:13:5 › cinematic home hero › renders without horizontal overflow at 768px (5ms)
+  ✘  231 [webkit] › e2e/reportagen.spec.ts:13:5 › cinematic home hero › renders without horizontal overflow at 1024px (5ms)
+  ✘  232 [webkit] › e2e/reportagen.spec.ts:13:5 › cinematic home hero › renders without horizontal overflow at 1440px (6ms)
+  ✘  233 [webkit] › e2e/reportagen.spec.ts:38:3 › cinematic home hero › CTA opens the phagen reportage (4ms)
+  ✘  234 [webkit] › e2e/reportagen.spec.ts:48:3 › cinematic home hero › secondary CTA scrolls to the explainer (4ms)
+  ✘  235 [webkit] › e2e/reportagen.spec.ts:57:3 › cinematic home hero › mobile menu navigates to the about page (4ms)
+  ✘  236 [webkit] › e2e/reportagen.spec.ts:70:3 › cinematic home hero › disables decorative particles for reduced motion (3ms)
+  ✘  237 [webkit] › e2e/reportagen.spec.ts:79:3 › cinematic home hero › every image exposes a non-empty alt text (5ms)
+  ✘  238 [webkit] › e2e/reportagen.spec.ts:90:3 › reportage page › shows all sections, 14 linked sources and the medical note (6ms)
+  ✘  239 [webkit] › e2e/reportagen.spec.ts:104:3 › reportage page › keeps deep links below the fixed header (4ms)
+  ✘  240 [webkit] › e2e/reportagen.spec.ts:111:3 › reportage page › has no horizontal overflow at 390px and captures the page (5ms)
+  ✘  241 [webkit] › e2e/reportagen.spec.ts:126:3 › reportage page › captures the desktop reportage (4ms)
+  ✘  242 [webkit] › e2e/reportagen.spec.ts:136:3 › about page › captures the editorial page at 1440px (5ms)
+  ✘  243 [webkit] › e2e/science.spec.ts:11:3 › living science background › flows downward continuously and is decorative (6ms)
+  ✘  244 [webkit] › e2e/science.spec.ts:36:3 › living science background › becomes static with reduced motion (4ms)
+  ✘  245 [webkit] › e2e/science.spec.ts:47:3 › living science background › appears in selected story gaps and keeps content above it (4ms)
+  ✘  246 [webkit] › e2e/science.spec.ts:65:3 › living science background › captures before/after evidence at 1440 and 390 (4ms)
+  ✘  247 [webkit] › e2e/seo.spec.ts:5:3 › SEO release preparation › home exposes canonical, Open Graph, Twitter and robots metadata (5ms)
+  ✘  248 [webkit] › e2e/seo.spec.ts:24:3 › SEO release preparation › English home exposes its own canonical, locale and hreflang (9ms)
+  ✘  249 [webkit] › e2e/seo.spec.ts:48:3 › SEO release preparation › reportage exposes NewsArticle JSON-LD and preloads the hero (7ms)
+  ✓  250 [webkit] › e2e/seo.spec.ts:63:3 › SEO release preparation › robots.txt is shipped and allows crawling (50ms)
+
+  ✓  251 [webkit] › e2e/seo.spec.ts:72:3 › SEO release preparation › sitemap includes legal pages and can exclude drafts (317ms)
+  ✓  252 [webkit] › e2e/seo.spec.ts:99:3 › SEO release preparation › sitemap rejects a missing or non-HTTPS domain (97ms)
+  ✓  253 [webkit] › e2e/seo.spec.ts:109:3 › SEO release preparation › hero image stays below the LCP budget (6ms)
+  ✘  254 [webkit] › e2e/seo.spec.ts:116:3 › SEO release preparation › largest contentful paint is measured locally (3ms)
+  ✓  255 [webkit] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › / has its own head before hydration (76ms)
+  ✓  256 [webkit] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /reportagen has its own head before hydration (31ms)
+  ✓  257 [webkit] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /reportagen/bakteriophagen has its own head before hydration (22ms)
+  ✓  258 [webkit] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /ueber-uns has its own head before hydration (24ms)
+  ✓  259 [webkit] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /impressum has its own head before hydration (18ms)
+  ✓  260 [webkit] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /datenschutz has its own head before hydration (24ms)
+  ✓  261 [webkit] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /bildnachweis has its own head before hydration (25ms)
+  ✓  262 [webkit] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /en has its own head before hydration (17ms)
+  ✓  263 [webkit] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /en/reportages has its own head before hydration (24ms)
+  ✓  264 [webkit] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /en/reportages/bacteriophages has its own head before hydration (16ms)
+  ✓  265 [webkit] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /en/about has its own head before hydration (22ms)
+  ✓  266 [webkit] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /en/imprint has its own head before hydration (18ms)
+  ✓  267 [webkit] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /en/privacy has its own head before hydration (14ms)
+  ✓  268 [webkit] › e2e/static-html.spec.ts:33:5 › static HTML metadata (no JavaScript) › /en/image-credits has its own head before hydration (18ms)
+  ✓  269 [webkit] › e2e/static-html.spec.ts:53:3 › static HTML metadata (no JavaScript) › reportage exposes article OG, image dimensions and NewsArticle JSON-LD (14ms)
+  ✓  270 [webkit] › e2e/static-html.spec.ts:72:3 › static HTML metadata (no JavaScript) › English article exposes English NewsArticle metadata without German canonical (14ms)
+  ✓  271 [webkit] › e2e/static-html.spec.ts:92:3 › static HTML metadata (no JavaScript) › social crawlers receive the reportage-specific card (15ms)
+  ✓  272 [webkit] › e2e/static-html.spec.ts:104:3 › static HTML metadata (no JavaScript) › the generated OG image is reachable (241ms)
+  ✓  273 [webkit] › e2e/static-html.spec.ts:110:3 › static HTML metadata (no JavaScript) › unpublished reportages do not get a static HTML entry (9ms)
+  ✘  274 [webkit] › e2e/story.spec.ts:11:3 › cinematic story engine › chapter navigation marks the active chapter and scrolls to it (3ms)
+  ✘  275 [webkit] › e2e/story.spec.ts:28:3 › cinematic story engine › phage cycle is manually steppable and never auto-plays (5ms)
+  ✘  276 [webkit] › e2e/story.spec.ts:49:3 › cinematic story engine › timeline station links jump to the verified event card (5ms)
+  ✘  277 [webkit] › e2e/story.spec.ts:59:3 › cinematic story engine › institution filter separates research from treatment offers (3ms)
+  ✘  278 [webkit] › e2e/story.spec.ts:73:3 › cinematic story engine › fact check opens and closes all answers (4ms)
+  ✘  279 [webkit] › e2e/story.spec.ts:85:3 › cinematic story engine › sharing copies the link without external scripts (5ms)
+  ✘  280 [webkit] › e2e/story.spec.ts:96:3 › cinematic story engine › mobile chapter dialog navigates without blocking reading (5ms)
+  ✘  281 [webkit] › e2e/story.spec.ts:110:3 › cinematic story engine › keyboard users can drive the story controls (4ms)
+  ✘  282 [webkit] › e2e/story.spec.ts:125:3 › cinematic story engine › light theme keeps every chapter visible before scrolling (5ms)
+  ✘  283 [webkit] › e2e/story.spec.ts:153:3 › cinematic story engine › works with reduced motion and keeps all content (5ms)
+  ✘  284 [webkit] › e2e/story.spec.ts:161:3 › cinematic story engine › has no horizontal overflow at all target widths (5ms)
+  ✘  285 [webkit] › e2e/story.spec.ts:181:3 › cinematic story engine › captures the desktop chapters for the report (4ms)
+
+
+  1) [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › home (de) has no serious or critical violations 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/accessibility-accessibilit-a74a3-ious-or-critical-violations-webkit/error-context.md
+
+  2) [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › archiv (de) has no serious or critical violations 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/accessibility-accessibilit-a23ae-ious-or-critical-violations-webkit/error-context.md
+
+  3) [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › reportage (de) has no serious or critical violations 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/accessibility-accessibilit-24050-ious-or-critical-violations-webkit/error-context.md
+
+  4) [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › ueber-uns (de) has no serious or critical violations 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/accessibility-accessibilit-c96b8-ious-or-critical-violations-webkit/error-context.md
+
+  5) [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › impressum (de) has no serious or critical violations 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/accessibility-accessibilit-a2f23-ious-or-critical-violations-webkit/error-context.md
+
+  6) [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › datenschutz (de) has no serious or critical violations 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/accessibility-accessibilit-13d2a-ious-or-critical-violations-webkit/error-context.md
+
+  7) [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › bildnachweis (de) has no serious or critical violations 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/accessibility-accessibilit-51b31-ious-or-critical-violations-webkit/error-context.md
+
+  8) [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › home (en) has no serious or critical violations 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/accessibility-accessibilit-f0e92-ious-or-critical-violations-webkit/error-context.md
+
+  9) [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › archive (en) has no serious or critical violations 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/accessibility-accessibilit-fb2ee-ious-or-critical-violations-webkit/error-context.md
+
+  10) [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › reportage (en) has no serious or critical violations 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/accessibility-accessibilit-d903e-ious-or-critical-violations-webkit/error-context.md
+
+  11) [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › about (en) has no serious or critical violations 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/accessibility-accessibilit-f222d-ious-or-critical-violations-webkit/error-context.md
+
+  12) [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › imprint (en) has no serious or critical violations 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/accessibility-accessibilit-6f052-ious-or-critical-violations-webkit/error-context.md
+
+  13) [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › privacy (en) has no serious or critical violations 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/accessibility-accessibilit-a7649-ious-or-critical-violations-webkit/error-context.md
+
+  14) [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › image credits (en) has no serious or critical violations 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/accessibility-accessibilit-eac7a-ious-or-critical-violations-webkit/error-context.md
+
+  15) [webkit] › e2e/accessibility.spec.ts:44:3 › accessibility (axe-core, WCAG 2.1 A/AA) › language switch is keyboard accessible and announces the current language 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/accessibility-accessibilit-e2e67-ounces-the-current-language-webkit/error-context.md
+
+  16) [webkit] › e2e/accessibility.spec.ts:63:3 › accessibility (axe-core, WCAG 2.1 A/AA) › mobile menu is accessible at 390px 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/accessibility-accessibilit-38003-menu-is-accessible-at-390px-webkit/error-context.md
+
+  17) [webkit] › e2e/i18n.spec.ts:11:3 › German/English internationalization › switches from the German story to the English story and keeps the anchor 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/i18n-German-English-intern-706ce--story-and-keeps-the-anchor-webkit/error-context.md
+
+  18) [webkit] › e2e/i18n.spec.ts:26:3 › German/English internationalization › switches back from English to German and keeps the anchor 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/i18n-German-English-intern-e340c-German-and-keeps-the-anchor-webkit/error-context.md
+
+  19) [webkit] › e2e/i18n.spec.ts:41:3 › German/English internationalization › English navigation reaches every English page 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/i18n-German-English-intern-ad1aa--reaches-every-English-page-webkit/error-context.md
+
+  20) [webkit] › e2e/i18n.spec.ts:66:3 › German/English internationalization › English story contains all seven chapters and every source 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/i18n-German-English-intern-cfe08-n-chapters-and-every-source-webkit/error-context.md
+
+  21) [webkit] › e2e/i18n.spec.ts:91:3 › German/English internationalization › English phage cycle and fact check are fully interactive 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/i18n-German-English-intern-81657-check-are-fully-interactive-webkit/error-context.md
+
+  22) [webkit] › e2e/i18n.spec.ts:107:3 › German/English internationalization › English science numbers keep their denominator and caveat 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/i18n-German-English-intern-b5d89-heir-denominator-and-caveat-webkit/error-context.md
+
+  23) [webkit] › e2e/i18n.spec.ts:152:3 › German/English internationalization › unpublished translations do not render or get indexed 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/i18n-German-English-intern-0ce82-o-not-render-or-get-indexed-webkit/error-context.md
+
+  24) [webkit] › e2e/i18n.spec.ts:166:3 › German/English internationalization › English pages avoid horizontal overflow from 320 to 1440 px 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/i18n-German-English-intern-83754-verflow-from-320-to-1440-px-webkit/error-context.md
+
+  25) [webkit] › e2e/i18n.spec.ts:182:3 › German/English internationalization › English story works with reduced motion and keeps all content visible 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/i18n-German-English-intern-62473-d-keeps-all-content-visible-webkit/error-context.md
+
+  26) [webkit] › e2e/i18n.spec.ts:194:3 › German/English internationalization › captures visual acceptance screenshots in Chromium 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/i18n-German-English-intern-be4fa-nce-screenshots-in-Chromium-webkit/error-context.md
+
+  27) [webkit] › e2e/performance.spec.ts:7:3 › performance fundamentals › home keeps cumulative layout shift below 0.1 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/performance-performance-fu-e8b2c-tive-layout-shift-below-0-1-webkit/error-context.md
+
+  28) [webkit] › e2e/performance.spec.ts:27:3 › performance fundamentals › story page keeps cumulative layout shift below 0.1 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/performance-performance-fu-e197a-tive-layout-shift-below-0-1-webkit/error-context.md
+
+  29) [webkit] › e2e/release.spec.ts:11:3 › release readiness screenshots › archive at 1440px ──────
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/release-release-readiness-screenshots-archive-at-1440px-webkit/error-context.md
+
+  30) [webkit] › e2e/release.spec.ts:20:3 › release readiness screenshots › archive at 390px without overflow 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/release-release-readiness--2ee35-e-at-390px-without-overflow-webkit/error-context.md
+
+  31) [webkit] › e2e/release.spec.ts:33:3 › release readiness screenshots › image credits at 1440px 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/release-release-readiness--513be-ots-image-credits-at-1440px-webkit/error-context.md
+
+  32) [webkit] › e2e/release.spec.ts:41:3 › release readiness screenshots › unknown reportage shows the 404 page with noindex 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/release-release-readiness--7f5ac-s-the-404-page-with-noindex-webkit/error-context.md
+
+  33) [webkit] › e2e/release.spec.ts:51:3 › release readiness screenshots › reportage stays free of horizontal overflow at 768px 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/release-release-readiness--86a71-orizontal-overflow-at-768px-webkit/error-context.md
+
+  34) [webkit] › e2e/reportagen.spec.ts:13:5 › cinematic home hero › renders without horizontal overflow at 320px 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/reportagen-cinematic-home--e2fcb-orizontal-overflow-at-320px-webkit/error-context.md
+
+  35) [webkit] › e2e/reportagen.spec.ts:13:5 › cinematic home hero › renders without horizontal overflow at 390px 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/reportagen-cinematic-home--e516f-orizontal-overflow-at-390px-webkit/error-context.md
+
+  36) [webkit] › e2e/reportagen.spec.ts:13:5 › cinematic home hero › renders without horizontal overflow at 768px 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/reportagen-cinematic-home--c699b-orizontal-overflow-at-768px-webkit/error-context.md
+
+  37) [webkit] › e2e/reportagen.spec.ts:13:5 › cinematic home hero › renders without horizontal overflow at 1024px 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/reportagen-cinematic-home--1af13-rizontal-overflow-at-1024px-webkit/error-context.md
+
+  38) [webkit] › e2e/reportagen.spec.ts:13:5 › cinematic home hero › renders without horizontal overflow at 1440px 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/reportagen-cinematic-home--d6bfa-rizontal-overflow-at-1440px-webkit/error-context.md
+
+  39) [webkit] › e2e/reportagen.spec.ts:38:3 › cinematic home hero › CTA opens the phagen reportage 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/reportagen-cinematic-home--d658c--opens-the-phagen-reportage-webkit/error-context.md
+
+  40) [webkit] › e2e/reportagen.spec.ts:48:3 › cinematic home hero › secondary CTA scrolls to the explainer 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/reportagen-cinematic-home--54594-TA-scrolls-to-the-explainer-webkit/error-context.md
+
+  41) [webkit] › e2e/reportagen.spec.ts:57:3 › cinematic home hero › mobile menu navigates to the about page 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/reportagen-cinematic-home--418ed-navigates-to-the-about-page-webkit/error-context.md
+
+  42) [webkit] › e2e/reportagen.spec.ts:70:3 › cinematic home hero › disables decorative particles for reduced motion 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/reportagen-cinematic-home--4b928-articles-for-reduced-motion-webkit/error-context.md
+
+  43) [webkit] › e2e/reportagen.spec.ts:79:3 › cinematic home hero › every image exposes a non-empty alt text 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/reportagen-cinematic-home--ca8ac-xposes-a-non-empty-alt-text-webkit/error-context.md
+
+  44) [webkit] › e2e/reportagen.spec.ts:90:3 › reportage page › shows all sections, 14 linked sources and the medical note 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/reportagen-reportage-page--358a1-ources-and-the-medical-note-webkit/error-context.md
+
+  45) [webkit] › e2e/reportagen.spec.ts:104:3 › reportage page › keeps deep links below the fixed header 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/reportagen-reportage-page--8e886-inks-below-the-fixed-header-webkit/error-context.md
+
+  46) [webkit] › e2e/reportagen.spec.ts:111:3 › reportage page › has no horizontal overflow at 390px and captures the page 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/reportagen-reportage-page--8eba1-390px-and-captures-the-page-webkit/error-context.md
+
+  47) [webkit] › e2e/reportagen.spec.ts:126:3 › reportage page › captures the desktop reportage ────
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/reportagen-reportage-page-captures-the-desktop-reportage-webkit/error-context.md
+
+  48) [webkit] › e2e/reportagen.spec.ts:136:3 › about page › captures the editorial page at 1440px ─
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/reportagen-about-page-captures-the-editorial-page-at-1440px-webkit/error-context.md
+
+  49) [webkit] › e2e/science.spec.ts:11:3 › living science background › flows downward continuously and is decorative 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/science-living-science-bac-5bcb0-tinuously-and-is-decorative-webkit/error-context.md
+
+  50) [webkit] › e2e/science.spec.ts:36:3 › living science background › becomes static with reduced motion 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/science-living-science-bac-bf714--static-with-reduced-motion-webkit/error-context.md
+
+  51) [webkit] › e2e/science.spec.ts:47:3 › living science background › appears in selected story gaps and keeps content above it 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/science-living-science-bac-17832--and-keeps-content-above-it-webkit/error-context.md
+
+  52) [webkit] › e2e/science.spec.ts:65:3 › living science background › captures before/after evidence at 1440 and 390 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/science-living-science-bac-35e82-er-evidence-at-1440-and-390-webkit/error-context.md
+
+  53) [webkit] › e2e/seo.spec.ts:5:3 › SEO release preparation › home exposes canonical, Open Graph, Twitter and robots metadata 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/seo-SEO-release-preparatio-39410-Twitter-and-robots-metadata-webkit/error-context.md
+
+  54) [webkit] › e2e/seo.spec.ts:24:3 › SEO release preparation › English home exposes its own canonical, locale and hreflang 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/seo-SEO-release-preparatio-f2ba8-nonical-locale-and-hreflang-webkit/error-context.md
+
+  55) [webkit] › e2e/seo.spec.ts:48:3 › SEO release preparation › reportage exposes NewsArticle JSON-LD and preloads the hero 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/seo-SEO-release-preparatio-6942a-ON-LD-and-preloads-the-hero-webkit/error-context.md
+
+  56) [webkit] › e2e/seo.spec.ts:116:3 › SEO release preparation › largest contentful paint is measured locally 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/seo-SEO-release-preparatio-8fc72-l-paint-is-measured-locally-webkit/error-context.md
+
+  57) [webkit] › e2e/story.spec.ts:11:3 › cinematic story engine › chapter navigation marks the active chapter and scrolls to it 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/story-cinematic-story-engi-6cbe7-e-chapter-and-scrolls-to-it-webkit/error-context.md
+
+  58) [webkit] › e2e/story.spec.ts:28:3 › cinematic story engine › phage cycle is manually steppable and never auto-plays 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/story-cinematic-story-engi-225af-ppable-and-never-auto-plays-webkit/error-context.md
+
+  59) [webkit] › e2e/story.spec.ts:49:3 › cinematic story engine › timeline station links jump to the verified event card 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/story-cinematic-story-engi-08c45--to-the-verified-event-card-webkit/error-context.md
+
+  60) [webkit] › e2e/story.spec.ts:59:3 › cinematic story engine › institution filter separates research from treatment offers 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/story-cinematic-story-engi-55c5f-earch-from-treatment-offers-webkit/error-context.md
+
+  61) [webkit] › e2e/story.spec.ts:73:3 › cinematic story engine › fact check opens and closes all answers 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/story-cinematic-story-engi-6765c-pens-and-closes-all-answers-webkit/error-context.md
+
+  62) [webkit] › e2e/story.spec.ts:85:3 › cinematic story engine › sharing copies the link without external scripts 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/story-cinematic-story-engi-dd223-nk-without-external-scripts-webkit/error-context.md
+
+  63) [webkit] › e2e/story.spec.ts:96:3 › cinematic story engine › mobile chapter dialog navigates without blocking reading 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/story-cinematic-story-engi-640f4-es-without-blocking-reading-webkit/error-context.md
+
+  64) [webkit] › e2e/story.spec.ts:110:3 › cinematic story engine › keyboard users can drive the story controls 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/story-cinematic-story-engi-71e8e-an-drive-the-story-controls-webkit/error-context.md
+
+  65) [webkit] › e2e/story.spec.ts:125:3 › cinematic story engine › light theme keeps every chapter visible before scrolling 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/story-cinematic-story-engi-1da52-er-visible-before-scrolling-webkit/error-context.md
+
+  66) [webkit] › e2e/story.spec.ts:153:3 › cinematic story engine › works with reduced motion and keeps all content 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/story-cinematic-story-engi-9da10-otion-and-keeps-all-content-webkit/error-context.md
+
+  67) [webkit] › e2e/story.spec.ts:161:3 › cinematic story engine › has no horizontal overflow at all target widths 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/story-cinematic-story-engi-250fe-erflow-at-all-target-widths-webkit/error-context.md
+
+  68) [webkit] › e2e/story.spec.ts:181:3 › cinematic story engine › captures the desktop chapters for the report 
+
+    Error: browserType.launch: 
+    ╔══════════════════════════════════════════════════════╗
+    ║ Host system is missing dependencies to run browsers. ║
+    ║ Please install them with the following command:      ║
+    ║                                                      ║
+    ║     sudo npx playwright install-deps                 ║
+    ║                                                      ║
+    ║ Alternatively, use apt:                              ║
+    ║     sudo apt-get install libavif16                   ║
+    ║                                                      ║
+    ║ <3 Playwright Team                                   ║
+    ╚══════════════════════════════════════════════════════╝
+
+    Error Context: test-results/story-cinematic-story-engi-2b2e2-top-chapters-for-the-report-webkit/error-context.md
+
+  68 failed
+    [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › home (de) has no serious or critical violations 
+    [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › archiv (de) has no serious or critical violations 
+    [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › reportage (de) has no serious or critical violations 
+    [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › ueber-uns (de) has no serious or critical violations 
+    [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › impressum (de) has no serious or critical violations 
+    [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › datenschutz (de) has no serious or critical violations 
+    [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › bildnachweis (de) has no serious or critical violations 
+    [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › home (en) has no serious or critical violations 
+    [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › archive (en) has no serious or critical violations 
+    [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › reportage (en) has no serious or critical violations 
+    [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › about (en) has no serious or critical violations 
+    [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › imprint (en) has no serious or critical violations 
+    [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › privacy (en) has no serious or critical violations 
+    [webkit] › e2e/accessibility.spec.ts:23:5 › accessibility (axe-core, WCAG 2.1 A/AA) › image credits (en) has no serious or critical violations 
+    [webkit] › e2e/accessibility.spec.ts:44:3 › accessibility (axe-core, WCAG 2.1 A/AA) › language switch is keyboard accessible and announces the current language 
+    [webkit] › e2e/accessibility.spec.ts:63:3 › accessibility (axe-core, WCAG 2.1 A/AA) › mobile menu is accessible at 390px 
+    [webkit] › e2e/i18n.spec.ts:11:3 › German/English internationalization › switches from the German story to the English story and keeps the anchor 
+    [webkit] › e2e/i18n.spec.ts:26:3 › German/English internationalization › switches back from English to German and keeps the anchor 
+    [webkit] › e2e/i18n.spec.ts:41:3 › German/English internationalization › English navigation reaches every English page 
+    [webkit] › e2e/i18n.spec.ts:66:3 › German/English internationalization › English story contains all seven chapters and every source 
+    [webkit] › e2e/i18n.spec.ts:91:3 › German/English internationalization › English phage cycle and fact check are fully interactive 
+    [webkit] › e2e/i18n.spec.ts:107:3 › German/English internationalization › English science numbers keep their denominator and caveat 
+    [webkit] › e2e/i18n.spec.ts:152:3 › German/English internationalization › unpublished translations do not render or get indexed 
+    [webkit] › e2e/i18n.spec.ts:166:3 › German/English internationalization › English pages avoid horizontal overflow from 320 to 1440 px 
+    [webkit] › e2e/i18n.spec.ts:182:3 › German/English internationalization › English story works with reduced motion and keeps all content visible 
+    [webkit] › e2e/i18n.spec.ts:194:3 › German/English internationalization › captures visual acceptance screenshots in Chromium 
+    [webkit] › e2e/performance.spec.ts:7:3 › performance fundamentals › home keeps cumulative layout shift below 0.1 
+    [webkit] › e2e/performance.spec.ts:27:3 › performance fundamentals › story page keeps cumulative layout shift below 0.1 
+    [webkit] › e2e/release.spec.ts:11:3 › release readiness screenshots › archive at 1440px ────────
+    [webkit] › e2e/release.spec.ts:20:3 › release readiness screenshots › archive at 390px without overflow 
+    [webkit] › e2e/release.spec.ts:33:3 › release readiness screenshots › image credits at 1440px ──
+    [webkit] › e2e/release.spec.ts:41:3 › release readiness screenshots › unknown reportage shows the 404 page with noindex 
+    [webkit] › e2e/release.spec.ts:51:3 › release readiness screenshots › reportage stays free of horizontal overflow at 768px 
+    [webkit] › e2e/reportagen.spec.ts:13:5 › cinematic home hero › renders without horizontal overflow at 320px 
+    [webkit] › e2e/reportagen.spec.ts:13:5 › cinematic home hero › renders without horizontal overflow at 390px 
+    [webkit] › e2e/reportagen.spec.ts:13:5 › cinematic home hero › renders without horizontal overflow at 768px 
+    [webkit] › e2e/reportagen.spec.ts:13:5 › cinematic home hero › renders without horizontal overflow at 1024px 
+    [webkit] › e2e/reportagen.spec.ts:13:5 › cinematic home hero › renders without horizontal overflow at 1440px 
+    [webkit] › e2e/reportagen.spec.ts:38:3 › cinematic home hero › CTA opens the phagen reportage ──
+    [webkit] › e2e/reportagen.spec.ts:48:3 › cinematic home hero › secondary CTA scrolls to the explainer 
+    [webkit] › e2e/reportagen.spec.ts:57:3 › cinematic home hero › mobile menu navigates to the about page 
+    [webkit] › e2e/reportagen.spec.ts:70:3 › cinematic home hero › disables decorative particles for reduced motion 
+    [webkit] › e2e/reportagen.spec.ts:79:3 › cinematic home hero › every image exposes a non-empty alt text 
+    [webkit] › e2e/reportagen.spec.ts:90:3 › reportage page › shows all sections, 14 linked sources and the medical note 
+    [webkit] › e2e/reportagen.spec.ts:104:3 › reportage page › keeps deep links below the fixed header 
+    [webkit] › e2e/reportagen.spec.ts:111:3 › reportage page › has no horizontal overflow at 390px and captures the page 
+    [webkit] › e2e/reportagen.spec.ts:126:3 › reportage page › captures the desktop reportage ──────
+    [webkit] › e2e/reportagen.spec.ts:136:3 › about page › captures the editorial page at 1440px ───
+    [webkit] › e2e/science.spec.ts:11:3 › living science background › flows downward continuously and is decorative 
+    [webkit] › e2e/science.spec.ts:36:3 › living science background › becomes static with reduced motion 
+    [webkit] › e2e/science.spec.ts:47:3 › living science background › appears in selected story gaps and keeps content above it 
+    [webkit] › e2e/science.spec.ts:65:3 › living science background › captures before/after evidence at 1440 and 390 
+    [webkit] › e2e/seo.spec.ts:5:3 › SEO release preparation › home exposes canonical, Open Graph, Twitter and robots metadata 
+    [webkit] › e2e/seo.spec.ts:24:3 › SEO release preparation › English home exposes its own canonical, locale and hreflang 
+    [webkit] › e2e/seo.spec.ts:48:3 › SEO release preparation › reportage exposes NewsArticle JSON-LD and preloads the hero 
+    [webkit] › e2e/seo.spec.ts:116:3 › SEO release preparation › largest contentful paint is measured locally 
+    [webkit] › e2e/story.spec.ts:11:3 › cinematic story engine › chapter navigation marks the active chapter and scrolls to it 
+    [webkit] › e2e/story.spec.ts:28:3 › cinematic story engine › phage cycle is manually steppable and never auto-plays 
+    [webkit] › e2e/story.spec.ts:49:3 › cinematic story engine › timeline station links jump to the verified event card 
+    [webkit] › e2e/story.spec.ts:59:3 › cinematic story engine › institution filter separates research from treatment offers 
+    [webkit] › e2e/story.spec.ts:73:3 › cinematic story engine › fact check opens and closes all answers 
+    [webkit] › e2e/story.spec.ts:85:3 › cinematic story engine › sharing copies the link without external scripts 
+    [webkit] › e2e/story.spec.ts:96:3 › cinematic story engine › mobile chapter dialog navigates without blocking reading 
+    [webkit] › e2e/story.spec.ts:110:3 › cinematic story engine › keyboard users can drive the story controls 
+    [webkit] › e2e/story.spec.ts:125:3 › cinematic story engine › light theme keeps every chapter visible before scrolling 
+    [webkit] › e2e/story.spec.ts:153:3 › cinematic story engine › works with reduced motion and keeps all content 
+    [webkit] › e2e/story.spec.ts:161:3 › cinematic story engine › has no horizontal overflow at all target widths 
+    [webkit] › e2e/story.spec.ts:181:3 › cinematic story engine › captures the desktop chapters for the report 
+  4 skipped
+  213 passed (5.3m)
