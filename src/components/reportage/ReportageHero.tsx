@@ -1,10 +1,13 @@
 import type { CSSProperties } from 'react';
 import { Link } from 'react-router-dom';
 import type { Reportage } from '../../content/types';
+import { formatReadingTime } from '../../i18n/format';
+import { useLocale } from '../../i18n/locale-context';
 import { HeroPicture } from '../hero/CinematicHero';
 import { ParticleField } from '../ui/ParticleField';
 
 export function ReportageHero({ reportage }: { reportage: Reportage }) {
+  const { locale, messages, staticPath } = useLocale();
   const accentStyle = {
     '--accent': reportage.accent.primary,
     '--accent-2': reportage.accent.secondary,
@@ -20,12 +23,12 @@ export function ReportageHero({ reportage }: { reportage: Reportage }) {
       </div>
 
       <div className="container article-hero__inner">
-        <nav className="breadcrumbs" aria-label="Brotkrumen">
-          <Link to="/">Start</Link>
+        <nav className="breadcrumbs" aria-label={messages.reportage.breadcrumbs}>
+          <Link to={staticPath('home')}>{messages.reportage.breadcrumbHome}</Link>
           <span aria-hidden="true">/</span>
-          <Link to="/#reportagen">Reportagen</Link>
+          <Link to={staticPath('archive')}>{messages.reportage.breadcrumbReportages}</Link>
           <span aria-hidden="true">/</span>
-          <span aria-current="page">Bakteriophagen</span>
+          <span aria-current="page">{messages.footer.bacteriophages}</span>
         </nav>
 
         <p className="hero__eyebrow">
@@ -36,13 +39,18 @@ export function ReportageHero({ reportage }: { reportage: Reportage }) {
         <h1 className="article-hero__title">{reportage.title}</h1>
         <p className="article-hero__dek">{reportage.teaser}</p>
 
-        <ul className="article-hero__meta" aria-label="Artikelinformationen">
-          <li>Forschung: {reportage.researchDate}</li>
-          <li>Lesezeit {reportage.readingTime}</li>
-          <li>Quellenbasiert · {reportage.sources.length} Quellen</li>
+        <ul className="article-hero__meta" aria-label={messages.reportage.articleInfo}>
+          <li>
+            {messages.common.research}: {reportage.researchDate}
+          </li>
+          <li>{formatReadingTime(locale, messages, reportage.readingTime)}</li>
+          <li>
+            {messages.reportage.sourceBased} · {reportage.sources.length}{' '}
+            {messages.common.sources}
+          </li>
         </ul>
 
-        <ul className="tag-list" aria-label="Themen">
+        <ul className="tag-list" aria-label={messages.reportage.topics}>
           {reportage.tags.map((tag) => (
             <li key={tag}>{tag}</li>
           ))}

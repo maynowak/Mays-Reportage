@@ -1,14 +1,17 @@
 import type { Block, Section } from '../../content/types';
+import { sourceLabel } from '../../content/types';
+import { useLocale } from '../../i18n/locale-context';
 import { IconArrow, IconExternal } from '../ui/icons';
 
 function Callout({ block }: { block: Extract<Block, { kind: 'callout' }> }) {
+  const { messages } = useLocale();
   return (
     <aside className={`callout callout--${block.tone}`}>
       <h3 className="callout__title">{block.title}</h3>
       <p>{block.text}</p>
       {block.source && (
         <a className="callout__source" href="#quellen">
-          Quelle: {block.source}
+          {messages.article.sourcePrefix} {block.source}
         </a>
       )}
     </aside>
@@ -108,6 +111,7 @@ function ListBlock({ block }: { block: Extract<Block, { kind: 'list' }> }) {
 }
 
 function Entries({ block }: { block: Extract<Block, { kind: 'entries' }> }) {
+  const { messages } = useLocale();
   return (
     <div className="entries">
       <h3 className="block-title">{block.title}</h3>
@@ -119,7 +123,11 @@ function Entries({ block }: { block: Extract<Block, { kind: 'entries' }> }) {
             </span>
             <h4>{item.title}</h4>
             <p>{item.text}</p>
-            {item.source && <span className="entry-card__source">Quelle: {item.source}</span>}
+            {item.source && (
+              <span className="entry-card__source">
+                {messages.article.sourcePrefix} {item.source}
+              </span>
+            )}
           </article>
         ))}
       </div>
@@ -128,20 +136,21 @@ function Entries({ block }: { block: Extract<Block, { kind: 'entries' }> }) {
 }
 
 function Sources({ block }: { block: Extract<Block, { kind: 'sources' }> }) {
+  const { locale, messages } = useLocale();
   return (
     <ol className="source-list">
       {block.items.map((source) => (
         <li key={source.id} className="source-list__item" id={`quelle-${source.id.toLowerCase()}`}>
           <span className="source-list__id">{source.id}</span>
           <div>
-            <span className="source-list__label">{source.label}</span>
+            <span className="source-list__label">{sourceLabel(source, locale)}</span>
             <a
               className="source-list__link"
               href={source.url}
               target="_blank"
               rel="noreferrer noopener"
             >
-              Originalquelle öffnen
+              {messages.article.openOriginalSource}
               <IconExternal className="source-list__icon" />
             </a>
           </div>
@@ -192,9 +201,10 @@ export function ArticleSection({ section }: { section: Section }) {
 }
 
 export function SourceRefLink() {
+  const { messages } = useLocale();
   return (
     <a className="inline-link" href="#quellen">
-      Quellen <IconArrow className="inline-link__icon" />
+      {messages.common.sources} <IconArrow className="inline-link__icon" />
     </a>
   );
 }

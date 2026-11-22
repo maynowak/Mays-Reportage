@@ -3,6 +3,8 @@ import { NeonButton } from '../components/ui/NeonButton';
 import { ScienceBand } from '../components/science/ScienceBand';
 import { IconArrow } from '../components/ui/icons';
 import { usePrefersReducedMotion } from '../hooks/usePrefersReducedMotion';
+import { formatTemplate } from '../i18n/format';
+import { useLocale } from '../i18n/locale-context';
 import type { Story } from './types';
 import { ShareBar } from './components/ShareBar';
 import { StoryChapterFrame } from './components/StoryChapterFrame';
@@ -17,12 +19,13 @@ export function StoryReader({
   researchDate: string;
 }) {
   const reducedMotion = usePrefersReducedMotion();
+  const { messages, staticPath } = useLocale();
 
   return (
     <div className="container story-layout">
       <StoryChapterNav chapters={story.chapters} />
 
-      <article className="story" aria-label="Reportagetext">
+      <article className="story" aria-label={messages.story.articleAria}>
         {story.chapters.map((chapter, index) => (
           <Fragment key={chapter.id}>
             <StoryChapterFrame
@@ -43,7 +46,7 @@ export function StoryReader({
             +
           </span>
           <div>
-            <h2 id="medical-note-title">Medizinischer Hinweis</h2>
+            <h2 id="medical-note-title">{messages.story.medicalNoteTitle}</h2>
             <p>{story.medicalNote}</p>
           </div>
         </aside>
@@ -52,11 +55,11 @@ export function StoryReader({
 
         <footer className="story-footer">
           <p>
-            Recherche und Quellenprüfung: {researchDate}. Die Darstellung ist eine
-            wissenschaftsjournalistische Einordnung, keine Therapieempfehlung.
+            {formatTemplate(messages.story.footerResearch, { date: researchDate })}{' '}
+            {messages.story.footerText}
           </p>
-          <NeonButton variant="ghost" to="/reportagen">
-            Alle Reportagen
+          <NeonButton variant="ghost" to={staticPath('archive')}>
+            {messages.story.allReportages}
             <IconArrow className="btn__icon" />
           </NeonButton>
         </footer>

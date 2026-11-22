@@ -1,31 +1,34 @@
 import { Link } from 'react-router-dom';
+import { getFeaturedReportage } from '../content/reportagen';
+import { useLocale } from '../i18n/locale-context';
 import { useSeo } from '../lib/seo';
 
 export function NotFoundPage() {
+  const { locale, messages, staticPath, reportagePath } = useLocale();
+  const featured = getFeaturedReportage(locale);
+
   useSeo({
-    title: 'Seite nicht gefunden — Mays-Reportagen',
-    description: 'Diese Seite wurde nicht gefunden.',
-    canonicalPath: '/404',
+    title: messages.seo.notFound.title,
+    description: messages.seo.notFound.description,
+    canonicalPath: `${staticPath('home') === '/' ? '' : staticPath('home')}/404`,
+    locale,
     image: '/media/phagen/og-phagen.jpg',
-    imageAlt: 'Mays-Reportagen',
+    imageAlt: messages.common.siteName,
     noIndex: true,
   });
 
   return (
     <div className="page not-found">
       <div className="container not-found__inner">
-        <p className="section-kicker">404</p>
-        <h1>Diese Seite ist noch nicht entdeckt.</h1>
-        <p>
-          Vielleicht liegt sie noch im Teich. Sicher ist: Die aktuelle Titelgeschichte wartet
-          bereits auf Sie.
-        </p>
+        <p className="section-kicker">{messages.notFound.kicker}</p>
+        <h1>{messages.notFound.title}</h1>
+        <p>{messages.notFound.text}</p>
         <div className="not-found__actions">
-          <Link className="btn btn--primary" to="/">
-            Zur Startseite
+          <Link className="btn btn--primary" to={staticPath('home')}>
+            {messages.notFound.home}
           </Link>
-          <Link className="btn btn--ghost" to="/reportagen/bakteriophagen">
-            Bakteriophagen lesen
+          <Link className="btn btn--ghost" to={reportagePath(featured.slug)}>
+            {messages.notFound.read}
           </Link>
         </div>
       </div>

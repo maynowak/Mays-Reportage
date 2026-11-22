@@ -7,51 +7,36 @@ import { IconArrow } from '../components/ui/icons';
 import {
   getFeaturedReportage,
   listPublishedReportagen,
-  site,
-  upcomingReportagen,
+  listUpcoming,
 } from '../content/reportagen';
+import { formatReadingTime } from '../i18n/format';
+import { useLocale } from '../i18n/locale-context';
+import { STATIC_ROUTES } from '../i18n/routes';
 import { useSeo } from '../lib/seo';
 import { buildWebsiteJsonLd } from '../lib/structured-data';
 
-const EXPLAINERS = [
-  {
-    title: 'Erreger erkennen',
-    text: 'Eine klinische Probe bestimmt das Bakterium, das die Infektion verursacht – nicht der Wohnort entscheidet.',
-    target: 'biologie',
-  },
-  {
-    title: 'Phagen matchen',
-    text: 'Speziallabore prüfen, welche Bakteriophagen genau diesen Stamm angreifen und vermehren sie kontrolliert.',
-    target: 'biologie',
-  },
-  {
-    title: 'Geprüft anwenden',
-    text: 'Reinigung, Qualität und Dosierung liegen in ärztlicher Verantwortung – oft zusammen mit Antibiotika.',
-    target: 'forschung',
-  },
-  {
-    title: 'Grenzen verstehen',
-    text: 'Warum Phagentherapie kein zugelassenes Standardverfahren ist und was Studien wirklich zeigen.',
-    target: 'forschung',
-  },
-];
-
 export function HomePage() {
-  const featured = getFeaturedReportage();
-  const published = listPublishedReportagen();
+  const { locale, messages, staticPath, reportagePath } = useLocale();
+  const featured = getFeaturedReportage(locale);
+  const published = listPublishedReportagen(locale);
+  const upcoming = listUpcoming(locale);
+  const storyPath = reportagePath(featured.slug);
 
   useSeo({
-    title: site.title,
-    description: site.description,
-    canonicalPath: '/',
+    title: messages.seo.home.title,
+    description: messages.seo.home.description,
+    canonicalPath: staticPath('home'),
+    locale,
+    alternates: STATIC_ROUTES.home,
     image: featured.hero.ogImage,
     imageAlt: featured.hero.alt,
     preloadImage: '/media/phagen/phagen-hero-1280.webp',
     preloadSrcSet: featured.hero.srcSet,
     jsonLd: buildWebsiteJsonLd({
-      name: site.name,
-      description: site.description,
-      path: '/',
+      name: messages.common.siteName,
+      description: messages.seo.home.description,
+      path: staticPath('home'),
+      locale,
     }),
   });
 
@@ -60,7 +45,7 @@ export function HomePage() {
       <CinematicHero reportage={featured} flushBottom />
       <ScienceBand variant="transition" />
 
-      <section className="facts" aria-label="Zahlen zur Titelgeschichte">
+      <section className="facts" aria-label={messages.home.factsAria}>
         <div className="container facts__grid">
           {featured.facts.map((fact) => (
             <div className="fact" key={fact.label}>
@@ -70,29 +55,25 @@ export function HomePage() {
             </div>
           ))}
         </div>
-        <p className="container facts__source">
-          * Ergebnisse einer internationalen Studie (Pirnay et al., Nature Microbiology, 2024).
-          Keine allgemeine Heilungswahrscheinlichkeit.
-        </p>
+        <p className="container facts__source">{messages.home.factsSource}</p>
       </section>
 
       <section className="positioning" aria-labelledby="positioning-title" id="magazin">
         <div className="container positioning__grid">
           <div className="positioning__copy">
-            <p className="section-kicker">Das Magazin</p>
-            <h2 id="positioning-title">Geschichten, die bewegen. <br />Wissen, das bleibt.</h2>
-            <p>
-              Mays-Reportagen ist ein unabhängiges, kostenloses Wissenschafts- und
-              Recherchemagazin. Wir erzählen, was Forschung wirklich zeigt – mit Quellen,
-              benannten Unsicherheiten und ohne Heilversprechen.
-            </p>
+            <p className="section-kicker">{messages.home.positioningKicker}</p>
+            <h2 id="positioning-title">
+              {messages.home.positioningTitleLead} <br />
+              {messages.home.positioningTitleAccent}
+            </h2>
+            <p>{messages.home.positioningText}</p>
             <div className="positioning__actions">
-              <Link className="text-link" to="/reportagen">
-                Alle Reportagen
+              <Link className="text-link" to={staticPath('archive')}>
+                {messages.home.allReportages}
                 <IconArrow className="text-link__icon" />
               </Link>
-              <Link className="text-link" to="/ueber-uns">
-                Wie wir arbeiten
+              <Link className="text-link" to={staticPath('about')}>
+                {messages.home.howWeWork}
                 <IconArrow className="text-link__icon" />
               </Link>
             </div>
@@ -100,16 +81,16 @@ export function HomePage() {
 
           <ul className="trust-list">
             <li>
-              <strong>Unabhängig &amp; kostenlos</strong>
-              <span>Nicht kommerziell, keine institutionelle Zusammenarbeit.</span>
+              <strong>{messages.home.trustIndependenceTitle}</strong>
+              <span>{messages.home.trustIndependenceText}</span>
             </li>
             <li>
-              <strong>Quellen nachvollziehbar</strong>
-              <span>Quellen und Recherchestand sind am Text sichtbar.</span>
+              <strong>{messages.home.trustSourcesTitle}</strong>
+              <span>{messages.home.trustSourcesText}</span>
             </li>
             <li>
-              <strong>Transparent</strong>
-              <span>Unsicherheiten, Grenzen und KI-Illustrationen werden benannt.</span>
+              <strong>{messages.home.trustTransparencyTitle}</strong>
+              <span>{messages.home.trustTransparencyText}</span>
             </li>
           </ul>
         </div>
@@ -119,21 +100,21 @@ export function HomePage() {
         <div className="container">
           <div className="section-head">
             <div>
-              <p className="section-kicker">Die Titelgeschichte</p>
-              <h2>Wie funktioniert Phagentherapie?</h2>
+              <p className="section-kicker">{messages.home.explainerKicker}</p>
+              <h2>{messages.home.explainerTitle}</h2>
             </div>
-            <Link className="text-link" to={`/reportagen/${featured.slug}`}>
-              Alle Hintergründe
+            <Link className="text-link" to={storyPath}>
+              {messages.home.allBackground}
               <IconArrow className="text-link__icon" />
             </Link>
           </div>
 
           <div className="explainer__grid">
-            {EXPLAINERS.map((item, index) => (
+            {messages.home.explainers.map((item, index) => (
               <Link
                 key={item.title}
                 className="explainer__card"
-                to={`/reportagen/${featured.slug}#${item.target}`}
+                to={`${storyPath}#${item.target}`}
                 style={{ '--delay': `${index * 70}ms` } as CSSProperties}
               >
                 <span className="explainer__index" aria-hidden="true">
@@ -142,7 +123,7 @@ export function HomePage() {
                 <h3>{item.title}</h3>
                 <p>{item.text}</p>
                 <span className="explainer__more" aria-hidden="true">
-                  Mehr erfahren →
+                  {messages.home.more}
                 </span>
               </Link>
             ))}
@@ -154,64 +135,66 @@ export function HomePage() {
         <div className="container">
           <div className="section-head">
             <div>
-              <p className="section-kicker">Das Archiv</p>
-              <h2>Reportagen</h2>
+              <p className="section-kicker">{messages.home.archiveKicker}</p>
+              <h2>{messages.home.archiveTitle}</h2>
             </div>
             <div className="section-head__aside">
-              <p className="section-head__note">
-                Jede Titelgeschichte erscheint mit eigenem Bild, eigener Akzentfarbe und
-                eigenen Quellen. Ältere Ausgaben bleiben dauerhaft erreichbar.
-              </p>
-              <Link className="text-link" to="/reportagen">
-                Archiv öffnen
+              <p className="section-head__note">{messages.home.archiveNote}</p>
+              <Link className="text-link" to={staticPath('archive')}>
+                {messages.home.archiveOpen}
                 <IconArrow className="text-link__icon" />
               </Link>
             </div>
           </div>
 
-          {published.map((reportage) => (
-            <Link
-              key={reportage.slug}
-              className="featured-card"
-              to={`/reportagen/${reportage.slug}`}
-              style={
-                {
-                  '--accent': reportage.accent.primary,
-                  '--accent-2': reportage.accent.secondary,
-                } as CSSProperties
-              }
-            >
-              <div className="featured-card__media">
-                <HeroPicture hero={reportage.hero} className="featured-card__image" />
-                <span className="badge badge--live">Titelgeschichte</span>
-              </div>
-              <div className="featured-card__body">
-                <p className="featured-card__eyebrow">{reportage.eyebrow}</p>
-                <h3>{reportage.title}</h3>
-                <p>{reportage.teaser}</p>
-                <ul className="featured-card__meta">
-                  <li>{reportage.researchDate}</li>
-                  <li>{reportage.readingTime} Lesezeit</li>
-                  <li>{reportage.sources.length} Quellen</li>
-                </ul>
-                <span className="featured-card__cta">
-                  Titelgeschichte lesen
-                  <IconArrow className="featured-card__icon" />
-                </span>
-              </div>
-            </Link>
-          ))}
+          {published.map((reportage) => {
+            const path = reportagePath(reportage.slug);
+            return (
+              <Link
+                key={reportage.slug}
+                className="featured-card"
+                to={path}
+                style={
+                  {
+                    '--accent': reportage.accent.primary,
+                    '--accent-2': reportage.accent.secondary,
+                  } as CSSProperties
+                }
+              >
+                <div className="featured-card__media">
+                  <HeroPicture hero={reportage.hero} className="featured-card__image" />
+                  <span className="badge badge--live">{messages.common.titleStory}</span>
+                </div>
+                <div className="featured-card__body">
+                  <p className="featured-card__eyebrow">{reportage.eyebrow}</p>
+                  <h3>{reportage.title}</h3>
+                  <p>{reportage.teaser}</p>
+                  <ul className="featured-card__meta">
+                    <li>{reportage.researchDate}</li>
+                    <li>{formatReadingTime(locale, messages, reportage.readingTime)}</li>
+                    <li>
+                      {reportage.sources.length} {messages.common.sources}
+                    </li>
+                  </ul>
+                  <span className="featured-card__cta">
+                    {messages.home.readTitleStory}
+                    <IconArrow className="featured-card__icon" />
+                  </span>
+                </div>
+              </Link>
+            );
+          })}
 
           <div className="upcoming">
-            <h3 className="upcoming__title">In Vorbereitung</h3>
+            <h3 className="upcoming__title">{messages.home.inPreparation}</h3>
             <div className="upcoming__grid">
-              {upcomingReportagen.map((item) => (
+              {upcoming.map((item) => (
                 <article
-                  key={item.title}
+                  key={item.id}
                   className="upcoming-card"
                   style={{ '--accent': item.accent } as CSSProperties}
                 >
-                  <span className="badge">Geplant</span>
+                  <span className="badge">{messages.home.planned}</span>
                   <p className="upcoming-card__topic">{item.topic}</p>
                   <h4>{item.title}</h4>
                   <p>{item.teaser}</p>
@@ -226,29 +209,29 @@ export function HomePage() {
         <div className="container">
           <div className="section-head">
             <div>
-              <p className="section-kicker">Vertrauen</p>
-              <h2 id="trust-band-title">Worauf Sie sich verlassen können</h2>
+              <p className="section-kicker">{messages.home.trustKicker}</p>
+              <h2 id="trust-band-title">{messages.home.trustTitle}</h2>
             </div>
-            <p className="section-head__note">
-              Keine Zertifikate, keine Heilversprechen – nur nachvollziehbare Angaben.
-            </p>
+            <p className="section-head__note">{messages.home.trustNote}</p>
           </div>
 
           <div className="trust-band__grid">
-            <Link className="trust-card" to={`/reportagen/${featured.slug}#quellen`}>
-              <span className="trust-card__label">Quellenstand</span>
+            <Link className="trust-card" to={`${storyPath}#quellen`}>
+              <span className="trust-card__label">{messages.home.trustSourceLabel}</span>
               <strong>{featured.researchDate}</strong>
-              <span>{featured.sources.length} Quellen, offengelegt und verlinkt.</span>
+              <span>
+                {featured.sources.length} {messages.home.trustSourceText}
+              </span>
             </Link>
-            <Link className="trust-card" to={`/reportagen/${featured.slug}#forschung`}>
-              <span className="trust-card__label">Forschung im Blick</span>
-              <strong>Phagentherapie: kein Standard</strong>
-              <span>Was Studien zeigen – und was sie nicht belegen.</span>
+            <Link className="trust-card" to={`${storyPath}#forschung`}>
+              <span className="trust-card__label">{messages.home.trustResearchLabel}</span>
+              <strong>{messages.home.trustResearchStrong}</strong>
+              <span>{messages.home.trustResearchText}</span>
             </Link>
-            <Link className="trust-card" to="/bildnachweis">
-              <span className="trust-card__label">Bildtransparenz</span>
-              <strong>KI-Illustrationen</strong>
-              <span>Kennzeichnung, Herkunft und offene Rechtefragen.</span>
+            <Link className="trust-card" to={staticPath('credits')}>
+              <span className="trust-card__label">{messages.home.trustImageLabel}</span>
+              <strong>{messages.home.trustImageStrong}</strong>
+              <span>{messages.home.trustImageText}</span>
             </Link>
           </div>
         </div>
@@ -256,20 +239,19 @@ export function HomePage() {
 
       <section className="closing-cta">
         <div className="container closing-cta__inner">
-          <p className="section-kicker">Unsere Haltung</p>
-          <h2>Geschichten, die bewegen. <br />Wissen, das bleibt.</h2>
-          <p>
-            Unabhängig, kostenlos und nicht kommerziell. Keine Heilsversprechen, keine
-            unbelegten Zahlen. Dafür nachvollziehbare Quellen, eingeordnete Risiken und
-            Geschichten, die zeigen, was Forschung wirklich leistet.
-          </p>
+          <p className="section-kicker">{messages.home.closingKicker}</p>
+          <h2>
+            {messages.home.closingTitleLead} <br />
+            {messages.home.closingTitleAccent}
+          </h2>
+          <p>{messages.home.closingText}</p>
           <div className="closing-cta__actions">
-            <NeonButton to={`/reportagen/${featured.slug}`}>
-              Titelgeschichte lesen
+            <NeonButton to={storyPath}>
+              {messages.home.readTitleStory}
               <IconArrow className="btn__icon" />
             </NeonButton>
-            <NeonButton variant="ghost" to="/ueber-uns">
-              Wie wir arbeiten
+            <NeonButton variant="ghost" to={staticPath('about')}>
+              {messages.home.howWeWork}
             </NeonButton>
           </div>
         </div>

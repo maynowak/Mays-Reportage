@@ -1,8 +1,14 @@
 import { useEffect } from 'react';
 import { SITE_URL } from '../content/site';
+import { LOCALES, type Locale } from '../i18n/types';
 export { buildArticleJsonLd } from './structured-data';
 
 const SEO_ATTR = 'data-managed-seo';
+
+const OG_LOCALES: Record<Locale, string> = {
+  de: 'de_DE',
+  en: 'en_US',
+};
 
 function setMeta(attribute: 'name' | 'property', key: string, content: string): void {
   let element = document.head.querySelector<HTMLMetaElement>(
@@ -38,6 +44,8 @@ export interface SeoInput {
   title: string;
   description: string;
   canonicalPath: string;
+  locale: Locale;
+  alternates?: Partial<Record<Locale, string>>;
   image: string;
   imageAlt: string;
   type?: 'website' | 'article';
@@ -52,6 +60,8 @@ export function useSeo(input: SeoInput): void {
     title,
     description,
     canonicalPath,
+    locale,
+    alternates,
     image,
     imageAlt,
     type = 'website',
@@ -63,6 +73,9 @@ export function useSeo(input: SeoInput): void {
 
   useEffect(() => {
     document.title = title;
+    document.documentElement.lang = locale;
+    document.documentElement.setAttribute('xml:lang', locale);
+
     const absolute = (path: string) => new URL(path, SITE_URL).href;
 
     setMeta('name', 'description', description);
@@ -74,11 +87,47 @@ export function useSeo(input: SeoInput): void {
     setMeta('property', 'og:image', absolute(image));
     setMeta('property', 'og:image:alt', imageAlt);
     setMeta('property', 'og:url', absolute(canonicalPath));
+    setMeta('property', 'og:locale', OG_LOCALES[locale]);
+
+    document.head
+      .querySelectorAll('meta[property="og:locale:alternate"]')
+      .forEach((element) => element.remove());
+    for (const alternateLocale of LOCALES) {
+      if (alternateLocale === locale || !alternates?.[alternateLocale]) continue;
+      const meta = document.createElement('meta');
+      meta.setAttribute('property', 'og:locale:alternate');
+      meta.setAttribute('content', OG_LOCALES[alternateLocale]);
+      meta.setAttribute(SEO_ATTR, 'true');
+      document.head.appendChild(meta);
+    }
+
     setMeta('name', 'twitter:card', 'summary_large_image');
     setMeta('name', 'twitter:title', title);
     setMeta('name', 'twitter:description', description);
     setMeta('name', 'twitter:image', absolute(image));
     setMeta('name', 'twitter:image:alt', imageAlt);
+
+    document.head
+      .querySelectorAll('link[rel="alternate"][hreflang]')
+      .forEach((element) => element.remove());
+    for (const alternateLocale of LOCALES) {
+      const path = alternates?.[alternateLocale];
+      if (!path) continue;
+      const link = document.createElement('link');
+      link.rel = 'alternate';
+      link.hreflang = alternateLocale;
+      link.href = absolute(path);
+      link.setAttribute(SEO_ATTR, 'true');
+      document.head.appendChild(link);
+    }
+    if (alternates?.de === '/') {
+      const link = document.createElement('link');
+      link.rel = 'alternate';
+      link.hreflang = 'x-default';
+      link.href = absolute('/');
+      link.setAttribute(SEO_ATTR, 'true');
+      document.head.appendChild(link);
+    }
 
     if (preloadImage) {
       setLink(
@@ -114,6 +163,8 @@ export function useSeo(input: SeoInput): void {
     title,
     description,
     canonicalPath,
+    locale,
+    alternates,
     image,
     imageAlt,
     type,

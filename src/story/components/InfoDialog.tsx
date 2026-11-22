@@ -1,4 +1,5 @@
 import { useId, useRef, type ReactNode } from 'react';
+import { useLocale } from '../../i18n/locale-context';
 import { closeDialog, openDialog } from './dialogControls';
 
 export function InfoDialog({
@@ -14,6 +15,7 @@ export function InfoDialog({
 }) {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const titleId = useId();
+  const { messages } = useLocale();
 
   return (
     <>
@@ -38,7 +40,7 @@ export function InfoDialog({
           <button
             type="button"
             className="story-dialog__close"
-            aria-label="Dialog schließen"
+            aria-label={messages.story.glossaryDialogClose}
             onClick={() => closeDialog(dialogRef.current)}
           >
             ×

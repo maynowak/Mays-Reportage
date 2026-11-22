@@ -1,6 +1,7 @@
 import { useRef } from 'react';
 import type { FactCheckChapter } from '../../types';
 import type { Source } from '../../../content/types';
+import { useLocale } from '../../../i18n/locale-context';
 import { SourceChips } from '../SourceChips';
 
 export function FactCheckView({
@@ -11,6 +12,7 @@ export function FactCheckView({
   sources: Source[];
 }) {
   const detailsRefs = useRef<Array<HTMLDetailsElement | null>>([]);
+  const { messages } = useLocale();
 
   const setAll = (open: boolean) => {
     detailsRefs.current.forEach((details) => {
@@ -22,10 +24,10 @@ export function FactCheckView({
     <div className="factcheck-view">
       <div className="factcheck-tools">
         <button type="button" className="story-control" onClick={() => setAll(true)}>
-          Alle Antworten öffnen
+          {messages.story.factcheckOpenAll}
         </button>
         <button type="button" className="story-control" onClick={() => setAll(false)}>
-          Alle schließen
+          {messages.story.factcheckCloseAll}
         </button>
       </div>
 

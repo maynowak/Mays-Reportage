@@ -1,5 +1,6 @@
 import type { TimelineChapter } from '../../types';
 import type { Source } from '../../../content/types';
+import { useLocale } from '../../../i18n/locale-context';
 import { SourceChips } from '../SourceChips';
 
 export function TimelineView({
@@ -9,9 +10,11 @@ export function TimelineView({
   chapter: TimelineChapter;
   sources: Source[];
 }) {
+  const { messages } = useLocale();
+
   return (
     <div className="timeline-view">
-      <nav className="timeline-rail" aria-label="Stationen der Zeitleiste">
+      <nav className="timeline-rail" aria-label={messages.story.timelineRailAria}>
         <ol>
           {chapter.events.map((event) => (
             <li key={event.id}>
@@ -41,10 +44,7 @@ export function TimelineView({
         ))}
       </ol>
 
-      <p className="timeline-note">
-        Die Zeitleiste nennt nur Stationen, die im Quellen-Audit belegt sind. Sie zeigt keine
-        allgemeine Zulassung und keine Behandlungsgarantie.
-      </p>
+      <p className="timeline-note">{messages.story.timelineNote}</p>
     </div>
   );
 }

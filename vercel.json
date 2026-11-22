@@ -30,6 +30,38 @@
       "destination": "/bildnachweis.html"
     },
     {
+      "source": "/en/reportages/bacteriophages",
+      "destination": "/en/reportages/bacteriophages.html"
+    },
+    {
+      "source": "/en/reportages",
+      "destination": "/en/reportages.html"
+    },
+    {
+      "source": "/en/about",
+      "destination": "/en/about.html"
+    },
+    {
+      "source": "/en/imprint",
+      "destination": "/en/imprint.html"
+    },
+    {
+      "source": "/en/privacy",
+      "destination": "/en/privacy.html"
+    },
+    {
+      "source": "/en/image-credits",
+      "destination": "/en/image-credits.html"
+    },
+    {
+      "source": "/en",
+      "destination": "/en.html"
+    },
+    {
+      "source": "/en/(.*)",
+      "destination": "/en.html"
+    },
+    {
       "source": "/((?!google426c8ebaa607666d\\.html|googlea37c2005c0abca88\\.html).*)",
       "destination": "/index.html"
     }

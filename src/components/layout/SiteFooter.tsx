@@ -1,60 +1,62 @@
 import { Link } from 'react-router-dom';
+import { getFeaturedReportage } from '../../content/reportagen';
+import { useLocale } from '../../i18n/locale-context';
 import { Logo } from './Logo';
 
 export function SiteFooter() {
+  const { messages, locale, staticPath, reportagePath } = useLocale();
+  const featured = getFeaturedReportage(locale);
+  const storyPath = reportagePath(featured.slug);
+
   return (
     <footer className="site-footer">
       <div className="container site-footer__grid">
         <div className="site-footer__brand">
           <Logo compact />
-          <p>
-            Mays-Reportagen ist ein unabhängiges, kostenloses und nicht kommerzielles
-            Wissenschafts- und Recherchemagazin. Geschichten, die bewegen. Wissen, das
-            bleibt. Jede Titelgeschichte erscheint mit ihren Quellen.
-          </p>
+          <p>{messages.footer.description}</p>
         </div>
 
-        <nav className="site-footer__column" aria-label="Magazin">
-          <h2>Magazin</h2>
-          <Link to="/">Startseite</Link>
-          <Link to="/reportagen">Alle Reportagen</Link>
-          <Link to="/ueber-uns">Über uns</Link>
+        <nav className="site-footer__column" aria-label={messages.footer.magazine}>
+          <h2>{messages.footer.magazine}</h2>
+          <Link to={staticPath('home')}>{messages.footer.home}</Link>
+          <Link to={staticPath('archive')}>{messages.footer.allReportages}</Link>
+          <Link to={staticPath('about')}>{messages.footer.about}</Link>
         </nav>
 
-        <nav className="site-footer__column" aria-label="Titelgeschichte">
-          <h2>Titelgeschichte</h2>
-          <Link to="/reportagen/bakteriophagen">Bakteriophagen</Link>
-          <Link to="/reportagen/bakteriophagen#forschung">Forschung</Link>
-          <Link to="/reportagen/bakteriophagen#quellen">Quellen</Link>
+        <nav className="site-footer__column" aria-label={messages.footer.titleStory}>
+          <h2>{messages.footer.titleStory}</h2>
+          <Link to={storyPath}>{messages.footer.bacteriophages}</Link>
+          <Link to={`${storyPath}#forschung`}>{messages.footer.research}</Link>
+          <Link to={`${storyPath}#quellen`}>{messages.footer.sources}</Link>
         </nav>
 
-        <div className="site-footer__column">
-          <h2>Transparenz</h2>
-          <Link to="/bildnachweis">Bildnachweis</Link>
-          <Link to="/ueber-uns#hinweis">Medizinischer Hinweis</Link>
+        <nav className="site-footer__column" aria-label={messages.footer.transparency}>
+          <h2>{messages.footer.transparency}</h2>
+          <Link to={staticPath('credits')}>{messages.footer.imageCredits}</Link>
+          <Link to={`${staticPath('about')}#hinweis`}>{messages.footer.medicalNote}</Link>
           <a href="https://github.com/maynowak/Mays-Reportage" target="_blank" rel="noreferrer noopener">
-            Quellcode
+            {messages.footer.sourceCode}
           </a>
           <a
             href="https://github.com/maynowak/Mays-Reportage/blob/main/LICENSE"
             target="_blank"
             rel="noreferrer noopener"
           >
-            Lizenz (GPL-3.0)
+            {messages.footer.license}
           </a>
-        </div>
+        </nav>
 
-        <nav className="site-footer__column" aria-label="Rechtliches">
-          <h2>Rechtliches</h2>
-          <Link to="/impressum">Impressum</Link>
-          <Link to="/datenschutz">Datenschutz</Link>
+        <nav className="site-footer__column" aria-label={messages.footer.legal}>
+          <h2>{messages.footer.legal}</h2>
+          <Link to={staticPath('imprint')}>{messages.footer.imprint}</Link>
+          <Link to={staticPath('privacy')}>{messages.footer.privacy}</Link>
         </nav>
       </div>
 
       <div className="container site-footer__bottom">
         <span>© 2026 Mays-Reportagen</span>
-        <span>Geschichten, die bewegen.</span>
-        <span>Keine medizinische Beratung.</span>
+        <span>{messages.footer.tagline}</span>
+        <span>{messages.footer.disclaimer}</span>
       </div>
     </footer>
   );

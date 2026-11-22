@@ -6,42 +6,52 @@ import { ArticleSection } from '../components/reportage/ArticleBlocks';
 import { ArticleToc } from '../components/reportage/ArticleToc';
 import { RelatedReportagen } from '../components/reportage/RelatedReportagen';
 import { ReportageHero } from '../components/reportage/ReportageHero';
-import { getReportage } from '../content/reportagen';
+import { getReportage, getReportageAlternates } from '../content/reportagen';
+import type { Reportage } from '../content/types';
 import { getStory } from '../content/stories';
+import { useLocale } from '../i18n/locale-context';
 import { StoryReader } from '../story/StoryReader';
 import { buildArticleJsonLd, useSeo } from '../lib/seo';
 import { NotFoundPage } from './NotFoundPage';
 
 export function ReportagePage() {
   const { slug } = useParams();
-  const reportage = getReportage(slug);
-  const story = getStory(reportage?.slug);
-
-  useSeo({
-    title: reportage ? `${reportage.title} — Mays-Reportagen` : 'Reportage nicht gefunden — Mays-Reportagen',
-    description: reportage?.teaser ?? 'Diese Reportage ist nicht verfügbar.',
-    canonicalPath: reportage ? `/reportagen/${reportage.slug}` : '/reportagen',
-    image: reportage?.hero.ogImage ?? '/media/phagen/og-phagen.jpg',
-    imageAlt: reportage?.hero.alt ?? 'Mays-Reportagen',
-    type: 'article',
-    preloadImage: reportage?.hero.src,
-    preloadSrcSet: reportage?.hero.srcSet,
-    noIndex: !reportage,
-    jsonLd: reportage
-      ? buildArticleJsonLd({
-          title: reportage.title,
-          description: reportage.teaser,
-          path: `/reportagen/${reportage.slug}`,
-          image: reportage.hero.ogImage,
-          publishedAt: reportage.publishedAt,
-          section: reportage.tags[0] ?? 'Reportage',
-        })
-      : undefined,
-  });
+  const { locale } = useLocale();
+  const reportage = getReportage(locale, slug);
 
   if (!reportage) {
     return <NotFoundPage />;
   }
+
+  return <ReportageArticle reportage={reportage} />;
+}
+
+function ReportageArticle({ reportage }: { reportage: Reportage }) {
+  const { locale, messages, staticPath, reportagePath } = useLocale();
+  const story = getStory(locale, reportage.slug);
+  const canonicalPath = reportagePath(reportage.slug);
+
+  useSeo({
+    title: `${reportage.title} — Mays-Reportagen`,
+    description: reportage.teaser,
+    canonicalPath,
+    locale,
+    alternates: getReportageAlternates(reportage.id),
+    image: reportage.hero.ogImage,
+    imageAlt: reportage.hero.alt,
+    type: 'article',
+    preloadImage: reportage.hero.src,
+    preloadSrcSet: reportage.hero.srcSet,
+    jsonLd: buildArticleJsonLd({
+      title: reportage.title,
+      description: reportage.teaser,
+      path: canonicalPath,
+      image: reportage.hero.ogImage,
+      publishedAt: reportage.publishedAt,
+      section: reportage.tags[0] ?? 'Reportage',
+      locale,
+    }),
+  });
 
   return (
     <div id="seitenanfang">
@@ -54,7 +64,7 @@ export function ReportagePage() {
         <div className="container article-layout">
           <ArticleToc sections={reportage.sections} />
 
-          <article className="article-body" aria-label="Reportagetext">
+          <article className="article-body" aria-label={messages.reportage.articleAria}>
             {reportage.sections.map((section) => (
               <ArticleSection key={section.id} section={section} />
             ))}
@@ -64,18 +74,21 @@ export function ReportagePage() {
                 +
               </span>
               <div>
-                <h2 id="medical-note-title">Medizinischer Hinweis</h2>
+                <h2 id="medical-note-title">{messages.reportage.medicalNoteTitle}</h2>
                 <p>{reportage.medicalNote}</p>
               </div>
             </aside>
 
             <footer className="article-footer">
               <p>
-                Recherche und Quellenprüfung: {reportage.researchDate}. Erstellt als strukturierte
-                Zusammenfassung einer Recherche zur Phagentherapie.
+                {messages.reportage.articleFooterResearch.replace(
+                  '{date}',
+                  reportage.researchDate,
+                )}{' '}
+                {messages.reportage.articleFooterText}
               </p>
-              <NeonButton variant="ghost" to="/#reportagen">
-                Alle Reportagen
+              <NeonButton variant="ghost" to={staticPath('archive')}>
+                {messages.common.allReportages}
                 <IconArrow className="btn__icon" />
               </NeonButton>
             </footer>

@@ -1,4 +1,4 @@
-import { phagenReportage } from '../bakteriophagen';
+import { phagenDeContent, phagenSources } from '../bakteriophagen';
 import type { Story } from '../../story/types';
 
 /**
@@ -421,6 +421,6 @@ export const phagenStory: Story = {
         'Diese Antworten fassen den Stand der geprüften Quellen zusammen. Sie sind keine Empfehlung zur Selbstbehandlung und ersetzen keine ärztliche Beratung.',
     },
   ],
-  sources: phagenReportage.sources,
-  medicalNote: phagenReportage.medicalNote,
+  sources: phagenSources,
+  medicalNote: phagenDeContent.medicalNote,
 };

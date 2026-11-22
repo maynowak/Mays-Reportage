@@ -12,7 +12,7 @@ function renderRoute(path: string) {
   );
 }
 
-describe('Mays-Reportagen app', () => {
+describe('Mays-Reportagen app — German', () => {
   beforeEach(() => {
     vi.clearAllMocks();
   });
@@ -39,15 +39,6 @@ describe('Mays-Reportagen app', () => {
     ).toBeInTheDocument();
   });
 
-  it('scrolls to the explainer when the secondary hero CTA is used', async () => {
-    const user = userEvent.setup();
-    renderRoute('/');
-
-    await user.click(screen.getByRole('button', { name: /Wie funktioniert das/i }));
-
-    expect(Element.prototype.scrollIntoView).toHaveBeenCalled();
-  });
-
   it('renders the interactive reportage with all chapters, sources and medical note', () => {
     renderRoute('/reportagen/bakteriophagen');
 
@@ -68,7 +59,7 @@ describe('Mays-Reportagen app', () => {
     expect(sourceLinks.some((link) => link.getAttribute('href')?.includes('ardmediathek.de'))).toBe(true);
   });
 
-  it('opens and closes the mobile menu with real navigation links', async () => {
+  it('opens and closes the mobile menu with localized navigation links', async () => {
     const user = userEvent.setup();
     renderRoute('/');
 
@@ -126,7 +117,7 @@ describe('Mays-Reportagen app', () => {
     expect(screen.getByText(/OpenAI-Bildgenerierung/)).toBeInTheDocument();
   });
 
-  it('sets per-reportage SEO metadata', () => {
+  it('sets per-reportage SEO metadata and German hreflang', () => {
     renderRoute('/reportagen/bakteriophagen');
 
     expect(document.title).toBe('Bakteriophagen gegen resistente Bakterien — Mays-Reportagen');
@@ -134,9 +125,14 @@ describe('Mays-Reportagen app', () => {
       /\/reportagen\/bakteriophagen$/,
     );
     expect(document.head.querySelector('meta[property="og:type"]')).toHaveAttribute('content', 'article');
+    expect(document.head.querySelector('meta[property="og:locale"]')).toHaveAttribute('content', 'de_DE');
+    expect(
+      document.head.querySelector('link[rel="alternate"][hreflang="en"]')?.getAttribute('href'),
+    ).toBe('https://mays-reportage.vercel.app/en/reportages/bacteriophages');
     expect(document.head.querySelector('script[type="application/ld+json"]')).toHaveTextContent(
       '"@type":"NewsArticle"',
     );
+    expect(document.documentElement.lang).toBe('de');
   });
 
   it('returns a noindex 404 for unknown reportage slugs', () => {
@@ -153,8 +149,124 @@ describe('Mays-Reportagen app', () => {
     expect(screen.getByRole('link', { name: 'Zur Startseite' })).toHaveAttribute('href', '/');
   });
 
+  it('offers the English counterpart and preserves chapter deep links', () => {
+    renderRoute('/reportagen/bakteriophagen#forschung');
+
+    expect(screen.getByRole('link', { name: 'EN – English' })).toHaveAttribute(
+      'href',
+      '/en/reportages/bacteriophages#forschung',
+    );
+    expect(screen.getByRole('link', { name: 'DE – Deutsch' })).toHaveAttribute(
+      'href',
+      '/reportagen/bakteriophagen#forschung',
+    );
+  });
+});
+
+describe('Mays-Reportagen app — English', () => {
+  beforeEach(() => {
+    vi.clearAllMocks();
+  });
+
+  it('renders the English home page with the English claim', () => {
+    renderRoute('/en');
+
+    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent('Bacteria can be');
+    expect(screen.getAllByRole('heading', { name: /Stories that move/ }).length).toBeGreaterThan(0);
+    expect(screen.getByRole('heading', { name: 'How does phage therapy work?' })).toBeInTheDocument();
+    expect(screen.getByText('Independent & free')).toBeInTheDocument();
+    expect(document.documentElement.lang).toBe('en');
+    expect(document.title).toBe('Mays-Reportagen — Stories that move.');
+  });
+
+  it('navigates from the English hero to the English reportage', async () => {
+    const user = userEvent.setup();
+    renderRoute('/en');
+
+    await user.click(screen.getByRole('link', { name: /Discover the reportage/i }));
+
+    expect(
+      screen.getByRole('heading', { level: 1, name: 'Bacteriophages against resistant bacteria' }),
+    ).toBeInTheDocument();
+    expect(document.documentElement.lang).toBe('en');
+  });
+
+  it('renders the full English story with seven chapters and fourteen sources', () => {
+    renderRoute('/en/reportages/bacteriophages');
+
+    expect(screen.getByRole('heading', { level: 2, name: 'When antibiotics stop working' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { level: 2, name: 'How a phage attacks a bacterium' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { level: 2, name: 'From water sample to tested preparation' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { level: 2, name: 'A history in stations' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { level: 2, name: 'Two numbers and their limits' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { level: 2, name: 'Research, study, compassionate use, service' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { level: 2, name: 'Six questions, six answers' })).toBeInTheDocument();
+
+    expect(screen.getByText('77.2%')).toBeInTheDocument();
+    expect(screen.getByText('61.3%')).toBeInTheDocument();
+
+    const article = screen.getByRole('article', { name: 'Reportage text' });
+    expect(within(article).getAllByRole('link', { name: /Open original source/i })).toHaveLength(14);
+    expect(screen.getByRole('heading', { name: 'Medical note' })).toBeInTheDocument();
+    expect(screen.getByText('Are bacteriophages worms?')).toBeInTheDocument();
+  });
+
+  it('links back to the German story and keeps the chapter hash', () => {
+    renderRoute('/en/reportages/bacteriophages#forschung');
+
+    expect(screen.getByRole('link', { name: 'DE – German' })).toHaveAttribute(
+      'href',
+      '/reportagen/bakteriophagen#forschung',
+    );
+    expect(screen.getByRole('link', { name: 'EN – English' })).toHaveAttribute(
+      'aria-current',
+      'page',
+    );
+  });
+
+  it('renders English archive, about and legal pages on direct URLs', () => {
+    renderRoute('/en/reportages');
+    expect(screen.getByRole('heading', { level: 1, name: 'All reportages' })).toBeInTheDocument();
+    expect(
+      screen.getByRole('link', { name: /Bacteriophages against resistant bacteria/i }),
+    ).toHaveAttribute('href', '/en/reportages/bacteriophages');
+
+    renderRoute('/en/about');
+    expect(screen.getByRole('heading', { name: 'Research before speed' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'Medical note' })).toBeInTheDocument();
+
+    renderRoute('/en/imprint');
+    expect(screen.getByRole('heading', { level: 1, name: 'Imprint' })).toBeInTheDocument();
+    expect(screen.getByText(/courtesy translation/i)).toBeInTheDocument();
+
+    renderRoute('/en/privacy');
+    expect(screen.getByRole('heading', { level: 1, name: 'Privacy' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'No cookies, no tracking' })).toBeInTheDocument();
+
+    renderRoute('/en/image-credits');
+    expect(screen.getByRole('heading', { level: 1, name: 'Image credits' })).toBeInTheDocument();
+  });
+
+  it('sets a separate English canonical and hreflang', () => {
+    renderRoute('/en/reportages/bacteriophages');
+
+    expect(document.title).toBe(
+      'Bacteriophages against resistant bacteria — Mays-Reportagen',
+    );
+    expect(document.head.querySelector('link[rel="canonical"]')?.getAttribute('href')).toBe(
+      'https://mays-reportage.vercel.app/en/reportages/bacteriophages',
+    );
+    expect(document.head.querySelector('meta[property="og:locale"]')).toHaveAttribute('content', 'en_US');
+    expect(
+      document.head.querySelector('link[rel="alternate"][hreflang="de"]')?.getAttribute('href'),
+    ).toBe('https://mays-reportage.vercel.app/reportagen/bakteriophagen');
+    expect(
+      document.head.querySelector('link[rel="alternate"][hreflang="x-default"]'),
+    ).toBeNull();
+  });
+
   it('keeps the site header and footer on every page', () => {
-    const { container } = renderRoute('/ueber-uns');
+    const { container } = renderRoute('/en/about');
 
     expect(container.querySelector('.site-header')).toBeInTheDocument();
     expect(container.querySelector('.site-footer')).toBeInTheDocument();

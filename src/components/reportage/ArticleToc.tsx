@@ -1,8 +1,10 @@
 import { useEffect, useState } from 'react';
 import type { Section } from '../../content/types';
+import { useLocale } from '../../i18n/locale-context';
 
 export function ArticleToc({ sections }: { sections: Section[] }) {
   const [activeId, setActiveId] = useState(sections[0]?.id ?? '');
+  const { messages } = useLocale();
 
   useEffect(() => {
     if (typeof IntersectionObserver === 'undefined') return;
@@ -25,8 +27,8 @@ export function ArticleToc({ sections }: { sections: Section[] }) {
   }, [sections]);
 
   return (
-    <aside className="article-toc" aria-label="Inhaltsverzeichnis">
-      <p className="article-toc__label">In dieser Reportage</p>
+    <aside className="article-toc" aria-label={messages.article.tocAria}>
+      <p className="article-toc__label">{messages.article.tocLabel}</p>
       <nav>
         <ol>
           {sections.map((section, index) => (
@@ -44,7 +46,7 @@ export function ArticleToc({ sections }: { sections: Section[] }) {
         </ol>
       </nav>
       <a className="article-toc__top" href="#seitenanfang">
-        Nach oben
+        {messages.article.backToTop}
       </a>
     </aside>
   );

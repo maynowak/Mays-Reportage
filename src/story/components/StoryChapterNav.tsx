@@ -1,4 +1,5 @@
 import { useId, useRef } from 'react';
+import { useLocale } from '../../i18n/locale-context';
 import type { StoryChapter } from '../types';
 import { useActiveChapter } from '../hooks/useActiveChapter';
 import { closeDialog, openDialog } from './dialogControls';
@@ -11,11 +12,12 @@ export function StoryChapterNav({ chapters }: { chapters: StoryChapter[] }) {
   );
   const dialogRef = useRef<HTMLDialogElement>(null);
   const titleId = useId();
+  const { messages } = useLocale();
 
   return (
     <>
-      <nav className="story-nav" aria-label="Kapitel dieser Reportage">
-        <p className="story-nav__label">Kapitel</p>
+      <nav className="story-nav" aria-label={messages.story.navAria}>
+        <p className="story-nav__label">{messages.story.navLabel}</p>
         <ol className="story-nav__list">
           {chapters.map((chapter, index) => {
             const active = chapter.id === activeId;
@@ -34,13 +36,13 @@ export function StoryChapterNav({ chapters }: { chapters: StoryChapter[] }) {
           })}
         </ol>
         <a className="story-nav__sources" href="#quellen">
-          Quellen &amp; Hinweise
+          {messages.story.sourcesLink}
         </a>
       </nav>
 
       <div className="story-mobile-nav">
         <span className="story-mobile-nav__status" aria-live="polite">
-          <span>Kapitel</span> {String(activeIndex + 1).padStart(2, '0')} /{' '}
+          <span>{messages.story.mobileStatus}</span> {String(activeIndex + 1).padStart(2, '0')} /{' '}
           {String(chapters.length).padStart(2, '0')}
         </span>
         <button
@@ -49,7 +51,7 @@ export function StoryChapterNav({ chapters }: { chapters: StoryChapter[] }) {
           aria-haspopup="dialog"
           onClick={() => openDialog(dialogRef.current)}
         >
-          Kapitel wählen
+          {messages.story.mobileChoose}
         </button>
       </div>
 
@@ -62,17 +64,17 @@ export function StoryChapterNav({ chapters }: { chapters: StoryChapter[] }) {
         }}
       >
         <div className="story-dialog__head">
-          <h3 id={titleId}>Kapitel</h3>
+          <h3 id={titleId}>{messages.story.dialogTitle}</h3>
           <button
             type="button"
             className="story-dialog__close"
-            aria-label="Kapitelauswahl schließen"
+            aria-label={messages.story.dialogClose}
             onClick={() => closeDialog(dialogRef.current)}
           >
             ×
           </button>
         </div>
-        <nav aria-label="Kapitelauswahl" className="story-dialog__chapters">
+        <nav aria-label={messages.story.dialogAria} className="story-dialog__chapters">
           <ol>
             {chapters.map((chapter, index) => (
               <li key={chapter.id}>
@@ -89,7 +91,7 @@ export function StoryChapterNav({ chapters }: { chapters: StoryChapter[] }) {
             <li>
               <a href="#quellen" onClick={() => closeDialog(dialogRef.current)}>
                 <span>∞</span>
-                Quellen &amp; Hinweise
+                {messages.story.sourcesLink}
               </a>
             </li>
           </ol>

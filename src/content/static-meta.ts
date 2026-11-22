@@ -1,16 +1,33 @@
-import { getFeaturedReportage, listPublishedReportagen, site } from './reportagen';
-import { buildArticleJsonLd, buildCollectionJsonLd, buildWebsiteJsonLd } from '../lib/structured-data';
+import {
+  getFeaturedReportage,
+  getReportageAlternates,
+  listPublishedReportagen,
+} from './reportagen';
+import { isLegalComplete } from './legal';
+import {
+  buildArticleJsonLd,
+  buildCollectionJsonLd,
+  buildWebsiteJsonLd,
+} from '../lib/structured-data';
+import { getMessages } from '../i18n/messages';
+import { reportagePath, STATIC_ROUTES } from '../i18n/routes';
+import { LOCALES, type Locale } from '../i18n/types';
 
 export interface StaticPageMeta {
   path: string;
+  locale: Locale;
   title: string;
   description: string;
   image: string;
   imageAlt: string;
   type: 'website' | 'article';
+  alternates: Partial<Record<Locale, string>>;
+  xDefault?: string;
+  priority: string;
   jsonLd?: Record<string, unknown>;
   publishedTime?: string;
   section?: string;
+  noIndex?: boolean;
 }
 
 const OG_WIDTH = 1200;
@@ -18,99 +35,125 @@ const OG_HEIGHT = 630;
 
 export { OG_WIDTH, OG_HEIGHT };
 
-export function buildStaticPages(): StaticPageMeta[] {
-  const featured = getFeaturedReportage();
-  const published = listPublishedReportagen();
+function pagesForLocale(locale: Locale): StaticPageMeta[] {
+  const messages = getMessages(locale);
+  const featured = getFeaturedReportage(locale);
+  const published = listPublishedReportagen(locale);
   const genericImage = featured.hero.ogImage;
-  const genericAlt = 'KI-generierte Illustration von Bakteriophagen und einer Bakterie.';
+  const genericAlt = featured.hero.alt;
+  const legalNoIndex = !isLegalComplete;
 
-  const pages: StaticPageMeta[] = [
+  return [
     {
-      path: '/',
-      title: site.title,
-      description: site.description,
+      path: STATIC_ROUTES.home[locale],
+      locale,
+      title: messages.seo.home.title,
+      description: messages.seo.home.description,
       image: genericImage,
       imageAlt: featured.hero.alt,
       type: 'website',
+      alternates: STATIC_ROUTES.home,
+      xDefault: '/',
+      priority: '1.0',
       jsonLd: buildWebsiteJsonLd({
-        name: site.name,
-        description: site.description,
-        path: '/',
+        name: messages.common.siteName,
+        description: messages.seo.home.description,
+        path: STATIC_ROUTES.home[locale],
+        locale,
       }),
     },
     {
-      path: '/reportagen',
-      title: 'Alle Reportagen — Mays-Reportagen',
-      description:
-        'Das Archiv von Mays-Reportagen: veröffentlichte Titelgeschichten und angekündigte Themen.',
+      path: STATIC_ROUTES.archive[locale],
+      locale,
+      title: messages.seo.archive.title,
+      description: messages.seo.archive.description,
       image: genericImage,
       imageAlt: genericAlt,
       type: 'website',
+      alternates: STATIC_ROUTES.archive,
+      priority: '0.9',
       jsonLd: buildCollectionJsonLd({
-        name: 'Alle Reportagen',
-        description: 'Veröffentlichte Wissenschaftsreportagen von Mays-Reportagen.',
-        path: '/reportagen',
+        name: messages.archive.title,
+        description: messages.seo.archive.description,
+        path: STATIC_ROUTES.archive[locale],
+        locale,
         items: published.map((reportage) => ({
           name: reportage.title,
-          path: `/reportagen/${reportage.slug}`,
+          path: reportagePath(locale, reportage.slug),
         })),
       }),
     },
     ...published.map((reportage) => ({
-      path: `/reportagen/${reportage.slug}`,
+      path: reportagePath(locale, reportage.slug),
+      locale,
       title: `${reportage.title} — Mays-Reportagen`,
       description: reportage.teaser,
       image: reportage.hero.ogImage,
       imageAlt: reportage.hero.alt,
       type: 'article' as const,
+      alternates: getReportageAlternates(reportage.id),
+      priority: '0.9',
       jsonLd: buildArticleJsonLd({
         title: reportage.title,
         description: reportage.teaser,
-        path: `/reportagen/${reportage.slug}`,
+        path: reportagePath(locale, reportage.slug),
         image: reportage.hero.ogImage,
         publishedAt: reportage.publishedAt,
         section: reportage.tags[0] ?? 'Reportage',
+        locale,
       }),
       publishedTime: reportage.publishedAt,
       section: reportage.tags[0] ?? 'Reportage',
     })),
     {
-      path: '/ueber-uns',
-      title: 'Über uns — Mays-Reportagen',
-      description:
-        'Wie Mays-Reportagen arbeitet: unabhängige Recherche, sichtbare Quellen und die Grenzen zwischen Bericht und medizinischer Empfehlung.',
+      path: STATIC_ROUTES.about[locale],
+      locale,
+      title: messages.seo.about.title,
+      description: messages.seo.about.description,
       image: genericImage,
       imageAlt: genericAlt,
       type: 'website',
+      alternates: STATIC_ROUTES.about,
+      priority: '0.5',
     },
     {
-      path: '/impressum',
-      title: 'Impressum — Mays-Reportagen',
-      description:
-        'Impressum und Anbieterkennzeichnung von Mays-Reportagen, einem redaktionellen Wissenschaftsmagazin.',
+      path: STATIC_ROUTES.imprint[locale],
+      locale,
+      title: messages.seo.imprint.title,
+      description: messages.seo.imprint.description,
       image: genericImage,
       imageAlt: genericAlt,
       type: 'website',
+      alternates: STATIC_ROUTES.imprint,
+      priority: '0.2',
+      noIndex: legalNoIndex,
     },
     {
-      path: '/datenschutz',
-      title: 'Datenschutz — Mays-Reportagen',
-      description:
-        'Datenschutzhinweise von Mays-Reportagen: statisches Hosting bei Vercel, keine Cookies, kein Tracking, lokal gespeicherte Schriftarten.',
+      path: STATIC_ROUTES.privacy[locale],
+      locale,
+      title: messages.seo.privacy.title,
+      description: messages.seo.privacy.description,
       image: genericImage,
       imageAlt: genericAlt,
       type: 'website',
+      alternates: STATIC_ROUTES.privacy,
+      priority: '0.2',
+      noIndex: legalNoIndex,
     },
     {
-      path: '/bildnachweis',
-      title: 'Bildnachweis — Mays-Reportagen',
-      description:
-        'Herkunft und Kennzeichnung der KI-generierten Illustrationen von Mays-Reportagen.',
+      path: STATIC_ROUTES.credits[locale],
+      locale,
+      title: messages.seo.credits.title,
+      description: messages.seo.credits.description,
       image: genericImage,
       imageAlt: genericAlt,
       type: 'website',
+      alternates: STATIC_ROUTES.credits,
+      priority: '0.3',
     },
   ];
+}
 
-  return pages;
+export function buildStaticPages(): StaticPageMeta[] {
+  return LOCALES.flatMap((locale) => pagesForLocale(locale));
 }

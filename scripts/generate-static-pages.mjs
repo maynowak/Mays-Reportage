@@ -3,7 +3,7 @@
  * Erzeugt statische HTML-Einstiegspunkte für alle veröffentlichten Routen.
  *
  * Warum: Social-Crawler und Clients ohne JavaScript benötigen Titel, Description,
- * Canonical, Open Graph, Twitter Cards und JSON-LD bereits im HTTP-HTML.
+ * Canonical, Open Graph, Twitter Cards, hreflang und JSON-LD bereits im HTTP-HTML.
  * Die React-App übernimmt danach wie gewohnt die Navigation.
  *
  * Keine SSR, keine Framework-Migration: Vite baut die App, dieses Skript schreibt
@@ -14,6 +14,7 @@ import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 
 const SITE_URL = 'https://mays-reportage.vercel.app';
+const OG_LOCALES = { de: 'de_DE', en: 'en_US' };
 
 function escapeHtml(value) {
   return value
@@ -27,17 +28,23 @@ function jsonForHtml(value) {
   return JSON.stringify(value).replaceAll('<', '\\u003c');
 }
 
+function absolute(path) {
+  return `${SITE_URL}${path}`;
+}
+
 function renderPage(template, page, imageWidth, imageHeight) {
-  const url = `${SITE_URL}${page.path === '/' ? '/' : page.path}`;
-  const image = `${SITE_URL}${page.image}`;
+  const url = absolute(page.path);
+  const image = absolute(page.image);
   let html = template;
 
+  html = html.replace(/<html[^>]*lang="[^"]*"[^>]*>/, `<html lang="${page.locale}" xml:lang="${page.locale}">`);
   html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(page.title)}</title>`);
   html = html.replace(
     /<meta[^>]+name="description"[^>]*>/,
     `<meta name="description" content="${escapeHtml(page.description)}">`,
   );
   html = html.replace(/<link[^>]+rel="canonical"[^>]*>/g, '');
+  html = html.replace(/<link[^>]+rel="alternate"[^>]*>/g, '');
   html = html.replace(
     /<meta[^>]+(?:property|name)="(?:og:[^"]+|twitter:[^"]+)"[^>]*>/g,
     '',
@@ -47,9 +54,19 @@ function renderPage(template, page, imageWidth, imageHeight) {
     '',
   );
 
+  const alternateLocales = Object.keys(page.alternates ?? {}).filter(
+    (locale) => locale !== page.locale && page.alternates[locale],
+  );
+
   const head = [
-    '<meta name="robots" content="index,follow">',
+    `<meta name="robots" content="${page.noIndex ? 'noindex,follow' : 'index,follow'}">`,
     `<link rel="canonical" href="${url}">`,
+    ...Object.entries(page.alternates ?? {}).map(
+      ([locale, path]) => `<link rel="alternate" hreflang="${locale}" href="${absolute(path)}">`,
+    ),
+    ...(page.xDefault
+      ? [`<link rel="alternate" hreflang="x-default" href="${absolute(page.xDefault)}">`]
+      : []),
     '<meta property="og:site_name" content="Mays-Reportagen">',
     `<meta property="og:type" content="${page.type}">`,
     `<meta property="og:title" content="${escapeHtml(page.title)}">`,
@@ -60,7 +77,10 @@ function renderPage(template, page, imageWidth, imageHeight) {
     `<meta property="og:image:width" content="${imageWidth}">`,
     `<meta property="og:image:height" content="${imageHeight}">`,
     '<meta property="og:image:type" content="image/jpeg">',
-    '<meta property="og:locale" content="de_DE">',
+    `<meta property="og:locale" content="${OG_LOCALES[page.locale]}">`,
+    ...alternateLocales.map(
+      (locale) => `<meta property="og:locale:alternate" content="${OG_LOCALES[locale]}">`,
+    ),
     ...(page.publishedTime
       ? [`<meta property="article:published_time" content="${page.publishedTime}">`]
       : []),
@@ -109,4 +129,8 @@ if (!pages.some((page) => page.path === '/')) {
   throw new Error('Static-Meta: Startseite fehlt.');
 }
 
-console.log(`Statische Metadaten geschrieben: ${pages.length} Routen.`);
+if (!pages.some((page) => page.path === '/en')) {
+  throw new Error('Static-Meta: englische Startseite fehlt.');
+}
+
+console.log(`Statische Metadaten geschrieben: ${pages.length} Routen (${pages.filter((page) => page.locale === 'de').length} DE, ${pages.filter((page) => page.locale === 'en').length} EN).`);

@@ -3,21 +3,32 @@ import vercel from '../../vercel.json';
 import sitemap from '../../public/sitemap.xml?raw';
 import { buildStaticPages } from './static-meta';
 
-describe('static page metadata', () => {
+const EXPECTED_PATHS = [
+  '/',
+  '/reportagen',
+  '/reportagen/bakteriophagen',
+  '/ueber-uns',
+  '/impressum',
+  '/datenschutz',
+  '/bildnachweis',
+  '/en',
+  '/en/reportages',
+  '/en/reportages/bacteriophages',
+  '/en/about',
+  '/en/imprint',
+  '/en/privacy',
+  '/en/image-credits',
+];
+
+describe('static page metadata (DE/EN)', () => {
   const pages = buildStaticPages();
 
-  it('covers every public route exactly once', () => {
+  it('covers every public route exactly once in both languages', () => {
     const paths = pages.map((page) => page.path);
-    expect(paths).toEqual([
-      '/',
-      '/reportagen',
-      '/reportagen/bakteriophagen',
-      '/ueber-uns',
-      '/impressum',
-      '/datenschutz',
-      '/bildnachweis',
-    ]);
+    expect(paths).toEqual(EXPECTED_PATHS);
     expect(new Set(paths).size).toBe(paths.length);
+    expect(pages.filter((page) => page.locale === 'de')).toHaveLength(7);
+    expect(pages.filter((page) => page.locale === 'en')).toHaveLength(7);
   });
 
   it('provides social and canonical data for every page', () => {
@@ -25,37 +36,99 @@ describe('static page metadata', () => {
       expect(page.title.length).toBeGreaterThan(10);
       expect(page.description.length).toBeGreaterThan(30);
       expect(page.image).toMatch(/^\/media\//);
-      expect(page.imageAlt).toContain('KI-generierte Illustration');
+      expect(page.imageAlt).toMatch(/KI-generierte Illustration|AI-generated illustration/);
+      expect(page.alternates[page.locale]).toBe(page.path);
       expect(page.jsonLd?.['@type'] ?? 'none').toMatch(/WebSite|CollectionPage|NewsArticle|none/);
+      expect(page.jsonLd?.inLanguage ?? page.locale).toBe(page.locale);
     }
   });
 
-  it('gives the published reportage its own article metadata', () => {
-    const article = pages.find((page) => page.path === '/reportagen/bakteriophagen');
-    expect(article).toBeDefined();
-    expect(article?.type).toBe('article');
-    expect(article?.title).toBe('Bakteriophagen gegen resistente Bakterien — Mays-Reportagen');
-    expect(article?.publishedTime).toBe('2026-11-14');
-    expect(article?.jsonLd).toMatchObject({
+  it('gives the published reportage its own article metadata per language', () => {
+    const de = pages.find((page) => page.path === '/reportagen/bakteriophagen');
+    const en = pages.find((page) => page.path === '/en/reportages/bacteriophages');
+
+    expect(de?.type).toBe('article');
+    expect(de?.title).toBe('Bakteriophagen gegen resistente Bakterien — Mays-Reportagen');
+    expect(de?.publishedTime).toBe('2026-11-14');
+    expect(de?.jsonLd).toMatchObject({
       '@type': 'NewsArticle',
       headline: 'Bakteriophagen gegen resistente Bakterien',
+      inLanguage: 'de',
+    });
+
+    expect(en?.type).toBe('article');
+    expect(en?.title).toBe('Bacteriophages against resistant bacteria — Mays-Reportagen');
+    expect(en?.jsonLd).toMatchObject({
+      '@type': 'NewsArticle',
+      headline: 'Bacteriophages against resistant bacteria',
+      inLanguage: 'en',
     });
   });
 
-  it('does not emit metadata for drafts', () => {
+  it('keeps the English canonical separate and points hreflang at the counterpart', () => {
+    const de = pages.find((page) => page.path === '/reportagen/bakteriophagen');
+    const en = pages.find((page) => page.path === '/en/reportages/bacteriophages');
+
+    expect(de?.alternates).toEqual({
+      de: '/reportagen/bakteriophagen',
+      en: '/en/reportages/bacteriophages',
+    });
+    expect(en?.alternates).toEqual({
+      de: '/reportagen/bakteriophagen',
+      en: '/en/reportages/bacteriophages',
+    });
+    expect(en?.path).not.toBe(de?.path);
+    expect(en?.jsonLd?.url).toBe('https://mays-reportage.vercel.app/en/reportages/bacteriophages');
+  });
+
+  it('marks x-default only for the home pages', () => {
+    expect(pages.find((page) => page.path === '/')?.xDefault).toBe('/');
+    expect(pages.find((page) => page.path === '/en')?.xDefault).toBe('/');
+    expect(pages.find((page) => page.path === '/reportagen')?.xDefault).toBeUndefined();
+  });
+
+  it('does not emit metadata for drafts or missing translations', () => {
     const paths = pages.map((page) => page.path);
     expect(paths).not.toContain('/reportagen/entwurf');
+    expect(paths).not.toContain('/en/reportages/entwurf');
   });
 
   it('keeps sitemap and Vercel rewrites in sync with static pages', () => {
     for (const page of pages) {
+      expect(sitemap).toContain(`https://mays-reportage.vercel.app${page.path}<`);
       if (page.path !== '/') {
-        expect(sitemap).toContain(`https://mays-reportage.vercel.app${page.path}<`);
         expect(vercel.rewrites).toContainEqual({
           source: page.path,
           destination: `${page.path}.html`,
         });
       }
     }
+    expect(vercel.rewrites).toContainEqual({
+      source: '/en',
+      destination: '/en.html',
+    });
+    expect(vercel.rewrites).toContainEqual({
+      source: '/en/(.*)',
+      destination: '/en.html',
+    });
+  });
+
+  it('keeps both Google verification files reachable through the SPA fallback exclusion', () => {
+    const fallback = vercel.rewrites.at(-1);
+    expect(fallback?.source).toContain('google426c8ebaa607666d\\.html');
+    expect(fallback?.source).toContain('googlea37c2005c0abca88\\.html');
+  });
+
+  it('writes mutual hreflang pairs into the sitemap', () => {
+    expect(sitemap).toContain(
+      'hreflang="de" href="https://mays-reportage.vercel.app/reportagen/bakteriophagen"',
+    );
+    expect(sitemap).toContain(
+      'hreflang="en" href="https://mays-reportage.vercel.app/en/reportages/bacteriophages"',
+    );
+    expect(sitemap).toContain(
+      'hreflang="x-default" href="https://mays-reportage.vercel.app/"',
+    );
+    expect(sitemap.match(/<url>/g)).toHaveLength(14);
   });
 });

@@ -1,19 +1,32 @@
 import { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
+import { getFeaturedReportage } from '../../content/reportagen';
+import { LanguageSwitch } from '../../i18n/LanguageSwitch';
+import { useLocale } from '../../i18n/locale-context';
+import { isReportagePath } from '../../i18n/routes';
 import { Logo } from './Logo';
-
-const NAVIGATION = [
-  { label: 'Start', to: '/' },
-  { label: 'Reportagen', to: '/reportagen' },
-  { label: 'Forschung', to: '/reportagen/bakteriophagen#forschung' },
-  { label: 'Über uns', to: '/ueber-uns' },
-];
 
 export function SiteHeader() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const location = useLocation();
-  const overHero = location.pathname === '/' || /^\/reportagen\/[^/]+$/.test(location.pathname);
+  const { messages, locale, staticPath, reportagePath } = useLocale();
+  const featured = getFeaturedReportage(locale);
+
+  const navigation = [
+    { label: messages.header.nav.home, to: staticPath('home') },
+    { label: messages.header.nav.archive, to: staticPath('archive') },
+    {
+      label: messages.header.nav.research,
+      to: `${reportagePath(featured.slug)}#forschung`,
+    },
+    { label: messages.header.nav.about, to: staticPath('about') },
+  ];
+
+  const overHero =
+    location.pathname === '/' ||
+    location.pathname === '/en' ||
+    isReportagePath(location.pathname);
 
   const isActive = (to: string) => {
     const [path, hash] = to.split('#');
@@ -49,8 +62,8 @@ export function SiteHeader() {
       <div className="container site-header__bar">
         <Logo />
 
-        <nav className="site-nav" aria-label="Hauptnavigation">
-          {NAVIGATION.map((item) => (
+        <nav className="site-nav" aria-label={messages.common.mainNavigation}>
+          {navigation.map((item) => (
             <Link
               key={item.to}
               to={item.to}
@@ -63,15 +76,19 @@ export function SiteHeader() {
         </nav>
 
         <div className="site-header__actions">
-          <Link className="btn btn--small btn--primary site-header__cta" to="/reportagen/bakteriophagen">
-            Titelgeschichte
+          <LanguageSwitch />
+          <Link
+            className="btn btn--small btn--primary site-header__cta"
+            to={reportagePath(featured.slug)}
+          >
+            {messages.header.titleStory}
           </Link>
           <button
             type="button"
             className="menu-toggle"
             aria-expanded={menuOpen}
             aria-controls="mobile-menu"
-            aria-label={menuOpen ? 'Menü schließen' : 'Menü öffnen'}
+            aria-label={menuOpen ? messages.common.menuClose : messages.common.menuOpen}
             onClick={() => setMenuOpen((open) => !open)}
           >
             <span className="menu-toggle__bar" />
@@ -83,8 +100,8 @@ export function SiteHeader() {
 
       {menuOpen && (
         <div className="mobile-menu" id="mobile-menu">
-          <nav className="mobile-menu__nav" aria-label="Mobile Navigation">
-            {NAVIGATION.map((item) => (
+          <nav className="mobile-menu__nav" aria-label={messages.common.mobileNavigation}>
+            {navigation.map((item) => (
               <Link
                 key={item.to}
                 to={item.to}
@@ -96,13 +113,13 @@ export function SiteHeader() {
             ))}
             <Link
               className="btn btn--primary mobile-menu__cta"
-              to="/reportagen/bakteriophagen"
+              to={reportagePath(featured.slug)}
               onClick={() => setMenuOpen(false)}
             >
-              Titelgeschichte lesen
+              {messages.header.mobileTitleStory}
             </Link>
           </nav>
-          <p className="mobile-menu__note">Geschichten, die bewegen. Recherchiert, quellenbasiert, ohne Heilversprechen.</p>
+          <p className="mobile-menu__note">{messages.header.mobileNote}</p>
         </div>
       )}
     </header>

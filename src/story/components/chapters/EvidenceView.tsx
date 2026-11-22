@@ -1,6 +1,7 @@
 import type { CSSProperties } from 'react';
 import type { EvidenceChapter } from '../../types';
 import type { Source } from '../../../content/types';
+import { useLocale } from '../../../i18n/locale-context';
 import { InfoDialog } from '../InfoDialog';
 import { SourceChips } from '../SourceChips';
 
@@ -13,6 +14,8 @@ export function EvidenceView({
   sources: Source[];
   reducedMotion: boolean;
 }) {
+  const { messages } = useLocale();
+
   return (
     <div className="evidence-view">
       <div className="evidence-metrics">
@@ -36,24 +39,18 @@ export function EvidenceView({
       <div className="evidence-grid">
         <section className="evidence-panel" aria-labelledby="evidence-limits-title">
           <div className="evidence-panel__head">
-            <h3 id="evidence-limits-title">So ist die Studie gebaut</h3>
+            <h3 id="evidence-limits-title">{messages.story.evidenceLimitsTitle}</h3>
             <InfoDialog
-              title="Studientyp verstehen"
-              trigger="Begriffe"
+              title={messages.story.evidenceGlossaryTitle}
+              trigger={messages.story.evidenceGlossaryTrigger}
             >
               <dl className="term-list">
-                <dt>Retrospektiv</dt>
-                <dd>Die Daten wurden nachträglich aus bereits dokumentierten Fällen ausgewertet.</dd>
-                <dt>Beobachtungsstudie</dt>
-                <dd>
-                  Es gibt keine vom Studienteam gesteuerte Vergleichsgruppe; beobachtet wird,
-                  was in der Versorgung dokumentiert wurde.
-                </dd>
-                <dt>Randomisierte Kontrollgruppe</dt>
-                <dd>
-                  Eine zufällige Zuteilung zu Behandlung und Vergleichsgruppe fehlt in dieser
-                  Fallserie. Deshalb sind keine ursächlichen Schlüsse möglich.
-                </dd>
+                <dt>{messages.story.evidenceRetrospective}</dt>
+                <dd>{messages.story.evidenceRetrospectiveText}</dd>
+                <dt>{messages.story.evidenceObservational}</dt>
+                <dd>{messages.story.evidenceObservationalText}</dd>
+                <dt>{messages.story.evidenceRandomised}</dt>
+                <dd>{messages.story.evidenceRandomisedText}</dd>
               </dl>
             </InfoDialog>
           </div>
@@ -71,10 +68,7 @@ export function EvidenceView({
         </aside>
       </div>
 
-      <p className="evidence-note">
-        Die Balken visualisieren die genannten Prozentwerte. Sie sind keine
-        Heilungswahrscheinlichkeit und keine Prognose für einzelne Personen.
-      </p>
+      <p className="evidence-note">{messages.story.evidenceNote}</p>
     </div>
   );
 }

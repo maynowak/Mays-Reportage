@@ -1,6 +1,8 @@
 import { useId, useState } from 'react';
 import type { PhageCycleChapter } from '../../types';
 import type { Source } from '../../../content/types';
+import { formatTemplate } from '../../../i18n/format';
+import { useLocale } from '../../../i18n/locale-context';
 import { InfoDialog } from '../InfoDialog';
 import { SourceChips } from '../SourceChips';
 
@@ -14,6 +16,7 @@ export function PhageCycleView({
   reducedMotion: boolean;
 }) {
   const [stageIndex, setStageIndex] = useState(0);
+  const { messages } = useLocale();
   const stage = chapter.stages[stageIndex];
   const stageNumber = stageIndex + 1;
   const total = chapter.stages.length;
@@ -39,9 +42,10 @@ export function PhageCycleView({
             role="img"
             aria-labelledby={`${titleId} ${descId}`}
           >
-            <title id={titleId}>Schematischer lytischer Phagenzyklus</title>
+            <title id={titleId}>{messages.story.phageSvgTitle}</title>
             <desc id={descId}>
-              Stufe {stageNumber} von {total}: {stage.title}. {stage.short} {stage.detail}
+              {messages.story.phageStageLabel} {stageNumber} / {total}: {stage.title}.{' '}
+              {stage.short} {stage.detail}
             </desc>
 
             <defs>
@@ -138,7 +142,9 @@ export function PhageCycleView({
           </svg>
 
           <div className="phage-visual__hud" aria-hidden="true">
-            <span>Stufe {String(stageNumber).padStart(2, '0')}</span>
+            <span>
+              {messages.story.phageStageLabel} {String(stageNumber).padStart(2, '0')}
+            </span>
             <span>{stage.title}</span>
           </div>
         </div>
@@ -147,11 +153,13 @@ export function PhageCycleView({
       </div>
 
       <div className="phage-panel">
-        <p className="section-kicker">Schritt {String(stageNumber).padStart(2, '0')}</p>
+        <p className="section-kicker">
+          {messages.story.phageStepLabel} {String(stageNumber).padStart(2, '0')}
+        </p>
         <h3>{stage.title}</h3>
         <p>{stage.detail}</p>
         <p className="visually-hidden" aria-live="polite">
-          Schritt {stageNumber} von {total}: {stage.title}. {stage.detail}
+          {messages.story.phageStepLabel} {stageNumber} / {total}: {stage.title}. {stage.detail}
         </p>
         <SourceChips ids={stage.sourceIds} sources={sources} />
 
@@ -162,16 +170,19 @@ export function PhageCycleView({
             onClick={() => goTo(stageIndex - 1)}
             disabled={stageIndex === 0}
           >
-            ← Zurück
+            {messages.story.phageBack}
           </button>
 
-          <ol className="phage-steps" aria-label="Schritte des Zyklus">
+          <ol className="phage-steps" aria-label={messages.story.phageStepsAria}>
             {chapter.stages.map((item, index) => (
               <li key={item.title}>
                 <button
                   type="button"
                   className={`phage-steps__button${index === stageIndex ? ' is-active' : ''}`}
-                  aria-label={`Schritt ${index + 1}: ${item.title}`}
+                  aria-label={formatTemplate(messages.story.phageStepAria, {
+                    number: index + 1,
+                    title: item.title,
+                  })}
                   aria-current={index === stageIndex ? 'step' : undefined}
                   onClick={() => goTo(index)}
                 >
@@ -187,27 +198,20 @@ export function PhageCycleView({
             onClick={() => goTo(stageIndex + 1)}
             disabled={stageIndex === total - 1}
           >
-            Weiter →
+            {messages.story.phageNext}
           </button>
         </div>
 
-        <InfoDialog
-          title="Begriffe zum Phagenzyklus"
-          trigger="Begriffe erklärt"
-        >
+        <InfoDialog title={messages.story.glossaryTitle} trigger={messages.story.glossaryTrigger}>
           <dl className="term-list">
-            <dt>Kapsid</dt>
-            <dd>Die Proteinhülle, die das Erbgut des Phagen umschließt.</dd>
-            <dt>Schwanzfasern</dt>
-            <dd>Strukturen, mit denen der Phage passende Oberflächenmerkmale des Bakteriums erkennt.</dd>
-            <dt>Lytisch</dt>
-            <dd>
-              Der Phage vermehrt sich im Bakterium und zerstört die Wirtszelle am Ende des Zyklus.
-            </dd>
-            <dt>Spezifisch</dt>
-            <dd>
-              Phagen befallen nicht beliebige Zellen, sondern bestimmte Bakterienarten oder Stämme.
-            </dd>
+            <dt>{messages.story.glossaryCapsid}</dt>
+            <dd>{messages.story.glossaryCapsidText}</dd>
+            <dt>{messages.story.glossaryTailFibres}</dt>
+            <dd>{messages.story.glossaryTailFibresText}</dd>
+            <dt>{messages.story.glossaryLytic}</dt>
+            <dd>{messages.story.glossaryLyticText}</dd>
+            <dt>{messages.story.glossarySpecific}</dt>
+            <dd>{messages.story.glossarySpecificText}</dd>
           </dl>
         </InfoDialog>
       </div>

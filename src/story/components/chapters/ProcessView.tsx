@@ -1,5 +1,6 @@
 import type { ProcessChapter } from '../../types';
 import type { Source } from '../../../content/types';
+import { useLocale } from '../../../i18n/locale-context';
 import { SourceChips } from '../SourceChips';
 
 export function ProcessView({
@@ -9,6 +10,8 @@ export function ProcessView({
   chapter: ProcessChapter;
   sources: Source[];
 }) {
+  const { messages } = useLocale();
+
   return (
     <div className="process-view">
       <ol className="process-flow">
@@ -25,7 +28,7 @@ export function ProcessView({
       </ol>
 
       <aside className="story-callout story-callout--warning">
-        <h3>Wasserprobe ist kein Arzneimittel</h3>
+        <h3>{messages.story.processWarningTitle}</h3>
         <p>{chapter.warning}</p>
         <SourceChips ids={chapter.warningSourceIds} sources={sources} />
       </aside>

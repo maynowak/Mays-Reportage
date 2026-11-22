@@ -1,6 +1,8 @@
 import type { CSSProperties } from 'react';
 import type { HeroImage, Reportage } from '../../content/types';
 import { usePrefersReducedMotion } from '../../hooks/usePrefersReducedMotion';
+import { formatReadingTime } from '../../i18n/format';
+import { useLocale } from '../../i18n/locale-context';
 import { IconArrow, IconChevronDown, PhageGlyph } from '../ui/icons';
 import { NeonButton } from '../ui/NeonButton';
 import { ParticleField } from '../ui/ParticleField';
@@ -38,6 +40,7 @@ export function CinematicHero({
   flushBottom?: boolean;
 }) {
   const reducedMotion = usePrefersReducedMotion();
+  const { locale, messages, reportagePath } = useLocale();
   const accentStyle = {
     '--accent': reportage.accent.primary,
     '--accent-2': reportage.accent.secondary,
@@ -80,30 +83,32 @@ export function CinematicHero({
           <p className="hero__sub">{reportage.subheadline}</p>
 
           <div className="hero__actions">
-            <NeonButton to={`/reportagen/${reportage.slug}`} className="btn--hero">
-              Reportage entdecken
+            <NeonButton to={reportagePath(reportage.slug)} className="btn--hero">
+              {messages.home.discoverReportage}
               <IconArrow className="btn__icon" />
             </NeonButton>
             <NeonButton variant="ghost" onClick={scrollToExplainer}>
-              Wie funktioniert das?
+              {messages.home.howDoesItWork}
               <IconChevronDown className="btn__icon" />
             </NeonButton>
           </div>
 
           <p className="hero__meta">
-            <span>Forschung: {reportage.researchDate}</span>
+            <span>
+              {messages.common.research}: {reportage.researchDate}
+            </span>
             <span className="hero__meta-sep" aria-hidden="true" />
-            <span>Lesezeit {reportage.readingTime}</span>
+            <span>{formatReadingTime(locale, messages, reportage.readingTime)}</span>
             <span className="hero__meta-sep" aria-hidden="true" />
-            <span>Titelmotiv: KI-Illustration</span>
+            <span>{messages.common.imageCredit}</span>
           </p>
         </div>
       </div>
 
       <div className="container hero__explore">
-        <span>Scroll to explore</span>
+        <span>{messages.common.scrollToExplore}</span>
         <span className="hero__explore-rule" aria-hidden="true" />
-        <span>Geschichten, die bewegen</span>
+        <span>{messages.brand.claimShort}</span>
       </div>
     </section>
   );

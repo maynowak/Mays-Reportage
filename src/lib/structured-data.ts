@@ -1,4 +1,5 @@
 import { SITE_URL } from '../content/site';
+import type { Locale } from '../i18n/types';
 
 export function buildArticleJsonLd(input: {
   title: string;
@@ -7,6 +8,7 @@ export function buildArticleJsonLd(input: {
   image: string;
   publishedAt: string;
   section: string;
+  locale: Locale;
 }): Record<string, unknown> {
   return {
     '@context': 'https://schema.org',
@@ -18,7 +20,7 @@ export function buildArticleJsonLd(input: {
     datePublished: input.publishedAt,
     dateModified: input.publishedAt,
     articleSection: input.section,
-    inLanguage: 'de',
+    inLanguage: input.locale,
     publisher: {
       '@type': 'Organization',
       name: 'Mays-Reportagen',
@@ -30,6 +32,7 @@ export function buildWebsiteJsonLd(input: {
   name: string;
   description: string;
   path?: string;
+  locale: Locale;
 }): Record<string, unknown> {
   return {
     '@context': 'https://schema.org',
@@ -37,7 +40,7 @@ export function buildWebsiteJsonLd(input: {
     name: input.name,
     description: input.description,
     url: new URL(input.path ?? '/', SITE_URL).href,
-    inLanguage: 'de',
+    inLanguage: input.locale,
   };
 }
 
@@ -45,6 +48,7 @@ export function buildCollectionJsonLd(input: {
   name: string;
   description: string;
   path: string;
+  locale: Locale;
   items: { name: string; path: string }[];
 }): Record<string, unknown> {
   return {
@@ -53,7 +57,7 @@ export function buildCollectionJsonLd(input: {
     name: input.name,
     description: input.description,
     url: new URL(input.path, SITE_URL).href,
-    inLanguage: 'de',
+    inLanguage: input.locale,
     hasPart: input.items.map((item) => ({
       '@type': 'Article',
       name: item.name,

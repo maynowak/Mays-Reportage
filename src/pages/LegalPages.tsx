@@ -1,41 +1,59 @@
 import { Link } from 'react-router-dom';
 import {
-  LEGAL_PLACEHOLDER,
+  REQUIRED_LEGAL_FIELDS,
   isLegalComplete,
   legalInfo,
-  REQUIRED_LEGAL_FIELDS,
 } from '../content/legal';
+import { RichText } from '../i18n/RichText';
+import { useLocale } from '../i18n/locale-context';
+import { STATIC_ROUTES } from '../i18n/routes';
 import { useSeo } from '../lib/seo';
 
+function legalDate(locale: 'de' | 'en'): string {
+  return locale === 'en' ? legalInfo.updated.replace(/\./g, '') : legalInfo.updated;
+}
+
 function DraftNotice() {
+  const { messages } = useLocale();
   if (isLegalComplete) return null;
   return (
     <div className="draft-notice" role="status">
-      <strong>Entwurf – nicht veröffentlichungsfähig.</strong> Es fehlen noch{' '}
-      {REQUIRED_LEGAL_FIELDS.length} Pflichtangaben. Die Seite ist bis zur Vervollständigung
-      auf <code>noindex</code> gesetzt.
+      <strong>{messages.legal.draftTitle}</strong>{' '}
+      {messages.legal.draftBody.replace('{count}', String(REQUIRED_LEGAL_FIELDS.length))}
+    </div>
+  );
+}
+
+function TranslationNotice() {
+  const { locale, messages } = useLocale();
+  if (locale !== 'en' || !messages.legal.translationNotice) return null;
+  return (
+    <div className="legal-translation-note" role="note">
+      {messages.legal.translationNotice}
     </div>
   );
 }
 
 function Field({ label, value }: { label: string; value: string | null }) {
+  const { messages } = useLocale();
   return (
     <p className="legal-field">
       <span>{label}</span>
       <strong className={value ? undefined : 'legal-field__missing'}>
-        {value ?? LEGAL_PLACEHOLDER}
+        {value ?? messages.legal.placeholder}
       </strong>
     </p>
   );
 }
 
 function EmailField() {
+  const { messages } = useLocale();
   if (!legalInfo.contactEmail) {
-    return <Field label="E-Mail" value={null} />;
+    return <Field label={messages.legal.fieldEmail} value={null} />;
   }
   return (
     <p className="legal-field">
-      <span>E-Mail</span>
+      <span>{messages.legal.fieldEmail}</span>
       <strong>
         <a className="inline-link" href={`mailto:${legalInfo.contactEmail}`}>
           {legalInfo.contactEmail}
@@ -46,269 +64,197 @@ function EmailField() {
 }
 
 function ResponsibleAddressField() {
+  const { messages } = useLocale();
   const value =
     legalInfo.responsibleAddress && legalInfo.responsibleAddress === legalInfo.operatorAddress
-      ? 'Anschrift wie oben'
+      ? messages.legal.fieldSameAddress
       : legalInfo.responsibleAddress;
-  return <Field label="Anschrift" value={value} />;
+  return <Field label={messages.legal.fieldAddress} value={value} />;
 }
 
 export function ImpressumPage() {
+  const { locale, messages, staticPath } = useLocale();
+
   useSeo({
-    title: 'Impressum — Mays-Reportagen',
-    description:
-      'Impressum und Anbieterkennzeichnung von Mays-Reportagen, einem redaktionellen Wissenschaftsmagazin.',
-    canonicalPath: '/impressum',
+    title: messages.seo.imprint.title,
+    description: messages.seo.imprint.description,
+    canonicalPath: staticPath('imprint'),
+    locale,
+    alternates: STATIC_ROUTES.imprint,
     image: '/media/phagen/og-phagen.jpg',
-    imageAlt: 'Mays-Reportagen',
+    imageAlt: messages.common.siteName,
     noIndex: !isLegalComplete,
   });
 
   return (
     <div className="page legal-page">
       <div className="container legal-page__inner">
-        <p className="section-kicker">Rechtliches</p>
-        <h1>Impressum</h1>
-        <p className="legal-page__intro">
-          Mays-Reportagen ist ein redaktionelles Online-Magazin für Wissenschaft und
-          Recherche. Die nachfolgenden Angaben kennzeichnen die Betreiberin und die für
-          journalistisch-redaktionelle Inhalte verantwortliche Person.
-        </p>
+        <p className="section-kicker">{messages.legal.kicker}</p>
+        <h1>{messages.legal.imprint.title}</h1>
+        <p className="legal-page__intro">{messages.legal.imprint.intro}</p>
 
         <DraftNotice />
+        <TranslationNotice />
 
         <section className="legal-section" aria-labelledby="impressum-anbieter">
-          <h2 id="impressum-anbieter">
-            Anbieterkennzeichnung nach § 5 DDG und § 18 Abs. 1 MStV
-          </h2>
-          <Field label="Betreiberin / Betreiber" value={legalInfo.operatorName} />
-          <Field label="Anschrift" value={legalInfo.operatorAddress} />
+          <h2 id="impressum-anbieter">{messages.legal.imprint.providerHeading}</h2>
+          <Field label={messages.legal.fieldOperator} value={legalInfo.operatorName} />
+          <Field label={messages.legal.fieldAddress} value={legalInfo.operatorAddress} />
           <EmailField />
         </section>
 
         <section className="legal-section" aria-labelledby="impressum-verantwortlich">
-          <h2 id="impressum-verantwortlich">
-            Verantwortlich im Sinne des § 18 Abs. 2 MStV
-          </h2>
-          <p>Für die journalistisch-redaktionellen Inhalte dieser Website:</p>
-          <Field label="Name" value={legalInfo.responsiblePerson} />
+          <h2 id="impressum-verantwortlich">{messages.legal.imprint.responsibleHeading}</h2>
+          <p>{messages.legal.imprint.responsibleIntro}</p>
+          <Field label={messages.legal.fieldName} value={legalInfo.responsiblePerson} />
           <ResponsibleAddressField />
         </section>
 
         <section className="legal-section" aria-labelledby="impressum-bilder">
-          <h2 id="impressum-bilder">Bildherkunft und KI-Kennzeichnung</h2>
+          <h2 id="impressum-bilder">{messages.legal.imprint.imagesHeading}</h2>
           <p>
-            Die Titelmotive sind <strong>KI-generierte Illustrationen</strong>, keine
-            Mikroskopaufnahmen. Herkunft, Bearbeitung und offene Rechtefragen sind im{' '}
-            <Link className="inline-link" to="/bildnachweis">
-              Bildnachweis
-            </Link>{' '}
-            dokumentiert.
+            <RichText parts={messages.legal.imprint.images} />
           </p>
         </section>
 
-        <p className="legal-page__stand">Stand: {legalInfo.updated}</p>
+        <p className="legal-page__stand">
+          {messages.legal.updatedLabel}: {legalDate(locale)}
+        </p>
       </div>
     </div>
   );
 }
 
 export function PrivacyPage() {
+  const { locale, messages, staticPath } = useLocale();
+
   useSeo({
-    title: 'Datenschutz — Mays-Reportagen',
-    description:
-      'Datenschutzhinweise von Mays-Reportagen: statisches Hosting bei Vercel, keine Cookies, kein Tracking, lokal gespeicherte Schriftarten.',
-    canonicalPath: '/datenschutz',
+    title: messages.seo.privacy.title,
+    description: messages.seo.privacy.description,
+    canonicalPath: staticPath('privacy'),
+    locale,
+    alternates: STATIC_ROUTES.privacy,
     image: '/media/phagen/og-phagen.jpg',
-    imageAlt: 'Mays-Reportagen',
+    imageAlt: messages.common.siteName,
     noIndex: !isLegalComplete,
   });
+
+  const { privacy } = messages.legal;
 
   return (
     <div className="page legal-page">
       <div className="container legal-page__inner">
-        <p className="section-kicker">Rechtliches</p>
-        <h1>Datenschutz</h1>
-        <p className="legal-page__intro">
-          Diese Hinweise beschreiben die tatsächliche technische Konfiguration der
-          statischen Website. Es werden keine Analyse-, Werbe- oder Trackingdienste
-          eingesetzt.
-        </p>
+        <p className="section-kicker">{messages.legal.kicker}</p>
+        <h1>{privacy.title}</h1>
+        <p className="legal-page__intro">{privacy.intro}</p>
 
         <DraftNotice />
+        <TranslationNotice />
 
         <section className="legal-section" aria-labelledby="ds-verantwortlich">
-          <h2 id="ds-verantwortlich">Verantwortliche Person</h2>
-          <Field label="Name" value={legalInfo.operatorName} />
+          <h2 id="ds-verantwortlich">{privacy.responsibleHeading}</h2>
+          <Field label={messages.legal.fieldName} value={legalInfo.operatorName} />
           <EmailField />
           <p className="legal-page__note">
-            Postanschrift: siehe{' '}
-            <Link className="inline-link" to="/impressum">
-              Impressum
-            </Link>
-            .
+            <RichText parts={privacy.responsiblePostal} />
           </p>
         </section>
 
         <section className="legal-section" aria-labelledby="ds-hosting">
-          <h2 id="ds-hosting">Hosting und Auslieferung</h2>
+          <h2 id="ds-hosting">{privacy.hostingHeading}</h2>
           <p>
-            Die Website wird bei <strong>{legalInfo.hostingProvider}</strong> gehostet und
-            als statische Anwendung ausgeliefert. Beim Abruf verarbeitet Vercel nach
-            eigenen Angaben technisch erforderliche Verbindungsdaten wie IP-Adresse,
-            Zeitpunkt, angeforderte Ressource, User-Agent und Statuscode, um die Website
-            auszuliefern und Angriffe abzuwehren.
+            <RichText parts={privacy.hostingIntro} />
           </p>
-          <Field label="Hosting-Anbieter" value={legalInfo.hostingProvider} />
-          <p className="legal-page__note">
-            Die konkrete Log-Art, Aufbewahrung und Verarbeitungsregion hängen vom
-            Vercel-Tarif und den Kontoeinstellungen ab. Vercel dokumentiert
-            tarifabhängige Aufbewahrungsfristen (u. a. Hobby 1 Stunde, Pro 1 Tag;
-            statische Anfragen gegebenenfalls nur über Log Drains). Maßgeblich sind der
-            tatsächlich genutzte Tarif und das Vercel-Dashboard.{' '}
-            <a
-              className="inline-link"
-              href="https://vercel.com/docs/logs/runtime"
-              target="_blank"
-              rel="noreferrer noopener"
-            >
-              Vercel-Logdokumentation
-            </a>
-          </p>
-          <p className="legal-page__note">
-            Vercel stellt nach eigenen Angaben eine Datenverarbeitungsvereinbarung (DPA)
-            für Enterprise- und Pro-Tarife bereit. Ob der genutzte Tarif davon erfasst ist
-            und eine Vereinbarung abgeschlossen wurde, ist im Vercel-Konto zu prüfen.{' '}
-            <a
-              className="inline-link"
-              href="https://vercel.com/legal/dpa"
-              target="_blank"
-              rel="noreferrer noopener"
-            >
-              Vercel-DPA
-            </a>
-          </p>
-          <p className="legal-page__note">
-            Vercel Inc. ist ein US-amerikanisches Unternehmen; eine Verarbeitung in den
-            USA und weiteren Standorten ist möglich. Vercel verweist auf das EU-U.S. Data
-            Privacy Framework und Standardvertragsklauseln. Die konkrete Übermittlungs-
-            grundlage ist tarif- und vertragsabhängig vor der Freigabe zu prüfen.{' '}
-            <a
-              className="inline-link"
-              href="https://vercel.com/legal/privacy-policy"
-              target="_blank"
-              rel="noreferrer noopener"
-            >
-              Vercel-Privacy-Notice
-            </a>
-          </p>
-          <p className="legal-page__note">
-            Vercel kann System- und Nutzungsdaten nach seiner Privacy Notice verarbeiten.
-            Die team- und projektspezifischen Data-Preferences (u. a. KI-Modelltraining)
-            sind vor der Veröffentlichung im Vercel-Konto zu prüfen.
-          </p>
+          <Field label={messages.legal.fieldHosting} value={legalInfo.hostingProvider} />
+          {privacy.hostingNotes.map((note, index) => (
+            <p className="legal-page__note" key={index}>
+              <RichText parts={note} />
+            </p>
+          ))}
         </section>
 
         <section className="legal-section" aria-labelledby="ds-keine-cookies">
-          <h2 id="ds-keine-cookies">Keine Cookies, kein Tracking</h2>
-          <p>
-            Die Anwendung setzt keine Cookies, verwendet keine Analyse- oder
-            Werbe-Trackingdienste und speichert keine Nutzungsprofile im Browser. Es gibt
-            keine Kontaktformulare und keinen Newsletter. Es werden keine
-            einwilligungspflichtigen Cookies oder vergleichbaren Technologien eingesetzt;
-            ein Consent-Banner ist daher nicht erforderlich.
-          </p>
+          <h2 id="ds-keine-cookies">{privacy.cookiesHeading}</h2>
+          <p>{privacy.cookiesText}</p>
         </section>
 
         <section className="legal-section" aria-labelledby="ds-schriften">
-          <h2 id="ds-schriften">Schriftarten und externe Inhalte</h2>
-          <p>
-            Die verwendeten Schriftarten werden mit der Anwendung ausgeliefert und nicht
-            von externen Font-CDNs geladen. Es werden keine eingebetteten Videos, Karten
-            oder Social-Media-Widgets geladen. Externe Quellenlinks führen erst nach einem
-            Klick auf die Websites Dritter.
-          </p>
+          <h2 id="ds-schriften">{privacy.fontsHeading}</h2>
+          <p>{privacy.fontsText}</p>
         </section>
 
         <section className="legal-section" aria-labelledby="ds-rechte">
-          <h2 id="ds-rechte">Ihre Rechte</h2>
-          <p>
-            Sie haben im Rahmen der DSGVO das Recht auf Auskunft, Berichtigung, Löschung,
-            Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Zudem
-            besteht ein Beschwerderecht bei einer Datenschutzaufsichtsbehörde.
-          </p>
-          <p>
-            Für Anfragen zum Datenschutz nutzen Sie bitte die im Impressum genannte
-            E-Mail-Adresse.
-          </p>
+          <h2 id="ds-rechte">{privacy.rightsHeading}</h2>
+          <p>{privacy.rightsText}</p>
+          <p>{privacy.rightsContact}</p>
         </section>
 
-        <p className="legal-page__stand">Stand: {legalInfo.updated}</p>
+        <p className="legal-page__stand">
+          {messages.legal.updatedLabel}: {legalDate(locale)}
+        </p>
       </div>
     </div>
   );
 }
 
 export function ImageCreditsPage() {
+  const { locale, messages, staticPath } = useLocale();
+  const { credits } = messages.legal;
+
   useSeo({
-    title: 'Bildnachweis — Mays-Reportagen',
-    description:
-      'Herkunft und Kennzeichnung der KI-generierten Illustrationen von Mays-Reportagen.',
-    canonicalPath: '/bildnachweis',
+    title: messages.seo.credits.title,
+    description: messages.seo.credits.description,
+    canonicalPath: staticPath('credits'),
+    locale,
+    alternates: STATIC_ROUTES.credits,
     image: '/media/phagen/og-phagen.jpg',
-    imageAlt: 'Mays-Reportagen',
+    imageAlt: messages.common.siteName,
   });
 
   return (
     <div className="page legal-page">
       <div className="container legal-page__inner">
-        <p className="section-kicker">Transparenz</p>
-        <h1>Bildnachweis</h1>
-        <p className="legal-page__intro">
-          Alle großformatigen Motive dieses Magazins sind Illustrationen. Sie zeigen keine
-          mikroskopischen Aufnahmen und sind nicht als wissenschaftliche Dokumentation
-          verwendbar.
+        <p className="section-kicker">{messages.about.transparencyKicker}</p>
+        <h1>{credits.title}</h1>
+        <p className="legal-page__intro">{credits.intro}</p>
+
+        <TranslationNotice />
+
+        <section className="legal-section">
+          <h2>{credits.storyHeading}</h2>
+          {credits.storyTexts.map((paragraph, index) => (
+            <p key={index}>
+              <RichText parts={paragraph} />
+            </p>
+          ))}
+          {credits.storyFiles.length > 0 && (
+            <p>
+              <RichText parts={credits.storyFiles} />
+            </p>
+          )}
+        </section>
+
+        <section className="legal-section">
+          <h2>{credits.referencesHeading}</h2>
+          <p>
+            <RichText parts={credits.referencesText} />
+          </p>
+        </section>
+
+        <section className="legal-section">
+          <h2>{credits.principleHeading}</h2>
+          <p>{credits.principleText}</p>
+        </section>
+
+        <p className="legal-page__stand">
+          {messages.legal.updatedLabel}: {legalDate(locale)}
         </p>
 
-        <section className="legal-section">
-          <h2>Titelgeschichte: Bakteriophagen</h2>
-          <p>
-            <strong>KI-generierte Illustration.</strong> Datei:{' '}
-            <code>phagen-hero.png</code> (1672 × 941 px), geliefert vom Auftraggeber als
-            Designreferenz. Das Titelmotiv und die Desktop-Designreferenz wurden nach
-            Angaben der Betreiberin mit OpenAI-Bildgenerierung erstellt. Modell, Prompt,
-            Urheberschaft und Lizenz sind nicht dokumentiert. Eine Lizenzgarantie wird
-            nicht behauptet; die Nutzungsrechte für eine öffentliche Veröffentlichung sind
-            vor dem Release zu klären. Die Einordnung der OpenAI-Nutzungsbedingungen
-            ersetzt keine Rechtefreigabe Dritter.
-          </p>
-          <p>
-            Ausgeliefert werden ausschließlich optimierte WebP-Derivate (640/960/1280/1672
-            px) und ein OG-Ausschnitt (1200 × 630 px). Das Original bleibt unverändert
-            unter <code>assets/source/phagen-hero.png</code> gesichert.
-          </p>
-        </section>
-
-        <section className="legal-section">
-          <h2>Designreferenzen</h2>
-          <p>
-            <code>phagen-design-reference.png</code> und{' '}
-            <code>phagen-mobile-reference.png</code> dienten ausschließlich als visuelle
-            Referenz für Farben, Typografie und mobile Anordnung. Sie werden nicht
-            ausgeliefert und nicht als Inhalt verwendet.
-          </p>
-        </section>
-
-        <section className="legal-section">
-          <h2>Grundsatz</h2>
-          <p>
-            Illustrationen werden im Bildunterschriftstext und im Alternativtext als
-            KI-generiert gekennzeichnet. Es werden keine Mikroskopaufnahmen,
-            Patientenfotos oder fremden Pressebilder verwendet.
-          </p>
-        </section>
-
-        <p className="legal-page__stand">Stand: {legalInfo.updated}</p>
+        <p className="legal-page__note">
+          <Link className="inline-link" to={staticPath('imprint')}>
+            {messages.legal.imprint.title}
+          </Link>
+        </p>
       </div>
     </div>
   );
