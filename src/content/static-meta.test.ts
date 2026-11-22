@@ -38,8 +38,9 @@ describe('static page metadata (DE/EN)', () => {
       expect(page.image).toMatch(/^\/media\//);
       expect(page.imageAlt).toMatch(/KI-generierte Illustration|AI-generated illustration/);
       expect(page.alternates[page.locale]).toBe(page.path);
-      expect(page.jsonLd?.['@type'] ?? 'none').toMatch(/WebSite|CollectionPage|NewsArticle|none/);
-      expect(page.jsonLd?.inLanguage ?? page.locale).toBe(page.locale);
+      expect(page.jsonLd?.['@type'] ?? 'none').toMatch(/WebSite|CollectionPage|NewsArticle|WebPage/);
+      expect(page.jsonLd?.inLanguage).toBe(page.locale);
+      expect(page.jsonLd?.url).toBe(`https://mays-reportage.vercel.app${page.path}`);
     }
   });
 

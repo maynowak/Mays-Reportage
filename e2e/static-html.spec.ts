@@ -47,6 +47,12 @@ test.describe('static HTML metadata (no JavaScript)', () => {
       expect(html).toContain('name="robots" content="index,follow"');
       expect(html).toContain(`hreflang="${page.lang === 'de' ? 'en' : 'de'}"`);
       expect(html).not.toContain('noindex,follow');
+
+      const jsonLdMatch = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+      expect(jsonLdMatch).not.toBeNull();
+      const jsonLd = JSON.parse(jsonLdMatch?.[1] ?? '{}');
+      expect(jsonLd.inLanguage).toBe(page.lang);
+      expect(jsonLd.url).toBe(`${SITE}${page.path}`);
     });
   }
 

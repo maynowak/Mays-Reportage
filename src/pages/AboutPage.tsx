@@ -5,6 +5,7 @@ import { getFeaturedReportage } from '../content/reportagen';
 import { useLocale } from '../i18n/locale-context';
 import { STATIC_ROUTES } from '../i18n/routes';
 import { useSeo } from '../lib/seo';
+import { buildWebPageJsonLd } from '../lib/structured-data';
 
 export function AboutPage() {
   const { locale, messages, staticPath, reportagePath } = useLocale();
@@ -18,6 +19,12 @@ export function AboutPage() {
     alternates: STATIC_ROUTES.about,
     image: '/media/phagen/og-phagen.jpg',
     imageAlt: messages.common.siteName,
+    jsonLd: buildWebPageJsonLd({
+      name: messages.seo.about.title,
+      description: messages.seo.about.description,
+      path: staticPath('about'),
+      locale,
+    }),
   });
 
   return (

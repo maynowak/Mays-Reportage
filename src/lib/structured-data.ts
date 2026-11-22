@@ -44,6 +44,27 @@ export function buildWebsiteJsonLd(input: {
   };
 }
 
+export function buildWebPageJsonLd(input: {
+  name: string;
+  description: string;
+  path: string;
+  locale: Locale;
+}): Record<string, unknown> {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: input.name,
+    description: input.description,
+    url: new URL(input.path, SITE_URL).href,
+    inLanguage: input.locale,
+    isPartOf: {
+      '@type': 'WebSite',
+      name: 'Mays-Reportagen',
+      url: new URL('/', SITE_URL).href,
+    },
+  };
+}
+
 export function buildCollectionJsonLd(input: {
   name: string;
   description: string;

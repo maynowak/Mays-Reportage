@@ -8,6 +8,7 @@ import { RichText } from '../i18n/RichText';
 import { useLocale } from '../i18n/locale-context';
 import { STATIC_ROUTES } from '../i18n/routes';
 import { useSeo } from '../lib/seo';
+import { buildWebPageJsonLd } from '../lib/structured-data';
 
 function legalDate(locale: 'de' | 'en'): string {
   return locale === 'en' ? legalInfo.updated.replace(/\./g, '') : legalInfo.updated;
@@ -84,6 +85,12 @@ export function ImpressumPage() {
     image: '/media/phagen/og-phagen.jpg',
     imageAlt: messages.common.siteName,
     noIndex: !isLegalComplete,
+    jsonLd: buildWebPageJsonLd({
+      name: messages.seo.imprint.title,
+      description: messages.seo.imprint.description,
+      path: staticPath('imprint'),
+      locale,
+    }),
   });
 
   return (
@@ -137,6 +144,12 @@ export function PrivacyPage() {
     image: '/media/phagen/og-phagen.jpg',
     imageAlt: messages.common.siteName,
     noIndex: !isLegalComplete,
+    jsonLd: buildWebPageJsonLd({
+      name: messages.seo.privacy.title,
+      description: messages.seo.privacy.description,
+      path: staticPath('privacy'),
+      locale,
+    }),
   });
 
   const { privacy } = messages.legal;
@@ -209,6 +222,12 @@ export function ImageCreditsPage() {
     alternates: STATIC_ROUTES.credits,
     image: '/media/phagen/og-phagen.jpg',
     imageAlt: messages.common.siteName,
+    jsonLd: buildWebPageJsonLd({
+      name: messages.seo.credits.title,
+      description: messages.seo.credits.description,
+      path: staticPath('credits'),
+      locale,
+    }),
   });
 
   return (

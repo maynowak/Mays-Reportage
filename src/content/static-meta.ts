@@ -7,6 +7,7 @@ import { isLegalComplete } from './legal';
 import {
   buildArticleJsonLd,
   buildCollectionJsonLd,
+  buildWebPageJsonLd,
   buildWebsiteJsonLd,
 } from '../lib/structured-data';
 import { getMessages } from '../i18n/messages';
@@ -115,6 +116,12 @@ function pagesForLocale(locale: Locale): StaticPageMeta[] {
       type: 'website',
       alternates: STATIC_ROUTES.about,
       priority: '0.5',
+      jsonLd: buildWebPageJsonLd({
+        name: messages.seo.about.title,
+        description: messages.seo.about.description,
+        path: STATIC_ROUTES.about[locale],
+        locale,
+      }),
     },
     {
       path: STATIC_ROUTES.imprint[locale],
@@ -127,6 +134,12 @@ function pagesForLocale(locale: Locale): StaticPageMeta[] {
       alternates: STATIC_ROUTES.imprint,
       priority: '0.2',
       noIndex: legalNoIndex,
+      jsonLd: buildWebPageJsonLd({
+        name: messages.seo.imprint.title,
+        description: messages.seo.imprint.description,
+        path: STATIC_ROUTES.imprint[locale],
+        locale,
+      }),
     },
     {
       path: STATIC_ROUTES.privacy[locale],
@@ -139,6 +152,12 @@ function pagesForLocale(locale: Locale): StaticPageMeta[] {
       alternates: STATIC_ROUTES.privacy,
       priority: '0.2',
       noIndex: legalNoIndex,
+      jsonLd: buildWebPageJsonLd({
+        name: messages.seo.privacy.title,
+        description: messages.seo.privacy.description,
+        path: STATIC_ROUTES.privacy[locale],
+        locale,
+      }),
     },
     {
       path: STATIC_ROUTES.credits[locale],
@@ -150,6 +169,12 @@ function pagesForLocale(locale: Locale): StaticPageMeta[] {
       type: 'website',
       alternates: STATIC_ROUTES.credits,
       priority: '0.3',
+      jsonLd: buildWebPageJsonLd({
+        name: messages.seo.credits.title,
+        description: messages.seo.credits.description,
+        path: STATIC_ROUTES.credits[locale],
+        locale,
+      }),
     },
   ];
 }

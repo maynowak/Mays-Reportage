@@ -81,6 +81,12 @@ describe('Mays-Reportagen app — German', () => {
     expect(screen.getByRole('heading', { name: 'Recherche vor Tempo' })).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: 'Keine Heilversprechen' })).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: 'Medizinischer Hinweis' })).toBeInTheDocument();
+    expect(document.head.querySelector('script[type="application/ld+json"]')).toHaveTextContent(
+      '"@type":"WebPage"',
+    );
+    expect(document.head.querySelector('script[type="application/ld+json"]')).toHaveTextContent(
+      '"inLanguage":"de"',
+    );
   });
 
   it('shows the archive with published and planned reportagen', () => {
