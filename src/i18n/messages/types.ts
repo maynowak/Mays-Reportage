@@ -329,4 +329,11 @@ export interface Messages {
     notFound: { title: string; description: string };
     reportageNotFound: { title: string; description: string };
   };
+  tour: {
+    "01a.banner.expanded": string;
+    "01a.banner.collapsed": string;
+  };
+  dashboard: {
+    demoMode: string;
+  };
 }

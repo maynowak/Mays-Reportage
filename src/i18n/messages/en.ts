@@ -448,5 +448,12 @@ export const en: Messages = {
       title: 'Reportage not found — Mays-Reportagen',
       description: 'This reportage is not available.',
     },
+    tour: {
+      "01a.banner.expanded": "● DEMO-MODE | Sample data | End demo [−]",
+      "01a.banner.collapsed": "● DEMO [+]",
+    },
+    dashboard: {
+      demoMode: "DEMO MODE",
+    },
   },
 };
