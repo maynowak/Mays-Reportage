@@ -1,5 +1,5 @@
 {
-  "task": "MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-02",
+  "task": "MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-02H",
   "baselineTask": "MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-01",
   "baselineCommit": "4b80b19",
   "mainCommit": "b19893f",
@@ -22,11 +22,12 @@
       "skipReason": "Chromium-only clipboard permission and screenshot capture"
     },
     "webkit": {
-      "passed": 0,
-      "failed": 68,
+      "passed": 93,
+      "failed": 0,
       "skipped": 4,
-      "status": "BLOCKED_ENVIRONMENT",
-      "rootCause": "MiniBrowser: libavif.so.16 missing; no passwordless package installation available"
+      "status": "PASS",
+      "environment": "mcr.microsoft.com/playwright:v1.65.1-noble",
+      "note": "Official Playwright container; local host was missing libavif/libjxl/WPE libraries. LCP unsupported in WebKit, so the test used a Navigation Timing loadEventEnd budget fallback (1064 ms) instead of skipping."
     }
   },
   "build": {
@@ -71,12 +72,14 @@
     "hydrationReplacesBody": true,
     "soft404Remediated": true,
     "canonicalAndHreflang": true,
-    "sitemapLastmodReportage": "2026-12-01"
+    "sitemapLastmodReportage": "2026-12-01",
+    "httpPreviewVerified": false,
+    "httpPreviewStatus": "BLOCKED_NO_AUTHORIZED_PREVIEW"
   },
   "openFindings": [
     "Medical review of editorial scientific summaries remains REQUIRES_MEDICAL_REVIEW; no human medical approval was performed.",
-    "WebKit E2E is blocked by a missing container library (libavif.so.16), not by application code.",
-    "No authorised Google Search Console data or search-volume data; no reach increase is claimed.",
-    "Actual HTTP 404 status must be verified on the Vercel preview/production host because local Vite preview uses SPA fallback."
-  ]
+    "No authorized Vercel preview exists; actual HTTP 404 status and preview SEO acceptance remain blocked until owner approval.",
+    "No authorised Google Search Console data or search-volume data; no reach increase is claimed."
+  ],
+  "priorTask": "MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-02"
 }

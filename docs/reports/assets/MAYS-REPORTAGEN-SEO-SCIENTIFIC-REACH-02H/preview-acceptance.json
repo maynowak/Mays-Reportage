@@ -1,0 +1,73 @@
+{
+  "task": "MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-02H",
+  "generatedAt": "2026-12-01",
+  "preview": {
+    "status": "BLOCKED_NO_AUTHORIZED_PREVIEW",
+    "project": "maymilly/mays-reportage",
+    "branch": "feature/mays-reportagen-seo-scientific-reach-01",
+    "existingDeploymentsChecked": true,
+    "featureBranchPreviewFound": false,
+    "existingDeployments": [
+      {
+        "url": "mays-reportage-3skz86hoc-maymilly.vercel.app",
+        "state": "ERROR",
+        "target": "production",
+        "branch": "main",
+        "sha": "b19893fb13691ec4d222954588ed85c4f8baa370"
+      },
+      {
+        "url": "mays-reportage-5aayfwypo-maymilly.vercel.app",
+        "state": "READY",
+        "target": "production",
+        "branch": "main",
+        "sha": "5c533d8bf15033ed62085bbb69bda57899ab064d"
+      },
+      {
+        "url": "mays-reportage-kgjownyub-maymilly.vercel.app",
+        "state": "READY",
+        "target": "production",
+        "branch": "main",
+        "sha": "8dc8e13f0ef7c6115113abb7860cbf8191fab5c2"
+      }
+    ],
+    "deploymentExecuted": false,
+    "productionMutated": false,
+    "preparedCommand": "vercel link --yes --project mays-reportage && vercel deploy --yes --scope maymilly",
+    "dryRun": {
+      "status": "PASS",
+      "framework": "Vite",
+      "fileCount": 346,
+      "totalSize": 83207939,
+      "ignored": [".env.local", ".git", ".gitignore", ".vercel", "node_modules"]
+    },
+    "note": "Dry-run only. No preview or production deployment was created; explicit owner approval is required before execution."
+  },
+  "localProductionChecks": {
+    "validRoutes": 14,
+    "validRoutesHttp200": 14,
+    "reportageEmbeddedReferences": 27,
+    "reportageRootElements": 1,
+    "noscriptFallbackPresent": false,
+    "staticHtmlTests": "PASS",
+    "canonicalHreflangSitemapTests": "PASS",
+    "reactMountDuplicateH1": false,
+    "unknownPathLocalStatus": "200 (Vite dev/preview SPA fallback; not representative of Vercel production routing)"
+  },
+  "soft404": {
+    "configStatus": "REMEDIATED",
+    "vercelCatchAllRewritesRemoved": true,
+    "notFoundPage": "public/404.html",
+    "notFoundNoIndex": true,
+    "notFoundCanonical": false,
+    "xRobotsTagConfigured": true,
+    "actualPreviewHttp404Verified": false,
+    "verificationBlocker": "No authorized Vercel preview exists; production deployment is prohibited without explicit approval."
+  },
+  "productionConfiguration": {
+    "mutated": false,
+    "reviewedReadOnly": true,
+    "catchAllRewritesAbsent": true,
+    "knownRouteRewritesPresent": 13,
+    "sitemapUrls": 14
+  }
+}

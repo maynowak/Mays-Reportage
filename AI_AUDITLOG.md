@@ -84,3 +84,10 @@ The following tasks have been completed with reports in docs/reports/:
 - Report: `docs/reports/MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-02.md`
 - Status: `PARTIAL` — reguläres statisches Pre-Rendering, 27 Quellen (S14 via PMC verifiziert, S22–S27 neu), 202 Keywords DE/EN, 49 Entitäten, 13 Intents, 117 Matches, 0 Validierungsfehler; 69 Unit-Tests, Chromium 97/97, Firefox 93+4 Skip, `npm audit` 0.
 - Offen: menschliche medizinische Fachprüfung, produktiver Vercel-404-Nachweis, WebKit (`libavif.so.16` fehlt); kein Main-Merge, kein Deployment.
+
+2026-12-01 · MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-02H
+- Branch: `feature/mays-reportagen-seo-scientific-reach-01`
+- Feature-Commit: `2fdc38f`
+- Report: `docs/reports/MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-02H.md`
+- Status: `PARTIAL` — WebKit im offiziellen Playwright-v1.65.1-noble-Container 93 PASS/4 Skips, Chromium 97/97, Firefox 93+4; 69 Unit-Tests, 27 Referenzen, 202 Keywords, 49 Entitäten, 13 Intents, 117 Matches, 0 Validierungsfehler; 14/14 lokale Routen HTTP 200.
+- Offen: autorisierte Vercel-Preview und produktiver 404-Nachweis, menschliche medizinische Fachprüfung der 14 markierten Aussagen; kein Deployment, kein Main-Merge.

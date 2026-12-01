@@ -1,5 +1,6 @@
 {
-  "task": "MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-02",
+  "task": "MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-02H",
+  "priorTask": "MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-02",
   "generatedAt": "2026-12-01",
   "chromium": {
     "status": "PASS",
@@ -20,14 +21,24 @@
     ]
   },
   "webkit": {
-    "status": "BLOCKED_ENVIRONMENT",
-    "failed": 68,
+    "status": "PASS",
+    "passed": 93,
+    "failed": 0,
     "skipped": 4,
-    "smokeTest": "FAIL",
-    "error": "browserType.launch: Target page, context or browser has been closed",
-    "rootCause": "MiniBrowser: error while loading shared libraries: libavif.so.16: cannot open shared object file: No such file or directory",
-    "classification": "Missing operating-system/container shared library, not an application failure",
-    "remediation": "Run WebKit in an authorised CI image or install the missing libavif runtime with owner approval; do not disable tests."
+    "skips": [
+      "Clipboard permissions are only granted for Chromium in this test setup.",
+      "Screenshot capture is intentionally Chromium-only.",
+      "Screenshot capture is intentionally Chromium-only.",
+      "Screenshot capture is intentionally Chromium-only."
+    ],
+    "smokeTest": "PASS",
+    "browserVersion": "27.2",
+    "playwrightVersion": "1.65.1",
+    "hostEnvironment": "Ubuntu 24.04.5 LTS; local WebKit blocked by missing libavif.so.16, libjxl.so.0.8, libWPEWebKit-2.0.so.1 and libbacktrace.so.0",
+    "recoveryEnvironment": "mcr.microsoft.com/playwright:v1.65.1-noble (official Playwright image), isolated Docker container",
+    "rootCause": "Local host lacked official Playwright browser runtime libraries; not an application failure",
+    "remediation": "Ran the official Playwright container instead of creating unsafe symlinks or changing global system libraries",
+    "performanceFallback": "WebKit exposed no LCP entry; the test kept a real 4000 ms budget via Navigation Timing loadEventEnd (1064 ms) and recorded an annotation instead of skipping."
   },
   "i18nWorkingTree": {
     "files": [
