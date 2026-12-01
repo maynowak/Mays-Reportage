@@ -70,3 +70,10 @@ Latest HEAD: f5235ca (Merge PR #4; Dokumentations-Commit lokal)
 
 The following tasks have been completed with reports in docs/reports/:
 - B8.6 FINAL-[Stepnames]-[fe anitherpart of]-[count like 01] → like -> docs/reports/BACKUP-08.6-FINAL-REMOTE-STATE-RECOVERY-AUDIT.md
+
+2026-12-01 · MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-01
+- Branch: `feature/mays-reportagen-seo-scientific-reach-01`
+- Feature-Commit: `50c8ef3` (Code/Content/Tests/Evidence)
+- Report: `docs/reports/MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-01.md`
+- Status: `PARTIAL` — 21 Quellen (S1–S14 erhalten, S15–S21 neu), 132 Keywords DE/EN, 32 Entitäten, 9 Intents, 85 Matches; 65 Unit-Tests, Chromium 95/95, Firefox 91+4 Skip; WebKit-Umgebung und medizinische Fachprüfung offen.
+- Kein Main-Merge, kein Deployment. Keine erfundenen Quellen, Suchvolumina oder Heilversprechen.

@@ -33,3 +33,4 @@ I18N-02 workstream reports:
 
 SEO-INDEXING-01 workstream reports:
 [Execution Log](docs/reports/18-01-MAYS-REPORTAGEN-SEO-INDEXING-01-EXECUTION_LOG.md).
+| MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-01 | [MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-01.md](docs/reports/MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-01.md) | PARTIAL — 21 Quellen (7 neu), 132 Keywords DE/EN, 32 Entitäten, 9 Intents, 85 Matches; 65 Unit-Tests, Chromium 95/95, Firefox 91+4 Skip, WebKit-Umgebung offen; medizinische Fachprüfung/S14-Volltext offen |
