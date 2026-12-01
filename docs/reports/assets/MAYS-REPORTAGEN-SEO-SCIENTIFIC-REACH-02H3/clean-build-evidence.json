@@ -1,0 +1,91 @@
+{
+  "task": "MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-02H3",
+  "generatedAt": "2026-12-01",
+  "baselineCommit": "8e61f5dd44a27a85d1f02a777de293d5b28a5330",
+  "codeCommits": [
+    "7d4d0fea017630ad8576ebd1d5a373ca8f383bdf",
+    "80441c63c5ce904aef864546dfb7ee3e0a880e20"
+  ],
+  "initialCleanBuildFailure": {
+    "command": "npm ci && npm run build",
+    "exitCode": 2,
+    "errors": [
+      "src/i18n/messages/de.ts(446,5): error TS2353: 'tour' does not exist in the seo object type",
+      "src/i18n/messages/en.ts(451,5): error TS2353: 'tour' does not exist in the seo object type"
+    ],
+    "rootCause": "tour and dashboard were nested inside seo in de.ts/en.ts, while the Messages interface declares them at root level. The original local working tree only passed because protected uncommitted @ts-expect-error/optional-type edits masked the defect.",
+    "consumerFinding": "DemoBanner read messages via flat keys and any casts, and its empty-string JSON.parse state initializer could crash when no saved expansion state existed."
+  },
+  "repair": {
+    "deEnRootPlacement": true,
+    "typesChanged": false,
+    "typeAuthority": "src/i18n/messages/types.ts already declared tour/dashboard at root; it was left unchanged",
+    "demoBannerTypeSafe": true,
+    "demoBannerCrashFixed": true,
+    "tsExpectErrorRemovedFromDeployment": true,
+    "tsIgnoreAdded": false,
+    "anyAdded": false,
+    "seoTextChanged": false,
+    "scientificContentChanged": false,
+    "ciWorkflowChanged": ".github/workflows/ci.yml now runs the existing clean-checkout verify/browser job on feature/** pushes"
+  },
+  "finalCleanWorktree": {
+    "path": "/home/dci-student/projects/mays-reportage-02h3-clean",
+    "commit": "80441c63c5ce904aef864546dfb7ee3e0a880e20",
+    "status": "clean",
+    "npmCi": "PASS",
+    "npmRunVerify": "PASS",
+    "npmRunBuild": "PASS",
+    "unitTests": { "passed": 77, "failed": 0, "files": 11 },
+    "staticRoutes": 14,
+    "embeddedReferences": 27,
+    "noscriptFallback": false,
+    "rootElements": 1
+  },
+  "browserRegression": {
+    "chromium": { "passed": 97, "failed": 0, "skipped": 0 },
+    "firefox": { "passed": 93, "failed": 0, "skipped": 4 },
+    "webkit": { "passed": 93, "failed": 0, "skipped": 4, "environment": "mcr.microsoft.com/playwright:v1.65.1-noble" }
+  },
+  "scientificBaseline": {
+    "references": 27,
+    "uniqueKeywords": 202,
+    "entities": 49,
+    "searchIntents": 13,
+    "chapterMatches": 117,
+    "validationErrors": 0,
+    "medicalReviewStatements": 14
+  },
+  "foreignWorkspaceIntegrity": {
+    "files": [
+      "src/i18n/messages/de.ts",
+      "src/i18n/messages/en.ts",
+      "src/i18n/messages/types.ts"
+    ],
+    "sha256": {
+      "de.ts": "be9217f91a360d4236932f586c5b2427618222accebd9de1ed77fc0731558e9f",
+      "en.ts": "76d74e14ca42197a75653b24a25345f01a5d348180c92d1edbfd18895e165b18",
+      "types.ts": "be003706e623f36c5d91da1c32270c8c570c231ec47fbbd425128249904bd582"
+    },
+    "unchanged": true,
+    "committed": false
+  },
+  "productionIsolation": {
+    "deploymentId": "dpl_9jDboV28Q6nfZj41vGiEJDJeSGvb",
+    "target": "production",
+    "readyState": "READY",
+    "aliases": [
+      "mays-reportage.vercel.app",
+      "mays-reportage-maymilly.vercel.app",
+      "mays-reportage-git-main-maymilly.vercel.app"
+    ],
+    "originMain": "b19893fb13691ec4d222954588ed85c4f8baa370",
+    "changed": false,
+    "mainMerge": false,
+    "productionDeployment": false,
+    "productionPromotion": false,
+    "searchConsoleMutation": false
+  },
+  "medicalContentReview": "REQUIRES_MEDICAL_REVIEW",
+  "status": "READY_FOR_NEW_PREVIEW_APPROVAL"
+}

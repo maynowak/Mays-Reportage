@@ -99,3 +99,11 @@ The following tasks have been completed with reports in docs/reports/:
 - Kein kontrolliertes CLI-Preview-Deployment, kein Retry, kein `--prod`, kein Main-Merge, keine Domain-/Promotion-Änderung.
 - Production-Isolation PASS: `dpl_9jDboV28Q6nfZj41vGiEJDJeSGvb` und Aliase unverändert; `origin/main` `b19893f`.
 - Nächster Schritt: separater I18N-Fix-Commit und neue Preview-Freigabe; 14 medizinische Aussagen bleiben `REQUIRES_MEDICAL_REVIEW`.
+
+2026-12-01 · MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-02H3
+- Branch: `feature/mays-reportagen-seo-scientific-reach-01`
+- Korrektur-Commit: `7d4d0fe`; Test-/CI-Commit: `80441c6`
+- Status: `READY FOR NEW PREVIEW APPROVAL` — `tour`/`dashboard` aus `seo` auf Root-Ebene verschoben, `types.ts` unverändert, DemoBanner typensicher und ohne JSON-Parse-Crash; 77 Unit-Tests, Clean-Worktree `80441c6` mit npm ci/verify/build PASS, Chromium 97/97, Firefox 93+4, WebKit 93+4.
+- CI-Gate: bestehender Verify-/Browser-Job läuft nun auch auf `feature/**`-Pushes; kein redundanter Workflow.
+- Production-Isolation PASS: `dpl_9jDboV28Q6nfZj41vGiEJDJeSGvb` und Aliase unverändert, `origin/main` `b19893f`; kein Preview-/Production-Deployment, kein Main-Merge, keine Promotion.
+- 14 medizinische Aussagen bleiben `REQUIRES_MEDICAL_REVIEW`; geschützte I18N-Hashes unverändert.
