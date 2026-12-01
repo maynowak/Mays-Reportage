@@ -120,7 +120,7 @@ test.describe('German/English internationalization', () => {
       { path: '/en/reportages', title: 'All reportages — Mays-Reportagen' },
       {
         path: '/en/reportages/bacteriophages',
-        title: 'Bacteriophages against resistant bacteria — Mays-Reportagen',
+        title: 'Antibiotic-Resistant Bacteria: The Potential of Phage Therapy — Mays-Reportagen',
       },
       { path: '/en/about', title: 'About us — Mays-Reportagen' },
       { path: '/en/imprint', title: 'Imprint — Mays-Reportagen' },

@@ -35,7 +35,7 @@ describe('Mays-Reportagen app — German', () => {
     await user.click(screen.getByRole('link', { name: /Reportage entdecken/i }));
 
     expect(
-      screen.getByRole('heading', { level: 1, name: 'Bakteriophagen gegen resistente Bakterien' }),
+      screen.getByRole('heading', { level: 1, name: 'Bakteriophagen gegen antibiotikaresistente Bakterien' }),
     ).toBeInTheDocument();
   });
 
@@ -93,7 +93,7 @@ describe('Mays-Reportagen app — German', () => {
     renderRoute('/reportagen');
 
     expect(screen.getByRole('heading', { level: 1, name: 'Alle Reportagen' })).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: /Bakteriophagen gegen resistente Bakterien/i })).toHaveAttribute(
+    expect(screen.getByRole('link', { name: /Bakteriophagen gegen antibiotikaresistente Bakterien/i })).toHaveAttribute(
       'href',
       '/reportagen/bakteriophagen',
     );
@@ -126,7 +126,7 @@ describe('Mays-Reportagen app — German', () => {
   it('sets per-reportage SEO metadata and German hreflang', () => {
     renderRoute('/reportagen/bakteriophagen');
 
-    expect(document.title).toBe('Bakteriophagen gegen resistente Bakterien — Mays-Reportagen');
+    expect(document.title).toBe('Antibiotikaresistente Bakterien: Was Phagentherapie leisten kann — Mays-Reportagen');
     expect(document.head.querySelector('link[rel="canonical"]')?.getAttribute('href')).toMatch(
       /\/reportagen\/bakteriophagen$/,
     );
@@ -192,7 +192,7 @@ describe('Mays-Reportagen app — English', () => {
     await user.click(screen.getByRole('link', { name: /Discover the reportage/i }));
 
     expect(
-      screen.getByRole('heading', { level: 1, name: 'Bacteriophages against resistant bacteria' }),
+      screen.getByRole('heading', { level: 1, name: 'Bacteriophages against antibiotic-resistant bacteria' }),
     ).toBeInTheDocument();
     expect(document.documentElement.lang).toBe('en');
   });
@@ -234,7 +234,7 @@ describe('Mays-Reportagen app — English', () => {
     renderRoute('/en/reportages');
     expect(screen.getByRole('heading', { level: 1, name: 'All reportages' })).toBeInTheDocument();
     expect(
-      screen.getByRole('link', { name: /Bacteriophages against resistant bacteria/i }),
+      screen.getByRole('link', { name: /Bacteriophages against antibiotic-resistant bacteria/i }),
     ).toHaveAttribute('href', '/en/reportages/bacteriophages');
 
     renderRoute('/en/about');
@@ -257,7 +257,7 @@ describe('Mays-Reportagen app — English', () => {
     renderRoute('/en/reportages/bacteriophages');
 
     expect(document.title).toBe(
-      'Bacteriophages against resistant bacteria — Mays-Reportagen',
+      'Antibiotic-Resistant Bacteria: The Potential of Phage Therapy — Mays-Reportagen',
     );
     expect(document.head.querySelector('link[rel="canonical"]')?.getAttribute('href')).toBe(
       'https://mays-reportage.vercel.app/en/reportages/bacteriophages',

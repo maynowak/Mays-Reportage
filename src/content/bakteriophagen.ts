@@ -94,7 +94,10 @@ export const phagenSources: Source[] = [
 
 export const phagenDeContent: ReportageContent = {
   slug: 'bakteriophagen',
-  title: 'Bakteriophagen gegen resistente Bakterien',
+  title: 'Bakteriophagen gegen antibiotikaresistente Bakterien',
+  seoTitle: 'Antibiotikaresistente Bakterien: Was Phagentherapie leisten kann',
+  seoDescription:
+    'Bakteriophagen gegen antibiotikaresistente Bakterien: Forschung, klinische Fallserien, Grenzen der Phagentherapie und geprüfte Quellen für Betroffene, Angehörige und Fachpersonal.',
   eyebrow: 'Die spektakuläre Reportage',
   headlineLead: 'Bacteria can be',
   headlineAccent: 'fought.',
@@ -332,7 +335,10 @@ export const phagenDeContent: ReportageContent = {
 
 export const phagenEnContent: ReportageContent = {
   slug: 'bacteriophages',
-  title: 'Bacteriophages against resistant bacteria',
+  title: 'Bacteriophages against antibiotic-resistant bacteria',
+  seoTitle: 'Antibiotic-Resistant Bacteria: The Potential of Phage Therapy',
+  seoDescription:
+    'Bacteriophages against antibiotic-resistant bacteria: research, clinical case series, limits of phage therapy and verified sources for patients, relatives and clinicians.',
   eyebrow: 'The spectacular reportage',
   headlineLead: 'Bacteria can be',
   headlineAccent: 'fought.',

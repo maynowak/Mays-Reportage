@@ -13,7 +13,8 @@
     "e2e": "playwright test",
     "verify": "npm run lint && npm run typecheck && npm run test && npm run build",
     "lint": "eslint .",
-    "sitemap": "node scripts/generate-sitemap.mjs"
+    "sitemap": "node scripts/generate-sitemap.mjs",
+    "export:scientific": "node scripts/export-scientific-registry.mjs"
   },
   "dependencies": {
     "react": "^19.3.1",

@@ -49,21 +49,38 @@ describe('static page metadata (DE/EN)', () => {
     const en = pages.find((page) => page.path === '/en/reportages/bacteriophages');
 
     expect(de?.type).toBe('article');
-    expect(de?.title).toBe('Bakteriophagen gegen resistente Bakterien — Mays-Reportagen');
+    expect(de?.title).toBe('Antibiotikaresistente Bakterien: Was Phagentherapie leisten kann — Mays-Reportagen');
     expect(de?.publishedTime).toBe('2026-11-14');
     expect(de?.jsonLd).toMatchObject({
       '@type': 'NewsArticle',
-      headline: 'Bakteriophagen gegen resistente Bakterien',
+      headline: 'Bakteriophagen gegen antibiotikaresistente Bakterien',
       inLanguage: 'de',
     });
 
     expect(en?.type).toBe('article');
-    expect(en?.title).toBe('Bacteriophages against resistant bacteria — Mays-Reportagen');
+    expect(en?.title).toBe('Antibiotic-Resistant Bacteria: The Potential of Phage Therapy — Mays-Reportagen');
     expect(en?.jsonLd).toMatchObject({
       '@type': 'NewsArticle',
-      headline: 'Bacteriophages against resistant bacteria',
+      headline: 'Bacteriophages against antibiotic-resistant bacteria',
       inLanguage: 'en',
     });
+  });
+
+  it('embeds scientific citations, visible no-JS content and real lastmod dates', () => {
+    const de = pages.find((page) => page.path === '/reportagen/bakteriophagen');
+    const en = pages.find((page) => page.path === '/en/reportages/bacteriophages');
+
+    expect(de?.lastModified).toBe('2026-12-01');
+    expect(de?.noscriptHtml).toContain('Bakteriophagen gegen antibiotikaresistente Bakterien');
+    expect(de?.noscriptHtml).toContain('Weiterführende wissenschaftliche Quellen');
+    expect(de?.noscriptHtml).toContain('S15');
+    expect(de?.noscriptHtml).toContain('Medizinischer Hinweis');
+    expect(en?.noscriptHtml).toContain('Further scientific reading');
+    expect(Array.isArray(de?.jsonLd?.citation)).toBe(true);
+    expect((de?.jsonLd?.citation as unknown[]).length).toBe(21);
+    expect(de?.jsonLd?.dateModified).toBe('2026-12-01');
+    expect(de?.jsonLd?.keywords).toContain('Bakteriophagen');
+    expect(sitemap).toContain('<lastmod>2026-12-01</lastmod>');
   });
 
   it('keeps the English canonical separate and points hreflang at the counterpart', () => {

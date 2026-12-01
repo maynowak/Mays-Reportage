@@ -8,6 +8,12 @@ import { RelatedReportagen } from '../components/reportage/RelatedReportagen';
 import { ReportageHero } from '../components/reportage/ReportageHero';
 import { getReportage, getReportageAlternates } from '../content/reportagen';
 import type { Reportage } from '../content/types';
+import {
+  SCIENTIFIC_UPDATED_AT,
+  scientificEntities,
+  scientificKeywords,
+  scientificReferences,
+} from '../content/scientific';
 import { getStory } from '../content/stories';
 import { useLocale } from '../i18n/locale-context';
 import { StoryReader } from '../story/StoryReader';
@@ -30,10 +36,23 @@ function ReportageArticle({ reportage }: { reportage: Reportage }) {
   const { locale, messages, staticPath, reportagePath } = useLocale();
   const story = getStory(locale, reportage.slug);
   const canonicalPath = reportagePath(reportage.slug);
+  const seoTitle = reportage.seoTitle ?? reportage.title;
+  const seoDescription = reportage.seoDescription ?? reportage.teaser;
+  const keywords = [
+    ...new Set(
+      scientificKeywords.flatMap((entry) => (locale === 'en' ? entry.en : entry.de)),
+    ),
+  ];
+  const about = scientificEntities
+    .filter((entity) => entity.type === 'pathogen')
+    .map((entity) => (locale === 'en' ? entity.nameEn : entity.nameDe));
+  const mentions = scientificEntities
+    .filter((entity) => entity.type !== 'pathogen')
+    .map((entity) => (locale === 'en' ? entity.nameEn : entity.nameDe));
 
   useSeo({
-    title: `${reportage.title} — Mays-Reportagen`,
-    description: reportage.teaser,
+    title: `${seoTitle} — Mays-Reportagen`,
+    description: seoDescription,
     canonicalPath,
     locale,
     alternates: getReportageAlternates(reportage.id),
@@ -44,12 +63,25 @@ function ReportageArticle({ reportage }: { reportage: Reportage }) {
     preloadSrcSet: reportage.hero.srcSet,
     jsonLd: buildArticleJsonLd({
       title: reportage.title,
-      description: reportage.teaser,
+      description: seoDescription,
       path: canonicalPath,
       image: reportage.hero.ogImage,
       publishedAt: reportage.publishedAt,
+      dateModified: SCIENTIFIC_UPDATED_AT,
       section: reportage.tags[0] ?? 'Reportage',
       locale,
+      keywords,
+      about,
+      mentions,
+      citations: scientificReferences.map((reference) => ({
+        id: reference.id,
+        title: reference.originalTitle,
+        url: reference.url,
+        doi: reference.doi,
+        datePublished: reference.publicationDate,
+        institution: reference.institution,
+        type: reference.type,
+      })),
     }),
   });
 

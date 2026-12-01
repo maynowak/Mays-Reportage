@@ -53,7 +53,7 @@ const routes = buildStaticPages().filter(
   (page) => !page.noIndex && (!excludeLegal || !LEGAL_PATHS.has(page.path)),
 );
 
-const lastmod = new Date().toISOString().slice(0, 10);
+const generatedAt = new Date().toISOString().slice(0, 10);
 
 const escapeXml = (value) =>
   value
@@ -77,7 +77,7 @@ ${routes
       : '';
     return `  <url>
     <loc>${escapeXml(`${siteUrl}${route.path}`)}</loc>
-    <lastmod>${lastmod}</lastmod>
+    <lastmod>${route.lastModified ?? generatedAt}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>${route.priority}</priority>
 ${alternates}${xDefault}

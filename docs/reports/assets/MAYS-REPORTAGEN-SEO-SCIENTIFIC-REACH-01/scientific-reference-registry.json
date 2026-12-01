@@ -1,0 +1,1385 @@
+[
+  {
+    "id": "S1",
+    "originalTitle": "Die Wiederentdeckung – Alte Wirkstoffe gegen neue Resistenzen",
+    "authors": [
+      "Deutschlandfunk"
+    ],
+    "institution": "Deutschlandfunk",
+    "publicationDate": "2018-12-23",
+    "url": "https://www.deutschlandfunk.de/die-wiederentdeckung-alte-wirkstoffe-gegen-neue-resistenzen-100.html",
+    "type": "reportage",
+    "topics": [
+      "amr",
+      "bacteriophages",
+      "phage-therapy",
+      "geography",
+      "institutions"
+    ],
+    "entities": [
+      "p-aeruginosa",
+      "escherichia-coli",
+      "dsmz",
+      "christine-rohde"
+    ],
+    "keywords": {
+      "de": [
+        "Bakteriophagen",
+        "Teichwasser",
+        "Antibiotikaresistenz",
+        "Phagen isolieren",
+        "Christine Rohde",
+        "DSMZ"
+      ],
+      "en": [
+        "bacteriophages",
+        "pond water",
+        "antibiotic resistance",
+        "phage isolation",
+        "Christine Rohde",
+        "DSMZ"
+      ]
+    },
+    "searchIntents": {
+      "de": [
+        "wie-funktionieren-phagen",
+        "wo-wird-geforscht",
+        "reportagen-ueber-phagen"
+      ],
+      "en": [
+        "how-phages-work",
+        "where-is-research",
+        "phage-reportages"
+      ]
+    },
+    "editorialSummary": {
+      "de": "Radio-Reportage über die Wiederentdeckung von Phagen, die Teichwasser-Szene und die Suche nach Alternativen bei Antibiotikaresistenzen.",
+      "en": "Radio reportage about the rediscovery of phages, the pond-water scene and the search for alternatives to failing antibiotics."
+    },
+    "evidenceLevel": "Wissenschaftsjournalismus (Radio), keine Primärstudie",
+    "relatedChapterIds": [
+      "bedrohung",
+      "biologie",
+      "teichwasser"
+    ],
+    "relatedReferenceIds": [
+      "S13",
+      "S3",
+      "S4"
+    ],
+    "verifiedAt": "2026-11-14",
+    "verificationStatus": "verified",
+    "medicalReviewStatus": "not-required"
+  },
+  {
+    "id": "S2",
+    "originalTitle": "Processing Phage Therapy Requests in a Brussels Military Hospital: Lessons Identified",
+    "authors": [
+      "Djebara",
+      "S. et al."
+    ],
+    "institution": "Queen Astrid Military Hospital / Viruses",
+    "publicationDate": "2019-03-15",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6466067/",
+    "doi": "10.3390/v11030265",
+    "type": "study",
+    "topics": [
+      "phage-therapy",
+      "regulation",
+      "institutions",
+      "geography"
+    ],
+    "entities": [
+      "queen-astrid-hospital",
+      "brussels",
+      "belgium"
+    ],
+    "keywords": {
+      "de": [
+        "Phagentherapie Anfragen",
+        "Militärkrankenhaus Brüssel",
+        "260 Anfragen",
+        "15 Behandlungen",
+        "magistrale Zubereitung"
+      ],
+      "en": [
+        "phage therapy requests",
+        "Brussels military hospital",
+        "260 requests",
+        "15 treatments",
+        "magistral preparation"
+      ]
+    },
+    "searchIntents": {
+      "de": [
+        "wo-wird-geforscht",
+        "voraussetzungen-heilversuch",
+        "behandlung-multiresistenter-erreger"
+      ],
+      "en": [
+        "where-is-research",
+        "individual-healing-attempt",
+        "treating-mdr-bacteria"
+      ]
+    },
+    "editorialSummary": {
+      "de": "Retrospektive Auswertung von 260 Therapieanfragen (2013–2018); 15 führten zu einer Behandlung. Zeigt die selektive Praxis individueller Phagentherapie.",
+      "en": "Retrospective analysis of 260 therapy requests (2013–2018); 15 resulted in treatment. Shows the selective practice of individual phage therapy."
+    },
+    "evidenceLevel": "Retrospektive Beobachtungsstudie, peer-reviewed",
+    "relatedChapterIds": [
+      "militaer",
+      "zentren"
+    ],
+    "relatedReferenceIds": [
+      "S3",
+      "S6",
+      "S14"
+    ],
+    "verifiedAt": "2026-11-14",
+    "verificationStatus": "verified",
+    "medicalReviewStatus": "requires-medical-review"
+  },
+  {
+    "id": "S3",
+    "originalTitle": "Personalized bacteriophage therapy outcomes for 100 consecutive cases: a multicentre, multinational, retrospective observational study",
+    "authors": [
+      "Pirnay",
+      "J.-P. et al."
+    ],
+    "institution": "Nature Microbiology",
+    "publicationDate": "2024-06-04",
+    "url": "https://www.nature.com/articles/s41564-024-01705-x",
+    "doi": "10.1038/s41564-024-01705-x",
+    "type": "study",
+    "topics": [
+      "phage-therapy",
+      "clinical-trials",
+      "combination-therapy",
+      "geography"
+    ],
+    "entities": [
+      "p-aeruginosa",
+      "s-aureus",
+      "belgium",
+      "queen-astrid-hospital"
+    ],
+    "keywords": {
+      "de": [
+        "100 konsekutive Fälle",
+        "35 Kliniken",
+        "12 Länder",
+        "77,2 Prozent",
+        "61,3 Prozent",
+        "Phagen-Antibiotika-Kombination",
+        "Phagentherapie"
+      ],
+      "en": [
+        "100 consecutive cases",
+        "35 hospitals",
+        "12 countries",
+        "77.2 percent",
+        "61.3 percent",
+        "phage-antibiotic combination",
+        "phage therapy"
+      ]
+    },
+    "searchIntents": {
+      "de": [
+        "studien-zur-phagentherapie",
+        "behandlung-multiresistenter-erreger",
+        "wo-wird-geforscht",
+        "risiken-und-grenzen"
+      ],
+      "en": [
+        "phage-therapy-studies",
+        "treating-mdr-bacteria",
+        "where-is-research",
+        "risks-and-limits"
+      ]
+    },
+    "editorialSummary": {
+      "de": "Multizentrische retrospektive Fallserie: klinische Verbesserung bei 77,2 % und Erreger-Eradikation bei 61,3 % der dokumentierten Infektionen. Unkontrolliert; häufig Kombination mit Antibiotika.",
+      "en": "Multicentre retrospective case series: clinical improvement in 77.2% and pathogen eradication in 61.3% of documented infections. Uncontrolled; often combined with antibiotics."
+    },
+    "evidenceLevel": "Retrospektive Beobachtungsstudie, peer-reviewed, unkontrolliert",
+    "relatedChapterIds": [
+      "forschung",
+      "militaer",
+      "zentren"
+    ],
+    "relatedReferenceIds": [
+      "S2",
+      "S4",
+      "S14",
+      "S19"
+    ],
+    "verifiedAt": "2026-12-01",
+    "verificationStatus": "verified",
+    "medicalReviewStatus": "requires-medical-review"
+  },
+  {
+    "id": "S4",
+    "originalTitle": "Consensus guideline for personalized bacteriophage therapy",
+    "authors": [
+      "Würstle",
+      "S. et al."
+    ],
+    "institution": "Nature Medicine / DGI / AWMF",
+    "publicationDate": "2026-09-21",
+    "url": "https://www.nature.com/articles/s41591-026-04654-6",
+    "doi": "10.1038/s41591-026-04654-6",
+    "type": "guideline",
+    "topics": [
+      "phage-therapy",
+      "regulation",
+      "patient-information",
+      "clinical-trials"
+    ],
+    "entities": [
+      "dzif",
+      "dgi",
+      "awmf"
+    ],
+    "keywords": {
+      "de": [
+        "Konsensleitlinie",
+        "personalisierte Phagentherapie",
+        "mehr als 60 Empfehlungen",
+        "AWMF",
+        "DGI"
+      ],
+      "en": [
+        "consensus guideline",
+        "personalized phage therapy",
+        "more than 60 recommendations",
+        "AWMF",
+        "DGI"
+      ]
+    },
+    "searchIntents": {
+      "de": [
+        "voraussetzungen-heilversuch",
+        "studien-zur-phagentherapie",
+        "risiken-und-grenzen"
+      ],
+      "en": [
+        "individual-healing-attempt",
+        "phage-therapy-studies",
+        "risks-and-limits"
+      ]
+    },
+    "editorialSummary": {
+      "de": "Konsensleitlinie mit mehr als 60 Empfehlungen zu Indikation, Diagnostik, Herstellung, Anwendung und Dokumentation; kein zugelassenes Standardverfahren.",
+      "en": "Consensus guideline with more than 60 recommendations on indication, diagnostics, manufacturing, application and documentation; not an approved standard treatment."
+    },
+    "evidenceLevel": "Konsensleitlinie, Fachexpertise",
+    "relatedChapterIds": [
+      "militaer",
+      "forschung",
+      "zentren",
+      "faktencheck"
+    ],
+    "relatedReferenceIds": [
+      "S5",
+      "S6",
+      "S12",
+      "S3"
+    ],
+    "verifiedAt": "2026-11-14",
+    "verificationStatus": "verified",
+    "medicalReviewStatus": "requires-medical-review"
+  },
+  {
+    "id": "S5",
+    "originalTitle": "Quality aspects for phage therapy medicinal products",
+    "institution": "European Medicines Agency (EMA)",
+    "publicationDate": "2025-10-23",
+    "url": "https://www.ema.europa.eu/en/scientific-guidelines/quality-aspects-phage-therapy-medicinal-products",
+    "type": "regulatory-document",
+    "topics": [
+      "regulation",
+      "phage-therapy"
+    ],
+    "entities": [
+      "ema"
+    ],
+    "keywords": {
+      "de": [
+        "EMA",
+        "Qualitätsanforderungen",
+        "Phagenarzneimittel",
+        "Konsultation",
+        "Zulassung"
+      ],
+      "en": [
+        "EMA",
+        "quality requirements",
+        "phage medicinal products",
+        "consultation",
+        "authorisation"
+      ]
+    },
+    "searchIntents": {
+      "de": [
+        "regulierung-zulassung",
+        "voraussetzungen-heilversuch"
+      ],
+      "en": [
+        "regulation-authorisation",
+        "individual-healing-attempt"
+      ]
+    },
+    "editorialSummary": {
+      "de": "EMA-Leitlinienentwurf zu Qualitätsanforderungen für Phagenarzneimittel; Konsultation bis 30.04.2026. Kein Zulassungsbescheid.",
+      "en": "EMA draft guideline on quality requirements for phage medicinal products; consultation until 30 April 2026. Not a marketing authorisation."
+    },
+    "evidenceLevel": "Regulatorischer Entwurf",
+    "relatedChapterIds": [
+      "militaer",
+      "faktencheck"
+    ],
+    "relatedReferenceIds": [
+      "S4",
+      "S6",
+      "S11"
+    ],
+    "verifiedAt": "2026-11-14",
+    "verificationStatus": "verified",
+    "medicalReviewStatus": "not-required"
+  },
+  {
+    "id": "S6",
+    "originalTitle": "PhagoFlow – individualisierte Phagentherapie im Innovationsfonds",
+    "institution": "Gemeinsamer Bundesausschuss (G-BA)",
+    "publicationDate": "2025-06-20",
+    "url": "https://innovationsfonds.g-ba.de/projekte/ptmhbp.251",
+    "type": "institutional-publication",
+    "topics": [
+      "phage-therapy",
+      "institutions",
+      "regulation",
+      "geography"
+    ],
+    "entities": [
+      "gba",
+      "phagoflow",
+      "bundeswehrkrankenhaus-berlin",
+      "berlin"
+    ],
+    "keywords": {
+      "de": [
+        "PhagoFlow",
+        "G-BA",
+        "Innovationsfonds",
+        "Bundeswehrkrankenhaus Berlin",
+        "Forschungsprojekt"
+      ],
+      "en": [
+        "PhagoFlow",
+        "G-BA",
+        "innovation fund",
+        "Bundeswehr hospital Berlin",
+        "research project"
+      ]
+    },
+    "searchIntents": {
+      "de": [
+        "wo-wird-geforscht",
+        "studien-zur-phagentherapie",
+        "voraussetzungen-heilversuch"
+      ],
+      "en": [
+        "where-is-research",
+        "phage-therapy-studies",
+        "individual-healing-attempt"
+      ]
+    },
+    "editorialSummary": {
+      "de": "G-BA-Projektförderung und Beschluss vom 20.06.2025; Forschungs- und Versorgungsprojekt, keine allgemeine Marktzulassung.",
+      "en": "G-BA project funding and decision of 20 June 2025; research and care project, not a general marketing authorisation."
+    },
+    "evidenceLevel": "Förder-/Beschlussdokumentation",
+    "relatedChapterIds": [
+      "militaer",
+      "zentren"
+    ],
+    "relatedReferenceIds": [
+      "S14",
+      "S7",
+      "S4"
+    ],
+    "verifiedAt": "2026-11-14",
+    "verificationStatus": "verified",
+    "medicalReviewStatus": "not-required"
+  },
+  {
+    "id": "S7",
+    "originalTitle": "Phage Therapy Unit at the Hirszfeld Institute",
+    "institution": "Hirszfeld Institute of Immunology and Experimental Therapy, Wrocław",
+    "publicationDate": "2005",
+    "url": "https://hirszfeld.pl/en/structure/iitd-pan-medical-center/phage-therapy-unit/",
+    "type": "institutional-publication",
+    "topics": [
+      "phage-therapy",
+      "institutions",
+      "geography",
+      "regulation"
+    ],
+    "entities": [
+      "hirszfeld-institute",
+      "wroclaw",
+      "poland"
+    ],
+    "keywords": {
+      "de": [
+        "Hirszfeld-Institut",
+        "Wrocław",
+        "Phage Therapy Unit",
+        "Bioethik-Kommission",
+        "Polen"
+      ],
+      "en": [
+        "Hirszfeld Institute",
+        "Wrocław",
+        "Phage Therapy Unit",
+        "bioethics committee",
+        "Poland"
+      ]
+    },
+    "searchIntents": {
+      "de": [
+        "wo-wird-geforscht",
+        "behandlung-multiresistenter-erreger",
+        "voraussetzungen-heilversuch"
+      ],
+      "en": [
+        "where-is-research",
+        "treating-mdr-bacteria",
+        "individual-healing-attempt"
+      ]
+    },
+    "editorialSummary": {
+      "de": "Institutionelle Patienteninformation zur Phage Therapy Unit seit 2005; Behandlung nach genehmigtem Protokoll und Einzelfallprüfung.",
+      "en": "Institutional patient information on the Phage Therapy Unit since 2005; treatment under an approved protocol and individual review."
+    },
+    "evidenceLevel": "Institutionelle Information",
+    "relatedChapterIds": [
+      "militaer",
+      "zentren"
+    ],
+    "relatedReferenceIds": [
+      "S8",
+      "S2",
+      "S3"
+    ],
+    "verifiedAt": "2026-11-14",
+    "verificationStatus": "verified",
+    "medicalReviewStatus": "not-required"
+  },
+  {
+    "id": "S8",
+    "originalTitle": "Phage Center Regensburg – Patienteninformation und Unterstützung",
+    "institution": "Phage Center Regensburg",
+    "url": "https://phagecenter-regensburg.de/de/unterstuetzung.html",
+    "type": "patient-information",
+    "topics": [
+      "phage-therapy",
+      "patient-information",
+      "institutions",
+      "geography"
+    ],
+    "entities": [
+      "phage-center-regensburg",
+      "regensburg",
+      "germany"
+    ],
+    "keywords": {
+      "de": [
+        "Phage Center Regensburg",
+        "Phagen-Matching",
+        "Heilversuch",
+        "Compassionate Use",
+        "Patienteninformation"
+      ],
+      "en": [
+        "Phage Center Regensburg",
+        "phage matching",
+        "individual healing attempt",
+        "compassionate use",
+        "patient information"
+      ]
+    },
+    "searchIntents": {
+      "de": [
+        "wo-wird-geforscht",
+        "voraussetzungen-heilversuch",
+        "was-tun-wenn-antibiotika-nicht-wirken"
+      ],
+      "en": [
+        "where-is-research",
+        "individual-healing-attempt",
+        "what-if-antibiotics-fail"
+      ]
+    },
+    "editorialSummary": {
+      "de": "Patienteninformation zu Phagen-Matching, individueller Herstellung und Heilversuchen in Regensburg; kein Standardverfahren.",
+      "en": "Patient information on phage matching, individual manufacturing and compassionate use in Regensburg; not a standard treatment."
+    },
+    "evidenceLevel": "Institutionelle Patienteninformation",
+    "relatedChapterIds": [
+      "teichwasser",
+      "zentren",
+      "faktencheck"
+    ],
+    "relatedReferenceIds": [
+      "S4",
+      "S7",
+      "S3"
+    ],
+    "verifiedAt": "2026-11-14",
+    "verificationStatus": "verified",
+    "medicalReviewStatus": "requires-medical-review"
+  },
+  {
+    "id": "S9",
+    "originalTitle": "Was ist gut an Viren?",
+    "institution": "ARD alpha-doku",
+    "publicationDate": "2022-11-22",
+    "url": "https://www.ardmediathek.de/video/alpha-doku/was-ist-gut-an-viren/ard-alpha/Y3JpZDovL2JyLmRlL3ZpZGVvLzg2YzVhMmNhLWIyN2ItNDM1MS1hNzBiLTlhY2Q2YzcxYjQ1Zg",
+    "type": "documentary",
+    "topics": [
+      "bacteriophages",
+      "phage-therapy",
+      "patient-information"
+    ],
+    "entities": [
+      "mucoviscidosis",
+      "cystic-fibrosis"
+    ],
+    "keywords": {
+      "de": [
+        "Was ist gut an Viren",
+        "ARD alpha",
+        "Mukoviszidose",
+        "Phagentherapie",
+        "Zulassung"
+      ],
+      "en": [
+        "What is good about viruses",
+        "ARD alpha",
+        "cystic fibrosis",
+        "phage therapy",
+        "authorisation"
+      ]
+    },
+    "searchIntents": {
+      "de": [
+        "wie-funktionieren-phagen",
+        "reportagen-ueber-phagen",
+        "risiken-und-grenzen"
+      ],
+      "en": [
+        "how-phages-work",
+        "phage-reportages",
+        "risks-and-limits"
+      ]
+    },
+    "editorialSummary": {
+      "de": "Dokumentation über Viren und Phagentherapie bei Mukoviszidose; ordnet Nutzen und Zulassungsprobleme ein.",
+      "en": "Documentary on viruses and phage therapy in cystic fibrosis; contextualises benefits and authorisation problems."
+    },
+    "evidenceLevel": "Wissenschaftsjournalismus (TV)",
+    "relatedChapterIds": [
+      "biologie",
+      "faktencheck"
+    ],
+    "relatedReferenceIds": [
+      "S10",
+      "S13",
+      "S4"
+    ],
+    "verifiedAt": "2026-11-14",
+    "verificationStatus": "verified",
+    "medicalReviewStatus": "not-required"
+  },
+  {
+    "id": "S10",
+    "originalTitle": "Hoffnung auf Heilung – Phagentherapie in Georgien",
+    "institution": "ARTE Re:",
+    "publicationDate": "2022-09-28",
+    "url": "https://www.fernsehserien.de/arte-re/folgen/938-hoffnung-auf-heilung-phagentherapie-in-georgien-1583573",
+    "type": "documentary",
+    "topics": [
+      "phage-therapy",
+      "geography",
+      "institutions",
+      "patient-information"
+    ],
+    "entities": [
+      "georgia",
+      "tbilisi",
+      "eliava-institute"
+    ],
+    "keywords": {
+      "de": [
+        "ARTE Re",
+        "Hoffnung auf Heilung",
+        "Georgien",
+        "Tiflis",
+        "Eliava-Institut"
+      ],
+      "en": [
+        "ARTE Re",
+        "hope for healing",
+        "Georgia",
+        "Tbilisi",
+        "Eliava Institute"
+      ]
+    },
+    "searchIntents": {
+      "de": [
+        "reportagen-ueber-phagen",
+        "wo-wird-geforscht",
+        "behandlung-multiresistenter-erreger"
+      ],
+      "en": [
+        "phage-reportages",
+        "where-is-research",
+        "treating-mdr-bacteria"
+      ]
+    },
+    "editorialSummary": {
+      "de": "TV-Dokumentation über Phagentherapie in Georgien und die internationale Suche nach Behandlungen.",
+      "en": "TV documentary on phage therapy in Georgia and the international search for treatment."
+    },
+    "evidenceLevel": "Wissenschaftsjournalismus (TV)",
+    "relatedChapterIds": [
+      "zentren",
+      "militaer"
+    ],
+    "relatedReferenceIds": [
+      "S9",
+      "S7",
+      "S3"
+    ],
+    "verifiedAt": "2026-11-14",
+    "verificationStatus": "verified",
+    "medicalReviewStatus": "not-required"
+  },
+  {
+    "id": "S11",
+    "originalTitle": "Rechtliche Grundlagen der Phagentherapie",
+    "institution": "Deutscher Bundestag, Wissenschaftliche Dienste",
+    "publicationDate": "2025-01-09",
+    "url": "https://www.bundestag.de/resource/blob/1038326/WD-8-086-24-pdf.pdf",
+    "type": "regulatory-document",
+    "topics": [
+      "regulation",
+      "phage-therapy",
+      "patient-information"
+    ],
+    "entities": [
+      "bundestag",
+      "germany"
+    ],
+    "keywords": {
+      "de": [
+        "Rechtslage Phagentherapie",
+        "Bundestag",
+        "Heilversuch",
+        "Arzneimittelrecht",
+        "Zulassung"
+      ],
+      "en": [
+        "legal status phage therapy",
+        "Bundestag",
+        "individual healing attempt",
+        "medicinal products law",
+        "authorisation"
+      ]
+    },
+    "searchIntents": {
+      "de": [
+        "regulierung-zulassung",
+        "voraussetzungen-heilversuch"
+      ],
+      "en": [
+        "regulation-authorisation",
+        "individual-healing-attempt"
+      ]
+    },
+    "editorialSummary": {
+      "de": "Parlamentarische Rechtsanalyse zu den rechtlichen Grundlagen der Phagentherapie in Deutschland (Sachstand Januar 2025).",
+      "en": "Parliamentary legal analysis of the legal foundations of phage therapy in Germany (status January 2025)."
+    },
+    "evidenceLevel": "Rechtsanalyse eines parlamentarischen Dienstes",
+    "relatedChapterIds": [
+      "militaer",
+      "faktencheck"
+    ],
+    "relatedReferenceIds": [
+      "S5",
+      "S4",
+      "S6"
+    ],
+    "verifiedAt": "2026-11-14",
+    "verificationStatus": "verified",
+    "medicalReviewStatus": "not-required"
+  },
+  {
+    "id": "S12",
+    "originalTitle": "Gemeinsame Standards für den Einsatz von Phagen gegen schwer behandelbare Infektionen",
+    "institution": "Deutsches Zentrum für Infektionsforschung (DZIF)",
+    "publicationDate": "2026-09-21",
+    "url": "https://www.dzif.de/de/gemeinsame-standards-fuer-den-einsatz-von-phagen-gegen-schwer-behandelbare-infektionen",
+    "type": "institutional-publication",
+    "topics": [
+      "phage-therapy",
+      "regulation",
+      "institutions",
+      "clinical-trials"
+    ],
+    "entities": [
+      "dzif",
+      "germany"
+    ],
+    "keywords": {
+      "de": [
+        "DZIF",
+        "gemeinsame Standards",
+        "Phagen",
+        "schwer behandelbare Infektionen",
+        "Leitlinie 2026"
+      ],
+      "en": [
+        "DZIF",
+        "common standards",
+        "phages",
+        "difficult-to-treat infections",
+        "2026 guideline"
+      ]
+    },
+    "searchIntents": {
+      "de": [
+        "studien-zur-phagentherapie",
+        "voraussetzungen-heilversuch",
+        "wo-wird-geforscht"
+      ],
+      "en": [
+        "phage-therapy-studies",
+        "individual-healing-attempt",
+        "where-is-research"
+      ]
+    },
+    "editorialSummary": {
+      "de": "DZIF-Kommunikation zu gemeinsamen Standards und zur Leitlinie 2026 für Phagen bei schwer behandelbaren Infektionen.",
+      "en": "DZIF communication on common standards and the 2026 guideline for phages in difficult-to-treat infections."
+    },
+    "evidenceLevel": "Wissenschaftskommunikation",
+    "relatedChapterIds": [
+      "militaer",
+      "forschung",
+      "faktencheck"
+    ],
+    "relatedReferenceIds": [
+      "S4",
+      "S6",
+      "S14"
+    ],
+    "verifiedAt": "2026-11-14",
+    "verificationStatus": "verified",
+    "medicalReviewStatus": "not-required"
+  },
+  {
+    "id": "S13",
+    "originalTitle": "Mit Viren gegen Bakterien",
+    "institution": "Deutschlandfunk",
+    "publicationDate": "2022-01-19",
+    "url": "https://www.deutschlandfunk.de/bakteriophagen-killen-viren-100.html",
+    "type": "reportage",
+    "topics": [
+      "bacteriophages",
+      "phage-therapy",
+      "amr"
+    ],
+    "entities": [
+      "bacteriophages"
+    ],
+    "keywords": {
+      "de": [
+        "Mit Viren gegen Bakterien",
+        "Deutschlandfunk",
+        "Bakteriophagen",
+        "Resistenzen"
+      ],
+      "en": [
+        "viruses against bacteria",
+        "Deutschlandfunk",
+        "bacteriophages",
+        "resistance"
+      ]
+    },
+    "searchIntents": {
+      "de": [
+        "wie-funktionieren-phagen",
+        "reportagen-ueber-phagen"
+      ],
+      "en": [
+        "how-phages-work",
+        "phage-reportages"
+      ]
+    },
+    "editorialSummary": {
+      "de": "Radio-Hintergrundbeitrag über Bakteriophagen als Alternative bei Antibiotikaresistenzen.",
+      "en": "Radio background piece on bacteriophages as an alternative amid antibiotic resistance."
+    },
+    "evidenceLevel": "Wissenschaftsjournalismus (Radio)",
+    "relatedChapterIds": [
+      "bedrohung",
+      "biologie"
+    ],
+    "relatedReferenceIds": [
+      "S1",
+      "S9",
+      "S10"
+    ],
+    "verifiedAt": "2026-11-14",
+    "verificationStatus": "verified",
+    "medicalReviewStatus": "not-required"
+  },
+  {
+    "id": "S14",
+    "originalTitle": "Phagentherapie in Deutschland, Update 2025",
+    "authors": [
+      "Willy",
+      "C.",
+      "Bröcker",
+      "V."
+    ],
+    "institution": "Bundesgesundheitsblatt",
+    "publicationDate": "2025-05",
+    "url": "https://link.springer.com/article/10.1007/s00103-025-04063-z",
+    "doi": "10.1007/s00103-025-04063-z",
+    "type": "study",
+    "topics": [
+      "phage-therapy",
+      "regulation",
+      "institutions",
+      "geography"
+    ],
+    "entities": [
+      "germany",
+      "phagoflow"
+    ],
+    "keywords": {
+      "de": [
+        "Phagentherapie in Deutschland",
+        "Update 2025",
+        "Bundesgesundheitsblatt",
+        "PhagoFlow",
+        "Regulierung"
+      ],
+      "en": [
+        "phage therapy in Germany",
+        "2025 update",
+        "Bundesgesundheitsblatt",
+        "PhagoFlow",
+        "regulation"
+      ]
+    },
+    "searchIntents": {
+      "de": [
+        "wo-wird-geforscht",
+        "regulierung-zulassung",
+        "studien-zur-phagentherapie"
+      ],
+      "en": [
+        "where-is-research",
+        "regulation-authorisation",
+        "phage-therapy-studies"
+      ]
+    },
+    "editorialSummary": {
+      "de": "Übersichtsarbeit zum Stand der Phagentherapie in Deutschland (2025); Volltext war wegen Bot-Schutz nicht maschinell prüfbar, Metadaten über DOI bestätigt.",
+      "en": "Review of the status of phage therapy in Germany (2025); full text was not machine-readable due to bot protection, metadata confirmed via DOI."
+    },
+    "evidenceLevel": "Übersichtsarbeit, Metadaten geprüft; Volltext nicht maschinell gelesen",
+    "relatedChapterIds": [
+      "militaer",
+      "zentren",
+      "faktencheck"
+    ],
+    "relatedReferenceIds": [
+      "S6",
+      "S4",
+      "S2"
+    ],
+    "verifiedAt": "2026-11-14",
+    "verificationStatus": "partially-verified",
+    "medicalReviewStatus": "requires-medical-review"
+  },
+  {
+    "id": "S15",
+    "originalTitle": "Antimicrobial resistance – fact sheet",
+    "institution": "World Health Organization (WHO)",
+    "publicationDate": "2026-07-16",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance",
+    "type": "institutional-publication",
+    "topics": [
+      "amr",
+      "mdr",
+      "hospital-infections",
+      "global-health"
+    ],
+    "entities": [
+      "who",
+      "escherichia-coli",
+      "klebsiella-pneumoniae"
+    ],
+    "keywords": {
+      "de": [
+        "Antimikrobielle Resistenz",
+        "AMR",
+        "WHO",
+        "1 von 6 Infektionen",
+        "4,7 Millionen Todesfälle",
+        "Antibiotika"
+      ],
+      "en": [
+        "antimicrobial resistance",
+        "AMR",
+        "WHO",
+        "1 in 6 infections",
+        "4.7 million deaths",
+        "antibiotics"
+      ]
+    },
+    "searchIntents": {
+      "de": [
+        "was-tun-wenn-antibiotika-nicht-wirken",
+        "behandlung-multiresistenter-erreger",
+        "studien-zur-phagentherapie"
+      ],
+      "en": [
+        "what-if-antibiotics-fail",
+        "treating-mdr-bacteria",
+        "phage-therapy-studies"
+      ]
+    },
+    "editorialSummary": {
+      "de": "WHO-Faktenblatt: AMR als globale Gesundheitsbedrohung, resistenzbedingte Todesfälle und der Handlungsbedarf bei Diagnostik, Zugang und Prävention.",
+      "en": "WHO fact sheet: AMR as a global health threat, resistance-associated deaths and the need for diagnostics, access and prevention."
+    },
+    "evidenceLevel": "Globales Public-Health-Faktenblatt",
+    "relatedChapterIds": [
+      "bedrohung",
+      "forschung",
+      "faktencheck"
+    ],
+    "relatedReferenceIds": [
+      "S21",
+      "S16",
+      "S17",
+      "S3"
+    ],
+    "verifiedAt": "2026-12-01",
+    "verificationStatus": "verified",
+    "medicalReviewStatus": "requires-medical-review"
+  },
+  {
+    "id": "S16",
+    "originalTitle": "Antimicrobial resistance (AMR) – topic page",
+    "institution": "European Centre for Disease Prevention and Control (ECDC)",
+    "publicationDate": "2026-11-18",
+    "url": "https://www.ecdc.europa.eu/en/antimicrobial-resistance",
+    "type": "institutional-publication",
+    "topics": [
+      "amr",
+      "mdr",
+      "hospital-infections",
+      "global-health"
+    ],
+    "entities": [
+      "ecdc",
+      "ears-net"
+    ],
+    "keywords": {
+      "de": [
+        "ECDC",
+        "Antibiotikaresistenz",
+        "EARS-Net",
+        "EU/EEA",
+        "Surveillance"
+      ],
+      "en": [
+        "ECDC",
+        "antimicrobial resistance",
+        "EARS-Net",
+        "EU/EEA",
+        "surveillance"
+      ]
+    },
+    "searchIntents": {
+      "de": [
+        "behandlung-multiresistenter-erreger",
+        "studien-zur-phagentherapie",
+        "was-tun-wenn-antibiotika-nicht-wirken"
+      ],
+      "en": [
+        "treating-mdr-bacteria",
+        "phage-therapy-studies",
+        "what-if-antibiotics-fail"
+      ]
+    },
+    "editorialSummary": {
+      "de": "ECDC-Themenseite zu Antibiotikaresistenz, Surveillance und europäischen Daten; Einordnung der Resistenzlage in der EU/EEA.",
+      "en": "ECDC topic page on antimicrobial resistance, surveillance and European data; contextualises the EU/EEA resistance situation."
+    },
+    "evidenceLevel": "Europäische Public-Health-Informationsseite",
+    "relatedChapterIds": [
+      "bedrohung",
+      "forschung"
+    ],
+    "relatedReferenceIds": [
+      "S15",
+      "S21",
+      "S3"
+    ],
+    "verifiedAt": "2026-12-01",
+    "verificationStatus": "verified",
+    "medicalReviewStatus": "requires-medical-review"
+  },
+  {
+    "id": "S17",
+    "originalTitle": "Antimicrobial Resistance Threats Reports",
+    "institution": "Centers for Disease Control and Prevention (CDC)",
+    "publicationDate": "2026-10-26",
+    "url": "https://www.cdc.gov/antimicrobial-resistance/data-research/threats/index.html",
+    "type": "institutional-publication",
+    "topics": [
+      "amr",
+      "mdr",
+      "hospital-infections",
+      "global-health"
+    ],
+    "entities": [
+      "cdc",
+      "candida-auris"
+    ],
+    "keywords": {
+      "de": [
+        "CDC",
+        "AR Threats Report",
+        "9,7 Millionen Infektionen",
+        "50.800 Todesfälle",
+        "Antibiotikaresistenz"
+      ],
+      "en": [
+        "CDC",
+        "AR Threats Report",
+        "9.7 million infections",
+        "50,800 deaths",
+        "antimicrobial resistance"
+      ]
+    },
+    "searchIntents": {
+      "de": [
+        "behandlung-multiresistenter-erreger",
+        "was-tun-wenn-antibiotika-nicht-wirken"
+      ],
+      "en": [
+        "treating-mdr-bacteria",
+        "what-if-antibiotics-fail"
+      ]
+    },
+    "editorialSummary": {
+      "de": "CDC-Bericht 2026 zu resistenten bakteriellen und fungalen Erregern in den USA; Belastungszahlen und Priorisierung nach Bedrohungsstufe.",
+      "en": "CDC 2026 report on resistant bacterial and fungal pathogens in the US; burden estimates and threat-level prioritisation."
+    },
+    "evidenceLevel": "Nationale Public-Health-Berichterstattung",
+    "relatedChapterIds": [
+      "bedrohung",
+      "forschung"
+    ],
+    "relatedReferenceIds": [
+      "S15",
+      "S21",
+      "S16"
+    ],
+    "verifiedAt": "2026-12-01",
+    "verificationStatus": "verified",
+    "medicalReviewStatus": "requires-medical-review"
+  },
+  {
+    "id": "S18",
+    "originalTitle": "Safety and efficacy of phage therapy in difficult-to-treat infections: a systematic review",
+    "authors": [
+      "Uyttebroek",
+      "S. et al."
+    ],
+    "institution": "The Lancet Infectious Diseases",
+    "publicationDate": "2022-08",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35248167/",
+    "doi": "10.1016/S1473-3099(21)00612-5",
+    "type": "systematic-review",
+    "topics": [
+      "phage-therapy",
+      "clinical-trials",
+      "patient-information"
+    ],
+    "entities": [
+      "difficult-to-treat-infections"
+    ],
+    "keywords": {
+      "de": [
+        "systematische Übersicht",
+        "Phagentherapie",
+        "Sicherheit",
+        "Wirksamkeit",
+        "schwer behandelbare Infektionen"
+      ],
+      "en": [
+        "systematic review",
+        "phage therapy",
+        "safety",
+        "efficacy",
+        "difficult-to-treat infections"
+      ]
+    },
+    "searchIntents": {
+      "de": [
+        "studien-zur-phagentherapie",
+        "risiken-und-grenzen",
+        "voraussetzungen-heilversuch"
+      ],
+      "en": [
+        "phage-therapy-studies",
+        "risks-and-limits",
+        "individual-healing-attempt"
+      ]
+    },
+    "editorialSummary": {
+      "de": "Systematische Übersicht zur Sicherheit und Wirksamkeit von Phagentherapie bei schwer behandelbaren Infektionen; Evidenz überwiegend aus Fallserien.",
+      "en": "Systematic review of the safety and efficacy of phage therapy in difficult-to-treat infections; evidence largely from case series."
+    },
+    "evidenceLevel": "Systematische Übersicht, peer-reviewed",
+    "relatedChapterIds": [
+      "forschung",
+      "faktencheck"
+    ],
+    "relatedReferenceIds": [
+      "S3",
+      "S4",
+      "S19"
+    ],
+    "verifiedAt": "2026-12-01",
+    "verificationStatus": "verified",
+    "medicalReviewStatus": "requires-medical-review"
+  },
+  {
+    "id": "S19",
+    "originalTitle": "Efficacy and tolerability of a cocktail of bacteriophages to treat burn wounds infected by Pseudomonas aeruginosa (PhagoBurn): a randomised, controlled, double-blind phase 1/2 trial",
+    "authors": [
+      "Jault",
+      "P. et al."
+    ],
+    "institution": "The Lancet Infectious Diseases",
+    "publicationDate": "2019-01",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30292481/",
+    "doi": "10.1016/S1473-3099(18)30482-1",
+    "type": "study",
+    "topics": [
+      "phage-therapy",
+      "clinical-trials",
+      "biofilm"
+    ],
+    "entities": [
+      "p-aeruginosa",
+      "phagoburn"
+    ],
+    "keywords": {
+      "de": [
+        "PhagoBurn",
+        "randomisierte kontrollierte Studie",
+        "Verbrennungswunden",
+        "Pseudomonas aeruginosa",
+        "Phagen-Cocktail"
+      ],
+      "en": [
+        "PhagoBurn",
+        "randomised controlled trial",
+        "burn wounds",
+        "Pseudomonas aeruginosa",
+        "phage cocktail"
+      ]
+    },
+    "searchIntents": {
+      "de": [
+        "studien-zur-phagentherapie",
+        "risiken-und-grenzen",
+        "behandlung-multiresistenter-erreger"
+      ],
+      "en": [
+        "phage-therapy-studies",
+        "risks-and-limits",
+        "treating-mdr-bacteria"
+      ]
+    },
+    "editorialSummary": {
+      "de": "Erste randomisierte kontrollierte Phase-1/2-Studie zur Phagentherapie bei mit Pseudomonas aeruginosa infizierten Verbrennungswunden; zeigt Grenzen standardisierter Phagen-Cocktails.",
+      "en": "First randomised controlled phase 1/2 trial of phage therapy for Pseudomonas aeruginosa-infected burn wounds; shows limits of standardised phage cocktails."
+    },
+    "evidenceLevel": "Randomisierte kontrollierte Phase-1/2-Studie",
+    "relatedChapterIds": [
+      "forschung",
+      "faktencheck"
+    ],
+    "relatedReferenceIds": [
+      "S3",
+      "S18",
+      "S20"
+    ],
+    "verifiedAt": "2026-12-01",
+    "verificationStatus": "verified",
+    "medicalReviewStatus": "requires-medical-review"
+  },
+  {
+    "id": "S20",
+    "originalTitle": "Personalized inhaled bacteriophage therapy for treatment of multidrug-resistant Pseudomonas aeruginosa in cystic fibrosis",
+    "authors": [
+      "Chan",
+      "B. K. et al."
+    ],
+    "institution": "Nature Medicine",
+    "publicationDate": "2025-04-29",
+    "url": "https://www.nature.com/articles/s41591-025-03678-8",
+    "doi": "10.1038/s41591-025-03678-8",
+    "type": "study",
+    "topics": [
+      "phage-therapy",
+      "clinical-trials",
+      "biofilm",
+      "patient-information"
+    ],
+    "entities": [
+      "p-aeruginosa",
+      "cystic-fibrosis",
+      "eskape"
+    ],
+    "keywords": {
+      "de": [
+        "inhaliertes Phagenpräparat",
+        "Mukoviszidose",
+        "multiresistente Pseudomonas aeruginosa",
+        "kompassionate Anwendung",
+        "Evolution"
+      ],
+      "en": [
+        "inhaled phage therapy",
+        "cystic fibrosis",
+        "multidrug-resistant Pseudomonas aeruginosa",
+        "compassionate use",
+        "evolution"
+      ]
+    },
+    "searchIntents": {
+      "de": [
+        "studien-zur-phagentherapie",
+        "behandlung-multiresistenter-erreger",
+        "risiken-und-grenzen"
+      ],
+      "en": [
+        "phage-therapy-studies",
+        "treating-mdr-bacteria",
+        "risks-and-limits"
+      ]
+    },
+    "editorialSummary": {
+      "de": "Kompassionsfallserie mit neun Erwachsenen mit Mukoviszidose: inhalierte, personalisierte Phagentherapie war mit geringerer Pseudomonas-Last und besserer Lungenfunktion assoziiert; unkontrolliert, kleine Stichprobe.",
+      "en": "Compassionate case series of nine adults with cystic fibrosis: inhaled personalized phage therapy was associated with lower Pseudomonas burden and improved lung function; uncontrolled, small sample."
+    },
+    "evidenceLevel": "Kleine unkontrollierte Kompassionsfallserie; Volltext/Abstract geprüft",
+    "relatedChapterIds": [
+      "forschung",
+      "zentren"
+    ],
+    "relatedReferenceIds": [
+      "S3",
+      "S18",
+      "S19"
+    ],
+    "verifiedAt": "2026-12-01",
+    "verificationStatus": "verified",
+    "medicalReviewStatus": "requires-medical-review"
+  },
+  {
+    "id": "S21",
+    "originalTitle": "WHO bacterial priority pathogens list, 2024",
+    "institution": "World Health Organization (WHO)",
+    "publicationDate": "2024-05-17",
+    "url": "https://www.who.int/publications/i/item/9789240093461",
+    "type": "institutional-publication",
+    "topics": [
+      "amr",
+      "mdr",
+      "hospital-infections",
+      "global-health",
+      "research-priorities"
+    ],
+    "entities": [
+      "who",
+      "eskape",
+      "acinetobacter-baumannii",
+      "klebsiella-pneumoniae",
+      "escherichia-coli"
+    ],
+    "keywords": {
+      "de": [
+        "WHO Bacterial Priority Pathogens List",
+        "prioritäre Krankheitserreger",
+        "Antibiotikaresistenz",
+        "Forschungsprioritäten",
+        "24 Erreger"
+      ],
+      "en": [
+        "WHO Bacterial Priority Pathogens List",
+        "priority pathogens",
+        "antimicrobial resistance",
+        "research priorities",
+        "24 pathogens"
+      ]
+    },
+    "searchIntents": {
+      "de": [
+        "studien-zur-phagentherapie",
+        "behandlung-multiresistenter-erreger",
+        "was-tun-wenn-antibiotika-nicht-wirken"
+      ],
+      "en": [
+        "phage-therapy-studies",
+        "treating-mdr-bacteria",
+        "what-if-antibiotics-fail"
+      ]
+    },
+    "editorialSummary": {
+      "de": "WHO-Prioritätenliste 2024 für antibiotikaresistente bakterielle Erreger; ordnet Forschungs- und Public-Health-Bedarf ein.",
+      "en": "WHO 2024 priority list of antibiotic-resistant bacterial pathogens; frames research and public-health needs."
+    },
+    "evidenceLevel": "Globale Priorisierungsstudie/WHO-Publikation",
+    "relatedChapterIds": [
+      "bedrohung",
+      "forschung",
+      "faktencheck"
+    ],
+    "relatedReferenceIds": [
+      "S15",
+      "S16",
+      "S17",
+      "S3"
+    ],
+    "verifiedAt": "2026-12-01",
+    "verificationStatus": "verified",
+    "medicalReviewStatus": "requires-medical-review"
+  }
+]

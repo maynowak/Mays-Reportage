@@ -1,0 +1,427 @@
+{
+  "clusters": [
+    "antibiotic-resistance",
+    "multidrug-resistance",
+    "hospital-infections",
+    "bacteriophages",
+    "phage-therapy",
+    "clinical-research",
+    "diagnostics",
+    "biofilm",
+    "combination-therapy",
+    "patient-information",
+    "regulation",
+    "reference-reportages",
+    "geography",
+    "institutions"
+  ],
+  "keywords": [
+    {
+      "id": "amr",
+      "cluster": "antibiotic-resistance",
+      "de": [
+        "Antibiotikaresistenz",
+        "Antimikrobielle Resistenz",
+        "AMR",
+        "Antibiotika wirken nicht mehr",
+        "Resistenz gegen Antibiotika"
+      ],
+      "en": [
+        "antibiotic resistance",
+        "antimicrobial resistance",
+        "AMR",
+        "antibiotics no longer work",
+        "drug resistance"
+      ],
+      "intents": [
+        "what-if-antibiotics-fail",
+        "treating-mdr-bacteria"
+      ],
+      "entities": [
+        "eskape"
+      ],
+      "references": [
+        "S1",
+        "S15",
+        "S16"
+      ]
+    },
+    {
+      "id": "mdr",
+      "cluster": "multidrug-resistance",
+      "de": [
+        "multiresistente Keime",
+        "MRE",
+        "MDR",
+        "XDR",
+        "MRGN",
+        "multiresistente Bakterien"
+      ],
+      "en": [
+        "multidrug-resistant bacteria",
+        "MDR",
+        "XDR",
+        "MDRO",
+        "multiresistant bacteria",
+        "multidrug resistance"
+      ],
+      "intents": [
+        "treating-mdr-bacteria"
+      ],
+      "entities": [
+        "mrsa",
+        "esbl",
+        "crab",
+        "vre"
+      ],
+      "references": [
+        "S3",
+        "S15",
+        "S21"
+      ]
+    },
+    {
+      "id": "hospital",
+      "cluster": "hospital-infections",
+      "de": [
+        "Krankenhauskeime",
+        "nosokomiale Infektion",
+        "Krankenhausinfektion",
+        "postoperative Infektion"
+      ],
+      "en": [
+        "hospital-acquired infection",
+        "nosocomial infection",
+        "healthcare-associated infection",
+        "hospital germs"
+      ],
+      "intents": [
+        "treating-mdr-bacteria"
+      ],
+      "entities": [
+        "mrsa",
+        "crab"
+      ],
+      "references": [
+        "S2",
+        "S3",
+        "S15"
+      ]
+    },
+    {
+      "id": "phages",
+      "cluster": "bacteriophages",
+      "de": [
+        "Bakteriophagen",
+        "Phagen",
+        "Bakterienfresser",
+        "Viren gegen Bakterien",
+        "lytische Phagen"
+      ],
+      "en": [
+        "bacteriophages",
+        "phages",
+        "bacteria-eating viruses",
+        "viruses against bacteria",
+        "lytic phages"
+      ],
+      "intents": [
+        "how-phages-work",
+        "phage-reportages"
+      ],
+      "entities": [],
+      "references": [
+        "S1",
+        "S13",
+        "S9"
+      ]
+    },
+    {
+      "id": "phage-therapy",
+      "cluster": "phage-therapy",
+      "de": [
+        "Phagentherapie",
+        "Phagenbehandlung",
+        "personalisierte Phagentherapie",
+        "Phagen-Therapie"
+      ],
+      "en": [
+        "phage therapy",
+        "bacteriophage therapy",
+        "personalized phage therapy",
+        "phage treatment"
+      ],
+      "intents": [
+        "treating-mdr-bacteria",
+        "where-is-research"
+      ],
+      "entities": [],
+      "references": [
+        "S2",
+        "S3",
+        "S4",
+        "S18"
+      ]
+    },
+    {
+      "id": "trials",
+      "cluster": "clinical-research",
+      "de": [
+        "klinische Studie",
+        "randomisierte kontrollierte Studie",
+        "Fallserie",
+        "Phagenforschung",
+        "klinische Prüfung"
+      ],
+      "en": [
+        "clinical trial",
+        "randomised controlled trial",
+        "case series",
+        "phage research",
+        "clinical study"
+      ],
+      "intents": [
+        "studies"
+      ],
+      "entities": [],
+      "references": [
+        "S3",
+        "S18",
+        "S19",
+        "S20"
+      ]
+    },
+    {
+      "id": "diagnostics",
+      "cluster": "diagnostics",
+      "de": [
+        "Antibiogramm",
+        "Phagogramm",
+        "Phagen-Matching",
+        "Erregerbestimmung",
+        "Empfindlichkeitstest"
+      ],
+      "en": [
+        "antibiogram",
+        "phagogram",
+        "phage matching",
+        "pathogen identification",
+        "susceptibility testing"
+      ],
+      "intents": [
+        "individual-healing-attempt"
+      ],
+      "entities": [],
+      "references": [
+        "S8",
+        "S4"
+      ]
+    },
+    {
+      "id": "biofilm",
+      "cluster": "biofilm",
+      "de": [
+        "Bakterielle Biofilme",
+        "Biofilm-Infektion",
+        " biofilmassoziierte Infektion"
+      ],
+      "en": [
+        "bacterial biofilm",
+        "biofilm-associated infection",
+        "biofilm infection"
+      ],
+      "intents": [
+        "treating-mdr-bacteria",
+        "studies"
+      ],
+      "entities": [],
+      "references": [
+        "S3",
+        "S19"
+      ]
+    },
+    {
+      "id": "combination",
+      "cluster": "combination-therapy",
+      "de": [
+        "Phagen und Antibiotika",
+        "Kombinationstherapie",
+        "Phagen-Antibiotika-Synergie"
+      ],
+      "en": [
+        "phage and antibiotics",
+        "combination therapy",
+        "phage-antibiotic synergy"
+      ],
+      "intents": [
+        "treating-mdr-bacteria",
+        "studies"
+      ],
+      "entities": [],
+      "references": [
+        "S3",
+        "S19",
+        "S20"
+      ]
+    },
+    {
+      "id": "patient",
+      "cluster": "patient-information",
+      "de": [
+        "Was können Betroffene tun",
+        "Anlaufstellen",
+        "Voraussetzungen für Phagentherapie",
+        "Risiken der Phagentherapie",
+        "Heilversuch"
+      ],
+      "en": [
+        "what can patients do",
+        "treatment centres",
+        "requirements for phage therapy",
+        "risks of phage therapy",
+        "compassionate use"
+      ],
+      "intents": [
+        "what-if-antibiotics-fail",
+        "individual-healing-attempt",
+        "risks"
+      ],
+      "entities": [],
+      "references": [
+        "S4",
+        "S8",
+        "S11"
+      ]
+    },
+    {
+      "id": "regulation",
+      "cluster": "regulation",
+      "de": [
+        "EMA",
+        "Zulassung",
+        "Heilversuch",
+        "Arzneimittelrecht",
+        "Compassionate Use",
+        "magistrale Zubereitung"
+      ],
+      "en": [
+        "EMA",
+        "marketing authorisation",
+        "compassionate use",
+        "medicinal products law",
+        "magistral preparation",
+        "regulatory requirements"
+      ],
+      "intents": [
+        "individual-healing-attempt",
+        "risks"
+      ],
+      "entities": [
+        "ema",
+        "gba"
+      ],
+      "references": [
+        "S5",
+        "S6",
+        "S11"
+      ]
+    },
+    {
+      "id": "reportages",
+      "cluster": "reference-reportages",
+      "de": [
+        "Reportage über Bakteriophagen",
+        "Dokumentation Phagentherapie",
+        "Deutschlandfunk Phagen",
+        "ARTE Phagentherapie",
+        "ARD alpha Viren"
+      ],
+      "en": [
+        "bacteriophage reportage",
+        "phage therapy documentary",
+        "Deutschlandfunk phages",
+        "ARTE phage therapy",
+        "ARD alpha viruses"
+      ],
+      "intents": [
+        "phage-reportages"
+      ],
+      "entities": [],
+      "references": [
+        "S1",
+        "S9",
+        "S10",
+        "S13"
+      ]
+    },
+    {
+      "id": "geography",
+      "cluster": "geography",
+      "de": [
+        "Deutschland Phagentherapie",
+        "Belgien Phagentherapie",
+        "Polen Phagentherapie",
+        "Georgien Phagentherapie",
+        "Wrocław",
+        "Regensburg"
+      ],
+      "en": [
+        "phage therapy Germany",
+        "phage therapy Belgium",
+        "phage therapy Poland",
+        "phage therapy Georgia",
+        "Wrocław",
+        "Regensburg"
+      ],
+      "intents": [
+        "where-is-research"
+      ],
+      "entities": [
+        "germany",
+        "belgium",
+        "poland",
+        "georgia"
+      ],
+      "references": [
+        "S6",
+        "S7",
+        "S8",
+        "S10"
+      ]
+    },
+    {
+      "id": "institutions",
+      "cluster": "institutions",
+      "de": [
+        "PhagoFlow",
+        "DZIF",
+        "Hirszfeld-Institut",
+        "Phage Center Regensburg",
+        "Königin-Astrid-Militärkrankenhaus"
+      ],
+      "en": [
+        "PhagoFlow",
+        "DZIF",
+        "Hirszfeld Institute",
+        "Phage Center Regensburg",
+        "Queen Astrid Military Hospital"
+      ],
+      "intents": [
+        "where-is-research"
+      ],
+      "entities": [
+        "phagoflow",
+        "dzif",
+        "hirszfeld-institute",
+        "phage-center-regensburg",
+        "queen-astrid-hospital"
+      ],
+      "references": [
+        "S6",
+        "S7",
+        "S8",
+        "S12"
+      ]
+    }
+  ]
+}

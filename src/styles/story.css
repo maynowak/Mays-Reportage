@@ -1581,3 +1581,133 @@ html[lang='en'] .story-pullquote::before {
     padding: 1.2rem;
   }
 }
+
+/* ---------- Scientific glossary and further reading ---------- */
+
+.science-glossary,
+.further-reading {
+  margin-top: 1.2rem;
+  padding: 1.2rem 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--surface);
+}
+
+.science-glossary summary {
+  cursor: pointer;
+  color: var(--text);
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.science-glossary__intro,
+.further-reading__intro {
+  max-width: 70ch;
+  margin-top: 0.6rem;
+  color: var(--body-text);
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.science-glossary dl {
+  display: grid;
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+
+.science-glossary__item dt {
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.science-glossary__item dd {
+  margin: 0.25rem 0 0;
+  color: var(--body-text);
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+.further-reading h2 {
+  margin-bottom: 0.4rem;
+  font-family: var(--font-serif);
+  font-size: clamp(1.4rem, 2.6vw, 1.9rem);
+  font-weight: 600;
+}
+
+.further-reading__list {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1rem;
+  list-style: none;
+  padding: 0;
+}
+
+.further-reading__item {
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--line);
+}
+
+.further-reading__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.6rem;
+  color: var(--muted-2);
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.further-reading__meta span {
+  padding: 0.15rem 0.4rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+}
+
+.further-reading__item h3 {
+  margin-top: 0.45rem;
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.further-reading__item p {
+  margin-top: 0.35rem;
+  color: var(--body-text);
+  font-size: 0.88rem;
+  line-height: 1.65;
+}
+
+.further-reading__review {
+  color: var(--accent-warm) !important;
+  font-family: var(--font-mono);
+  font-size: 0.6rem !important;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.further-reading__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  margin-top: 0.5rem;
+}
+
+.further-reading__links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.further-reading__links a:hover {
+  color: var(--accent);
+}

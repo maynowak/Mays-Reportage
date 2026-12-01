@@ -10,6 +10,8 @@ import { ShareBar } from './components/ShareBar';
 import { StoryChapterFrame } from './components/StoryChapterFrame';
 import { StoryChapterNav } from './components/StoryChapterNav';
 import { StorySources } from './components/StorySources';
+import { ScientificGlossary } from './components/ScientificGlossary';
+import { FurtherReading } from './components/FurtherReading';
 
 export function StoryReader({
   story,
@@ -40,6 +42,8 @@ export function StoryReader({
         <ScienceBand variant="story-end" />
 
         <StorySources sources={story.sources} />
+        <ScientificGlossary />
+        <FurtherReading excludeIds={story.sources.map((source) => source.id)} />
 
         <aside className="medical-note" id="hinweis" aria-labelledby="medical-note-title">
           <span className="medical-note__icon" aria-hidden="true">

@@ -64,6 +64,10 @@ export interface Accent {
 export interface ReportageContent {
   slug: string;
   title: string;
+  /** Search/social title; the visible H1 remains `title`. */
+  seoTitle?: string;
+  /** Search/social description; falls back to `teaser` when absent. */
+  seoDescription?: string;
   eyebrow: string;
   headlineLead: string;
   headlineAccent: string;

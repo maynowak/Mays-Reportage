@@ -41,7 +41,7 @@ test.describe('cinematic home hero', () => {
 
     await expect(page).toHaveURL(/\/reportagen\/bakteriophagen$/);
     await expect(page.getByRole('heading', { level: 1 })).toContainText(
-      'Bakteriophagen gegen resistente Bakterien',
+      'Bakteriophagen gegen antibiotikaresistente Bakterien',
     );
   });
 

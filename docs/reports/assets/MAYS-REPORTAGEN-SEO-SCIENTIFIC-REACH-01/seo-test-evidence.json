@@ -1,0 +1,44 @@
+{
+  "task": "MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-01",
+  "baselineCommit": "b19893fb13691ec4d222954588ed85c4f8baa370",
+  "generatedAt": "2026-12-01",
+  "unitTests": { "passed": 65, "failed": 0, "files": 9 },
+  "e2e": {
+    "chromium": { "passed": 95, "failed": 0, "skipped": 0 },
+    "firefox": { "passed": 91, "failed": 0, "skipped": 4 },
+    "webkit": { "passed": 0, "failed": 68, "skipped": 4, "status": "environment failure: browserType.launch target closed" }
+  },
+  "build": { "status": "PASS", "staticRoutes": 14, "sitemapUrls": 14 },
+  "lint": "PASS",
+  "typecheck": "PASS",
+  "scientific": {
+    "references": 21,
+    "existingReferences": 14,
+    "newReferences": 7,
+    "keywordClusters": 14,
+    "keywordEntries": 14,
+    "uniqueKeywordsDe": 66,
+    "uniqueKeywordsEn": 66,
+    "entities": 32,
+    "searchIntents": 9,
+    "referenceMatches": 85,
+    "validationErrors": 0,
+    "jsonLdCitations": 21
+  },
+  "seo": {
+    "deTitle": "Antibiotikaresistente Bakterien: Was Phagentherapie leisten kann — Mays-Reportagen",
+    "deH1": "Bakteriophagen gegen antibiotikaresistente Bakterien",
+    "enTitle": "Antibiotic-Resistant Bacteria: The Potential of Phage Therapy — Mays-Reportagen",
+    "enH1": "Bacteriophages against antibiotic-resistant bacteria",
+    "visualTitlePreserved": "BACTERIA CAN BE FOUGHT.",
+    "noscriptContent": true,
+    "canonicalAndHreflang": true,
+    "sitemapLastmodReportage": "2026-12-01"
+  },
+  "openFindings": [
+    "S14 full text is bot-protected; only metadata/DOI verified.",
+    "New editorial summaries require human medical review (REQUIRES_MEDICAL_REVIEW).",
+    "Soft-404 behavior for unknown paths remains an existing hosting/routing finding.",
+    "WebKit E2E could not run in this environment (browser launch target closed)."
+  ]
+}

@@ -98,7 +98,9 @@ function renderPage(template, page, imageWidth, imageHeight) {
     '</head>',
   ].join('\n    ');
 
-  return html.replace('</head>', head);
+  const withHead = html.replace('</head>', head);
+  if (!page.noscriptHtml) return withHead;
+  return withHead.replace('</body>', `<noscript>${page.noscriptHtml}</noscript></body>`);
 }
 
 const result = await build({

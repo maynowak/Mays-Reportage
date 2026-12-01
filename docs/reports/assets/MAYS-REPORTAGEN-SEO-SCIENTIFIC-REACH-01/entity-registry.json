@@ -1,0 +1,407 @@
+[
+  {
+    "id": "s-aureus",
+    "nameDe": "Staphylococcus aureus",
+    "nameEn": "Staphylococcus aureus",
+    "type": "pathogen",
+    "aliases": [
+      "S. aureus",
+      "Staph aureus"
+    ],
+    "relatedReferenceIds": [
+      "S3",
+      "S20"
+    ]
+  },
+  {
+    "id": "mrsa",
+    "nameDe": "MRSA",
+    "nameEn": "MRSA",
+    "type": "resistance",
+    "aliases": [
+      "methicillin-resistenter Staphylococcus aureus",
+      "methicillin-resistant Staphylococcus aureus"
+    ],
+    "relatedReferenceIds": [
+      "S3",
+      "S15",
+      "S17"
+    ]
+  },
+  {
+    "id": "p-aeruginosa",
+    "nameDe": "Pseudomonas aeruginosa",
+    "nameEn": "Pseudomonas aeruginosa",
+    "type": "pathogen",
+    "aliases": [
+      "P. aeruginosa",
+      "Pseudomonas"
+    ],
+    "relatedReferenceIds": [
+      "S2",
+      "S3",
+      "S19",
+      "S20"
+    ]
+  },
+  {
+    "id": "escherichia-coli",
+    "nameDe": "Escherichia coli",
+    "nameEn": "Escherichia coli",
+    "type": "pathogen",
+    "aliases": [
+      "E. coli"
+    ],
+    "relatedReferenceIds": [
+      "S15",
+      "S17",
+      "S21"
+    ]
+  },
+  {
+    "id": "esbl",
+    "nameDe": "ESBL",
+    "nameEn": "ESBL",
+    "type": "resistance",
+    "aliases": [
+      "Extended-Spectrum-Beta-Laktamase",
+      "extended-spectrum beta-lactamase"
+    ],
+    "relatedReferenceIds": [
+      "S15",
+      "S17",
+      "S21"
+    ]
+  },
+  {
+    "id": "klebsiella-pneumoniae",
+    "nameDe": "Klebsiella pneumoniae",
+    "nameEn": "Klebsiella pneumoniae",
+    "type": "pathogen",
+    "aliases": [
+      "K. pneumoniae"
+    ],
+    "relatedReferenceIds": [
+      "S15",
+      "S21"
+    ]
+  },
+  {
+    "id": "acinetobacter-baumannii",
+    "nameDe": "Acinetobacter baumannii",
+    "nameEn": "Acinetobacter baumannii",
+    "type": "pathogen",
+    "aliases": [
+      "A. baumannii",
+      "CRAB"
+    ],
+    "relatedReferenceIds": [
+      "S15",
+      "S21"
+    ]
+  },
+  {
+    "id": "crab",
+    "nameDe": "CRAB",
+    "nameEn": "CRAB",
+    "type": "resistance",
+    "aliases": [
+      "carbapenem-resistenter Acinetobacter baumannii",
+      "carbapenem-resistant Acinetobacter baumannii"
+    ],
+    "relatedReferenceIds": [
+      "S15",
+      "S21"
+    ]
+  },
+  {
+    "id": "e-faecium",
+    "nameDe": "Enterococcus faecium",
+    "nameEn": "Enterococcus faecium",
+    "type": "pathogen",
+    "aliases": [
+      "E. faecium"
+    ],
+    "relatedReferenceIds": [
+      "S15",
+      "S21"
+    ]
+  },
+  {
+    "id": "vre",
+    "nameDe": "VRE",
+    "nameEn": "VRE",
+    "type": "resistance",
+    "aliases": [
+      "vancomycin-resistente Enterokokken",
+      "vancomycin-resistant enterococci"
+    ],
+    "relatedReferenceIds": [
+      "S15",
+      "S21"
+    ]
+  },
+  {
+    "id": "enterobacterales",
+    "nameDe": "Enterobacterales",
+    "nameEn": "Enterobacterales",
+    "type": "pathogen",
+    "aliases": [
+      "Enterobacteriaceae"
+    ],
+    "relatedReferenceIds": [
+      "S15",
+      "S21"
+    ]
+  },
+  {
+    "id": "eskape",
+    "nameDe": "ESKAPE-Pathogene",
+    "nameEn": "ESKAPE pathogens",
+    "type": "pathogen",
+    "aliases": [
+      "ESKAPE"
+    ],
+    "relatedReferenceIds": [
+      "S15",
+      "S20",
+      "S21"
+    ]
+  },
+  {
+    "id": "candida-auris",
+    "nameDe": "Candida auris",
+    "nameEn": "Candida auris",
+    "type": "pathogen",
+    "aliases": [
+      "C. auris"
+    ],
+    "relatedReferenceIds": [
+      "S17"
+    ]
+  },
+  {
+    "id": "cystic-fibrosis",
+    "nameDe": "Mukoviszidose",
+    "nameEn": "cystic fibrosis",
+    "type": "concept",
+    "aliases": [
+      "CF",
+      "Mukoviszidose"
+    ],
+    "relatedReferenceIds": [
+      "S9",
+      "S20"
+    ]
+  },
+  {
+    "id": "difficult-to-treat-infections",
+    "nameDe": "schwer behandelbare Infektionen",
+    "nameEn": "difficult-to-treat infections",
+    "type": "concept",
+    "aliases": [
+      "DTI"
+    ],
+    "relatedReferenceIds": [
+      "S3",
+      "S18"
+    ]
+  },
+  {
+    "id": "who",
+    "nameDe": "Weltgesundheitsorganisation",
+    "nameEn": "World Health Organization",
+    "type": "institution",
+    "aliases": [
+      "WHO"
+    ],
+    "relatedReferenceIds": [
+      "S15",
+      "S21"
+    ]
+  },
+  {
+    "id": "ecdc",
+    "nameDe": "Europäisches Zentrum für Krankheitsprävention und -kontrolle",
+    "nameEn": "European Centre for Disease Prevention and Control",
+    "type": "institution",
+    "aliases": [
+      "ECDC"
+    ],
+    "relatedReferenceIds": [
+      "S16"
+    ]
+  },
+  {
+    "id": "cdc",
+    "nameDe": "US-Centers for Disease Control and Prevention",
+    "nameEn": "US Centers for Disease Control and Prevention",
+    "type": "institution",
+    "aliases": [
+      "CDC"
+    ],
+    "relatedReferenceIds": [
+      "S17"
+    ]
+  },
+  {
+    "id": "dzif",
+    "nameDe": "Deutsches Zentrum für Infektionsforschung",
+    "nameEn": "German Centre for Infection Research",
+    "type": "institution",
+    "aliases": [
+      "DZIF"
+    ],
+    "relatedReferenceIds": [
+      "S4",
+      "S12"
+    ]
+  },
+  {
+    "id": "ema",
+    "nameDe": "Europäische Arzneimittel-Agentur",
+    "nameEn": "European Medicines Agency",
+    "type": "institution",
+    "aliases": [
+      "EMA"
+    ],
+    "relatedReferenceIds": [
+      "S5"
+    ]
+  },
+  {
+    "id": "gba",
+    "nameDe": "Gemeinsamer Bundesausschuss",
+    "nameEn": "Federal Joint Committee",
+    "type": "institution",
+    "aliases": [
+      "G-BA"
+    ],
+    "relatedReferenceIds": [
+      "S6"
+    ]
+  },
+  {
+    "id": "phagoflow",
+    "nameDe": "PhagoFlow",
+    "nameEn": "PhagoFlow",
+    "type": "institution",
+    "aliases": [],
+    "relatedReferenceIds": [
+      "S6",
+      "S14"
+    ]
+  },
+  {
+    "id": "hirszfeld-institute",
+    "nameDe": "Hirszfeld-Institut",
+    "nameEn": "Hirszfeld Institute",
+    "type": "institution",
+    "aliases": [
+      "Hirszfeld"
+    ],
+    "relatedReferenceIds": [
+      "S7"
+    ]
+  },
+  {
+    "id": "phage-center-regensburg",
+    "nameDe": "Phage Center Regensburg",
+    "nameEn": "Phage Center Regensburg",
+    "type": "institution",
+    "aliases": [],
+    "relatedReferenceIds": [
+      "S8"
+    ]
+  },
+  {
+    "id": "queen-astrid-hospital",
+    "nameDe": "Königin-Astrid-Militärkrankenhaus",
+    "nameEn": "Queen Astrid Military Hospital",
+    "type": "institution",
+    "aliases": [
+      "QAMH",
+      "Militärkrankenhaus Brüssel"
+    ],
+    "relatedReferenceIds": [
+      "S2",
+      "S3"
+    ]
+  },
+  {
+    "id": "bundeswehrkrankenhaus-berlin",
+    "nameDe": "Bundeswehrkrankenhaus Berlin",
+    "nameEn": "Bundeswehr Hospital Berlin",
+    "type": "institution",
+    "aliases": [],
+    "relatedReferenceIds": [
+      "S6"
+    ]
+  },
+  {
+    "id": "dsmz",
+    "nameDe": "Leibniz-Institut DSMZ",
+    "nameEn": "Leibniz Institute DSMZ",
+    "type": "institution",
+    "aliases": [
+      "DSMZ"
+    ],
+    "relatedReferenceIds": [
+      "S1"
+    ]
+  },
+  {
+    "id": "eliava-institute",
+    "nameDe": "Eliava-Institut",
+    "nameEn": "Eliava Institute",
+    "type": "institution",
+    "aliases": [],
+    "relatedReferenceIds": [
+      "S10"
+    ]
+  },
+  {
+    "id": "belgium",
+    "nameDe": "Belgien",
+    "nameEn": "Belgium",
+    "type": "place",
+    "aliases": [],
+    "relatedReferenceIds": [
+      "S2",
+      "S3"
+    ]
+  },
+  {
+    "id": "poland",
+    "nameDe": "Polen",
+    "nameEn": "Poland",
+    "type": "place",
+    "aliases": [],
+    "relatedReferenceIds": [
+      "S7"
+    ]
+  },
+  {
+    "id": "georgia",
+    "nameDe": "Georgien",
+    "nameEn": "Georgia",
+    "type": "place",
+    "aliases": [],
+    "relatedReferenceIds": [
+      "S10"
+    ]
+  },
+  {
+    "id": "germany",
+    "nameDe": "Deutschland",
+    "nameEn": "Germany",
+    "type": "place",
+    "aliases": [],
+    "relatedReferenceIds": [
+      "S6",
+      "S11",
+      "S12",
+      "S14"
+    ]
+  }
+]

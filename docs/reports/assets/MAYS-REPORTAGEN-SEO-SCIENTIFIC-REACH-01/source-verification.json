@@ -1,0 +1,191 @@
+[
+  {
+    "id": "S1",
+    "url": "https://www.deutschlandfunk.de/die-wiederentdeckung-alte-wirkstoffe-gegen-neue-resistenzen-100.html",
+    "doi": null,
+    "publicationDate": "2018-12-23",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-11-14",
+    "medicalReviewStatus": "not-required"
+  },
+  {
+    "id": "S2",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6466067/",
+    "doi": "10.3390/v11030265",
+    "publicationDate": "2019-03-15",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-11-14",
+    "medicalReviewStatus": "requires-medical-review"
+  },
+  {
+    "id": "S3",
+    "url": "https://www.nature.com/articles/s41564-024-01705-x",
+    "doi": "10.1038/s41564-024-01705-x",
+    "publicationDate": "2024-06-04",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-01",
+    "medicalReviewStatus": "requires-medical-review"
+  },
+  {
+    "id": "S4",
+    "url": "https://www.nature.com/articles/s41591-026-04654-6",
+    "doi": "10.1038/s41591-026-04654-6",
+    "publicationDate": "2026-09-21",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-11-14",
+    "medicalReviewStatus": "requires-medical-review"
+  },
+  {
+    "id": "S5",
+    "url": "https://www.ema.europa.eu/en/scientific-guidelines/quality-aspects-phage-therapy-medicinal-products",
+    "doi": null,
+    "publicationDate": "2025-10-23",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-11-14",
+    "medicalReviewStatus": "not-required"
+  },
+  {
+    "id": "S6",
+    "url": "https://innovationsfonds.g-ba.de/projekte/ptmhbp.251",
+    "doi": null,
+    "publicationDate": "2025-06-20",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-11-14",
+    "medicalReviewStatus": "not-required"
+  },
+  {
+    "id": "S7",
+    "url": "https://hirszfeld.pl/en/structure/iitd-pan-medical-center/phage-therapy-unit/",
+    "doi": null,
+    "publicationDate": "2005",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-11-14",
+    "medicalReviewStatus": "not-required"
+  },
+  {
+    "id": "S8",
+    "url": "https://phagecenter-regensburg.de/de/unterstuetzung.html",
+    "doi": null,
+    "publicationDate": null,
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-11-14",
+    "medicalReviewStatus": "requires-medical-review"
+  },
+  {
+    "id": "S9",
+    "url": "https://www.ardmediathek.de/video/alpha-doku/was-ist-gut-an-viren/ard-alpha/Y3JpZDovL2JyLmRlL3ZpZGVvLzg2YzVhMmNhLWIyN2ItNDM1MS1hNzBiLTlhY2Q2YzcxYjQ1Zg",
+    "doi": null,
+    "publicationDate": "2022-11-22",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-11-14",
+    "medicalReviewStatus": "not-required"
+  },
+  {
+    "id": "S10",
+    "url": "https://www.fernsehserien.de/arte-re/folgen/938-hoffnung-auf-heilung-phagentherapie-in-georgien-1583573",
+    "doi": null,
+    "publicationDate": "2022-09-28",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-11-14",
+    "medicalReviewStatus": "not-required"
+  },
+  {
+    "id": "S11",
+    "url": "https://www.bundestag.de/resource/blob/1038326/WD-8-086-24-pdf.pdf",
+    "doi": null,
+    "publicationDate": "2025-01-09",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-11-14",
+    "medicalReviewStatus": "not-required"
+  },
+  {
+    "id": "S12",
+    "url": "https://www.dzif.de/de/gemeinsame-standards-fuer-den-einsatz-von-phagen-gegen-schwer-behandelbare-infektionen",
+    "doi": null,
+    "publicationDate": "2026-09-21",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-11-14",
+    "medicalReviewStatus": "not-required"
+  },
+  {
+    "id": "S13",
+    "url": "https://www.deutschlandfunk.de/bakteriophagen-killen-viren-100.html",
+    "doi": null,
+    "publicationDate": "2022-01-19",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-11-14",
+    "medicalReviewStatus": "not-required"
+  },
+  {
+    "id": "S14",
+    "url": "https://link.springer.com/article/10.1007/s00103-025-04063-z",
+    "doi": "10.1007/s00103-025-04063-z",
+    "publicationDate": "2025-05",
+    "verificationStatus": "partially-verified",
+    "verifiedAt": "2026-11-14",
+    "medicalReviewStatus": "requires-medical-review"
+  },
+  {
+    "id": "S15",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance",
+    "doi": null,
+    "publicationDate": "2026-07-16",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-01",
+    "medicalReviewStatus": "requires-medical-review"
+  },
+  {
+    "id": "S16",
+    "url": "https://www.ecdc.europa.eu/en/antimicrobial-resistance",
+    "doi": null,
+    "publicationDate": "2026-11-18",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-01",
+    "medicalReviewStatus": "requires-medical-review"
+  },
+  {
+    "id": "S17",
+    "url": "https://www.cdc.gov/antimicrobial-resistance/data-research/threats/index.html",
+    "doi": null,
+    "publicationDate": "2026-10-26",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-01",
+    "medicalReviewStatus": "requires-medical-review"
+  },
+  {
+    "id": "S18",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35248167/",
+    "doi": "10.1016/S1473-3099(21)00612-5",
+    "publicationDate": "2022-08",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-01",
+    "medicalReviewStatus": "requires-medical-review"
+  },
+  {
+    "id": "S19",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30292481/",
+    "doi": "10.1016/S1473-3099(18)30482-1",
+    "publicationDate": "2019-01",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-01",
+    "medicalReviewStatus": "requires-medical-review"
+  },
+  {
+    "id": "S20",
+    "url": "https://www.nature.com/articles/s41591-025-03678-8",
+    "doi": "10.1038/s41591-025-03678-8",
+    "publicationDate": "2025-04-29",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-01",
+    "medicalReviewStatus": "requires-medical-review"
+  },
+  {
+    "id": "S21",
+    "url": "https://www.who.int/publications/i/item/9789240093461",
+    "doi": null,
+    "publicationDate": "2024-05-17",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-01",
+    "medicalReviewStatus": "requires-medical-review"
+  }
+]

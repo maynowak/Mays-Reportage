@@ -1,0 +1,169 @@
+[
+  {
+    "id": "what-if-antibiotics-fail",
+    "questionDe": "Was tun, wenn Antibiotika nicht mehr wirken?",
+    "questionEn": "What can be done when antibiotics no longer work?",
+    "clusters": [
+      "antibiotic-resistance",
+      "patient-information"
+    ],
+    "chapterIds": [
+      "bedrohung",
+      "zentren"
+    ],
+    "referenceIds": [
+      "S15",
+      "S16",
+      "S17",
+      "S8"
+    ]
+  },
+  {
+    "id": "alternatives",
+    "questionDe": "Welche Alternativen zu Antibiotika gibt es?",
+    "questionEn": "Which alternatives to antibiotics exist?",
+    "clusters": [
+      "bacteriophages",
+      "phage-therapy"
+    ],
+    "chapterIds": [
+      "biologie",
+      "forschung"
+    ],
+    "referenceIds": [
+      "S1",
+      "S3",
+      "S18"
+    ]
+  },
+  {
+    "id": "treating-mdr-bacteria",
+    "questionDe": "Kann man multiresistente Bakterien behandeln?",
+    "questionEn": "Can multidrug-resistant bacteria be treated?",
+    "clusters": [
+      "multidrug-resistance",
+      "phage-therapy",
+      "combination-therapy"
+    ],
+    "chapterIds": [
+      "forschung",
+      "zentren"
+    ],
+    "referenceIds": [
+      "S2",
+      "S3",
+      "S19",
+      "S20"
+    ]
+  },
+  {
+    "id": "where-is-research",
+    "questionDe": "Wo wird Phagentherapie erforscht?",
+    "questionEn": "Where is phage therapy being researched?",
+    "clusters": [
+      "geography",
+      "institutions"
+    ],
+    "chapterIds": [
+      "militaer",
+      "zentren"
+    ],
+    "referenceIds": [
+      "S6",
+      "S7",
+      "S8",
+      "S10",
+      "S12"
+    ]
+  },
+  {
+    "id": "individual-healing-attempt",
+    "questionDe": "Welche Voraussetzungen gelten für einen individuellen Heilversuch?",
+    "questionEn": "What are the requirements for an individual healing attempt?",
+    "clusters": [
+      "regulation",
+      "diagnostics",
+      "patient-information"
+    ],
+    "chapterIds": [
+      "militaer",
+      "zentren",
+      "faktencheck"
+    ],
+    "referenceIds": [
+      "S4",
+      "S5",
+      "S8",
+      "S11"
+    ]
+  },
+  {
+    "id": "how-phages-work",
+    "questionDe": "Wie funktionieren Bakteriophagen?",
+    "questionEn": "How do bacteriophages work?",
+    "clusters": [
+      "bacteriophages"
+    ],
+    "chapterIds": [
+      "biologie"
+    ],
+    "referenceIds": [
+      "S1",
+      "S9",
+      "S13"
+    ]
+  },
+  {
+    "id": "studies",
+    "questionDe": "Welche Studien gibt es zur Phagentherapie?",
+    "questionEn": "Which studies on phage therapy exist?",
+    "clusters": [
+      "clinical-research"
+    ],
+    "chapterIds": [
+      "forschung"
+    ],
+    "referenceIds": [
+      "S3",
+      "S18",
+      "S19",
+      "S20"
+    ]
+  },
+  {
+    "id": "risks",
+    "questionDe": "Welche Risiken und Grenzen hat die Phagentherapie?",
+    "questionEn": "What are the risks and limits of phage therapy?",
+    "clusters": [
+      "regulation",
+      "clinical-research"
+    ],
+    "chapterIds": [
+      "forschung",
+      "faktencheck"
+    ],
+    "referenceIds": [
+      "S3",
+      "S4",
+      "S18",
+      "S19"
+    ]
+  },
+  {
+    "id": "phage-reportages",
+    "questionDe": "Welche Reportagen gibt es über Bakteriophagen?",
+    "questionEn": "Which reportages about bacteriophages exist?",
+    "clusters": [
+      "reference-reportages"
+    ],
+    "chapterIds": [
+      "bedrohung"
+    ],
+    "referenceIds": [
+      "S1",
+      "S9",
+      "S10",
+      "S13"
+    ]
+  }
+]

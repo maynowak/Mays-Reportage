@@ -8,7 +8,7 @@ const PAGES = [
   { path: '/reportagen', title: 'Alle Reportagen — Mays-Reportagen', lang: 'de' },
   {
     path: '/reportagen/bakteriophagen',
-    title: 'Bakteriophagen gegen resistente Bakterien — Mays-Reportagen',
+    title: 'Antibiotikaresistente Bakterien: Was Phagentherapie leisten kann — Mays-Reportagen',
     lang: 'de',
   },
   { path: '/ueber-uns', title: 'Über uns — Mays-Reportagen', lang: 'de' },
@@ -19,7 +19,7 @@ const PAGES = [
   { path: '/en/reportages', title: 'All reportages — Mays-Reportagen', lang: 'en' },
   {
     path: '/en/reportages/bacteriophages',
-    title: 'Bacteriophages against resistant bacteria — Mays-Reportagen',
+    title: 'Antibiotic-Resistant Bacteria: The Potential of Phage Therapy — Mays-Reportagen',
     lang: 'en',
   },
   { path: '/en/about', title: 'About us — Mays-Reportagen', lang: 'en' },
@@ -70,7 +70,7 @@ test.describe('static HTML metadata (no JavaScript)', () => {
     expect(match).not.toBeNull();
     const jsonLd = JSON.parse(match?.[1] ?? '{}');
     expect(jsonLd['@type']).toBe('NewsArticle');
-    expect(jsonLd.headline).toBe('Bakteriophagen gegen resistente Bakterien');
+    expect(jsonLd.headline).toBe('Bakteriophagen gegen antibiotikaresistente Bakterien');
     expect(jsonLd.url).toBe(`${SITE}/reportagen/bakteriophagen`);
     expect(jsonLd.image[0]).toContain('/media/phagen/og-phagen.jpg');
   });
@@ -90,7 +90,7 @@ test.describe('static HTML metadata (no JavaScript)', () => {
     const jsonLd = JSON.parse(match?.[1] ?? '{}');
     expect(jsonLd['@type']).toBe('NewsArticle');
     expect(jsonLd.inLanguage).toBe('en');
-    expect(jsonLd.headline).toBe('Bacteriophages against resistant bacteria');
+    expect(jsonLd.headline).toBe('Bacteriophages against antibiotic-resistant bacteria');
     expect(jsonLd.url).toBe(`${SITE}/en/reportages/bacteriophages`);
     expect(jsonLd.url).not.toContain('/reportagen/bakteriophagen');
   });
@@ -100,9 +100,9 @@ test.describe('static HTML metadata (no JavaScript)', () => {
       headers: { 'user-agent': 'Twitterbot/1.0' },
     });
     const html = await response.text();
-    expect(html).toContain('<title>Bakteriophagen gegen resistente Bakterien — Mays-Reportagen</title>');
+    expect(html).toContain('<title>Antibiotikaresistente Bakterien: Was Phagentherapie leisten kann — Mays-Reportagen</title>');
     expect(html).toContain(
-      'property="og:title" content="Bakteriophagen gegen resistente Bakterien — Mays-Reportagen"',
+      'property="og:title" content="Antibiotikaresistente Bakterien: Was Phagentherapie leisten kann — Mays-Reportagen"',
     );
     expect(html).not.toContain('property="og:url" content="https://mays-reportage.vercel.app/"');
   });
