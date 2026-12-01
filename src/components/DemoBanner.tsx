@@ -1,5 +1,5 @@
 // @jsx runtime automatic
-import { useEffect, useState, useRef } from "react";
+import { useState } from "react";
 import { useLocale } from "../i18n/locale-context";
 
 /** Global Demo-Banner für TOUR-01A.
@@ -16,23 +16,19 @@ import { useLocale } from "../i18n/locale-context";
 export function DemoBanner() {
   const { messages } = useLocale();
 
-  // State für Einklappzustand
-  const [expanded, setExpanded] = useState(true);
+  // State für Einklappzustand; gespeicherten Zustand ohne JSON.parse-Fehler lesen.
+  const [expanded, setExpanded] = useState(() => {
+    if (typeof window === "undefined") return true;
+    return window.localStorage.getItem("tour-01a-banner-expanded") !== "false";
+  });
 
-  // Ref für lokale Speicherung (um setState-in-effect Warnung zu umgehen)
-  const storageRef = useRef("");
-
-  // Initiale Werte aus localStorage
-  useEffect(() => {
-    const saved = localStorage.getItem("tour-01a-banner-expanded");
-    if (saved !== null) storageRef.current = saved;
-  }, []);
-
-  // Zustand aus Ref synchronisieren
-  useEffect(() => {
-    const saved = storageRef.current;
-    if (saved !== null) setExpanded(JSON.parse(saved));
-  }, []);
+  const toggleExpanded = () => {
+    const next = !expanded;
+    setExpanded(next);
+    if (typeof window !== "undefined") {
+      window.localStorage.setItem("tour-01a-banner-expanded", String(next));
+    }
+  };
 
   // Demo-Modus aus lokaler Speicherung lesen
   const demoMode = typeof window !== "undefined" && window.localStorage.getItem("mj-demo-mode-open") === "true";
@@ -54,12 +50,10 @@ export function DemoBanner() {
   if (!isDemoRoute || isHomeRoute || isAuthenticated) return null;
 
   // Texte aus messages holen
-  const demoModeKey = expanded ? "tour.01a.banner.expanded" : "tour.01a.banner.collapsed";
-  const exitKey = "demo.exitLabel";
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  const demoModeText = (messages as any)[demoModeKey] || "DEMO-MODUS";
-  // eslint-disable-next-line @typescript-eslint/no-explicit-any
-  const exitLabel = (messages as any)[exitKey] || "Exit";
+  const demoModeText = expanded
+    ? messages.tour["01a.banner.expanded"]
+    : messages.tour["01a.banner.collapsed"];
+  const exitLabel = messages.common.close;
 
   // Farben: Aurora-Glass
   const bgColor = "rgba(0, 150, 200, 0.95)";
@@ -87,7 +81,7 @@ export function DemoBanner() {
       }}
     >
       <span style={{ flex: 1, marginRight: "0.5rem" }}>
-        {expanded ? demoModeText : "● DEMO [+]"}
+        {demoModeText}
       </span>
 
       {/* Kollabierbarer Bereich */}
@@ -98,7 +92,7 @@ export function DemoBanner() {
             marginLeft: "0.5rem",
             cursor: "pointer",
           }}
-          onClick={() => setExpanded(!expanded)}
+          onClick={toggleExpanded}
         >
           <span>−</span>
           <span style={{ marginLeft: "0.5rem", color: "rgba(255, 255, 255, 0.7)", fontStyle: "italic" }}>Beispieldaten</span>
@@ -111,7 +105,7 @@ export function DemoBanner() {
             fontSize: "1.2rem",
             cursor: "pointer",
           }}
-          onClick={() => setExpanded(!expanded)}
+          onClick={toggleExpanded}
         >
           {expanded ? "−" : "+"}
         </span>
