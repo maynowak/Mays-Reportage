@@ -1,0 +1,146 @@
+{
+  "task": "MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-02",
+  "reviewType": "AI-assisted editorial source-consistency and medical-safety check; NOT a medical professional review",
+  "reviewedAt": "2026-12-01",
+  "reviewerQualification": "Automated agent; no medical licence or clinical qualification",
+  "releaseRequirement": "Human medical review is mandatory before production for every entry marked REQUIRES_MEDICAL_REVIEW. The flag must not be removed by an AI agent.",
+  "findings": [
+    {
+      "id": "S14",
+      "title": "Phagentherapie in Deutschland – Update 2025",
+      "evidenceLevel": "Peer-reviewed review; PMC full text checked",
+      "sampleOrBasis": "Review of German phage-therapy practice, including 245 assessments and 15 treatments at BG Hospital Halle",
+      "limitations": "Review, not a controlled trial; single-country practice; numbers describe documented activity, not general efficacy",
+      "medicalReviewStatus": "REQUIRES_MEDICAL_REVIEW",
+      "note": "No healing probability is derived from the 15 treatments."
+    },
+    {
+      "id": "S15",
+      "title": "WHO antimicrobial resistance fact sheet",
+      "evidenceLevel": "Global public-health fact sheet",
+      "sampleOrBasis": "Global AMR burden and policy framing",
+      "limitations": "Population-level estimates; not a phage-therapy efficacy source",
+      "medicalReviewStatus": "REQUIRES_MEDICAL_REVIEW",
+      "note": "Summary avoids presenting global burden as individual treatment evidence."
+    },
+    {
+      "id": "S16",
+      "title": "ECDC antimicrobial resistance topic page",
+      "evidenceLevel": "European public-health information",
+      "sampleOrBasis": "EU/EEA surveillance and prevention context",
+      "limitations": "Surveillance context; no individual treatment recommendation",
+      "medicalReviewStatus": "REQUIRES_MEDICAL_REVIEW",
+      "note": "No efficacy claim for phages."
+    },
+    {
+      "id": "S17",
+      "title": "CDC antimicrobial resistance threats reports",
+      "evidenceLevel": "National public-health reporting",
+      "sampleOrBasis": "US burden estimates and threat prioritisation",
+      "limitations": "US-specific burden; not transferable as individual prognosis",
+      "medicalReviewStatus": "REQUIRES_MEDICAL_REVIEW",
+      "note": "No unsupported success rate is attributed to phage therapy."
+    },
+    {
+      "id": "S18",
+      "title": "Uyttebroek et al., systematic review",
+      "evidenceLevel": "Systematic review",
+      "sampleOrBasis": "Published clinical data on difficult-to-treat infections",
+      "limitations": "Evidence largely from case series; heterogeneous reporting; limited controlled data",
+      "medicalReviewStatus": "REQUIRES_MEDICAL_REVIEW",
+      "note": "Summary explicitly names the evidence limitation."
+    },
+    {
+      "id": "S19",
+      "title": "Jault et al., PhagoBurn trial",
+      "evidenceLevel": "Randomised controlled phase 1/2 trial",
+      "sampleOrBasis": "Burn wounds infected with Pseudomonas aeruginosa",
+      "limitations": "Small trial; specific product/indication; not a general phage-therapy efficacy result",
+      "medicalReviewStatus": "REQUIRES_MEDICAL_REVIEW",
+      "note": "Summary says the trial shows limits of standardised cocktails, not general failure or success."
+    },
+    {
+      "id": "S20",
+      "title": "Chan et al., inhaled phage therapy in cystic fibrosis",
+      "evidenceLevel": "Small uncontrolled compassionate case series",
+      "sampleOrBasis": "Nine adults with cystic fibrosis and multidrug-resistant Pseudomonas aeruginosa",
+      "limitations": "Uncontrolled, small sample; association only; no causal proof",
+      "medicalReviewStatus": "REQUIRES_MEDICAL_REVIEW",
+      "note": "Summary uses 'associated with', not 'cured' or 'effective'."
+    },
+    {
+      "id": "S21",
+      "title": "WHO bacterial priority pathogens list 2024",
+      "evidenceLevel": "Global prioritisation publication",
+      "sampleOrBasis": "24 pathogens across 15 families",
+      "limitations": "Research/policy prioritisation; not a treatment recommendation",
+      "medicalReviewStatus": "REQUIRES_MEDICAL_REVIEW",
+      "note": "No pathogen is presented as universally phage-treatable."
+    },
+    {
+      "id": "S22",
+      "title": "RKI antibiotic resistance topic page",
+      "evidenceLevel": "National public-health information",
+      "sampleOrBasis": "Surveillance, prevention and One Health framing",
+      "limitations": "No individual clinical guidance",
+      "medicalReviewStatus": "REQUIRES_MEDICAL_REVIEW",
+      "note": "No phage efficacy claim."
+    },
+    {
+      "id": "S23",
+      "title": "WHO Europe antimicrobial resistance page",
+      "evidenceLevel": "Regional public-health information",
+      "sampleOrBasis": "European Region surveillance and cooperation",
+      "limitations": "Policy/surveillance context only",
+      "medicalReviewStatus": "REQUIRES_MEDICAL_REVIEW",
+      "note": "No treatment guarantee."
+    },
+    {
+      "id": "S24",
+      "title": "ClinicalTrials.gov BT100 registry entry",
+      "evidenceLevel": "Trial registry entry",
+      "sampleOrBasis": "Retrospective observational analysis of first 100 cases",
+      "limitations": "Registry entry is not an interventional trial; results reported via S3",
+      "medicalReviewStatus": "NOT_REQUIRED",
+      "note": "No clinical outcome is asserted from the registry entry alone."
+    },
+    {
+      "id": "S25",
+      "title": "Deutschlandfunk – Bakteriophagen",
+      "evidenceLevel": "Radio science journalism",
+      "sampleOrBasis": "Feature on rediscovery and research",
+      "limitations": "Journalistic source; not primary evidence",
+      "medicalReviewStatus": "NOT_REQUIRED",
+      "note": "No treatment recommendation."
+    },
+    {
+      "id": "S26",
+      "title": "3sat – Rettende Viren aus dem Slum",
+      "evidenceLevel": "TV science documentary",
+      "sampleOrBasis": "Documentary on phages and resistant germs",
+      "limitations": "Journalistic source; not a clinical study",
+      "medicalReviewStatus": "NOT_REQUIRED",
+      "note": "No efficacy guarantee is attributed."
+    },
+    {
+      "id": "S27",
+      "title": "Deutschlandfunk – Bakteriophagen statt Antibiotika",
+      "evidenceLevel": "Radio interview/science journalism",
+      "sampleOrBasis": "Interview on potential and political/regulatory hurdles",
+      "limitations": "Journalistic source; not primary evidence",
+      "medicalReviewStatus": "NOT_REQUIRED",
+      "note": "No authorisation or efficacy claim."
+    }
+  ],
+  "globalChecks": {
+    "noHealingPromise": true,
+    "noSelfTreatmentInstruction": true,
+    "pondWaterWarningPresent": true,
+    "researchVersusApprovedTreatmentDistinguished": true,
+    "caseSeriesVersusControlledTrialDistinguished": true,
+    "sampleSizesAndDenominatorsPresent": true,
+    "deEnConsistency": true,
+    "copyright": "Own summaries; original sources linked; no long foreign-text reproduction"
+  },
+  "openReleaseRequirement": "MEDICAL_CONTENT_REVIEW remains REQUIRES_MEDICAL_REVIEW until a documented human medical review is available."
+}

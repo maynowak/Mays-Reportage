@@ -4,20 +4,47 @@
   "baselineCommit": "4b80b19",
   "mainCommit": "b19893f",
   "generatedAt": "2026-12-01",
-  "unitTests": { "passed": 69, "failed": 0, "files": 9 },
-  "e2e": {
-    "chromium": { "passed": 97, "failed": 0, "skipped": 0 },
-    "firefox": { "passed": 93, "failed": 0, "skipped": 4, "skipReason": "Chromium-only clipboard permission and screenshot capture" },
-    "webkit": { "passed": 0, "failed": 68, "skipped": 4, "status": "BLOCKED_ENVIRONMENT", "rootCause": "MiniBrowser: libavif.so.16 missing; no passwordless package installation available" }
+  "unitTests": {
+    "passed": 69,
+    "failed": 0,
+    "files": 9
   },
-  "build": { "status": "PASS", "staticRoutes": 14, "sitemapUrls": 14, "regularPrerenderedReportage": true },
+  "e2e": {
+    "chromium": {
+      "passed": 97,
+      "failed": 0,
+      "skipped": 0
+    },
+    "firefox": {
+      "passed": 93,
+      "failed": 0,
+      "skipped": 4,
+      "skipReason": "Chromium-only clipboard permission and screenshot capture"
+    },
+    "webkit": {
+      "passed": 0,
+      "failed": 68,
+      "skipped": 4,
+      "status": "BLOCKED_ENVIRONMENT",
+      "rootCause": "MiniBrowser: libavif.so.16 missing; no passwordless package installation available"
+    }
+  },
+  "build": {
+    "status": "PASS",
+    "staticRoutes": 14,
+    "sitemapUrls": 14,
+    "regularPrerenderedReportage": true
+  },
   "lint": "PASS",
   "typecheck": "PASS",
-  "securityAudit": { "command": "npm audit --omit=dev --audit-level=high", "vulnerabilities": 0 },
+  "securityAudit": {
+    "command": "npm audit --omit=dev --audit-level=high",
+    "vulnerabilities": 0
+  },
   "scientific": {
     "references": 27,
     "existingReferences": 14,
-    "newReferences": 13,
+    "newReferences": 6,
     "verifiedReferences": 27,
     "analysedReferenceReportages": 7,
     "keywordClusters": 14,
@@ -29,7 +56,9 @@
     "searchIntents": 13,
     "referenceMatches": 117,
     "validationErrors": 0,
-    "jsonLdCitations": 27
+    "jsonLdCitations": 27,
+    "newSinceOriginalS1S14": 13,
+    "baselineReferences": 21
   },
   "seo": {
     "deTitle": "Antibiotikaresistente Bakterien: Was Phagentherapie leisten kann — Mays-Reportagen",

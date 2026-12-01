@@ -77,3 +77,10 @@ The following tasks have been completed with reports in docs/reports/:
 - Report: `docs/reports/MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-01.md`
 - Status: `PARTIAL` — 21 Quellen (S1–S14 erhalten, S15–S21 neu), 132 Keywords DE/EN, 32 Entitäten, 9 Intents, 85 Matches; 65 Unit-Tests, Chromium 95/95, Firefox 91+4 Skip; WebKit-Umgebung und medizinische Fachprüfung offen.
 - Kein Main-Merge, kein Deployment. Keine erfundenen Quellen, Suchvolumina oder Heilversprechen.
+
+2026-12-01 · MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-02
+- Branch: `feature/mays-reportagen-seo-scientific-reach-01`
+- Code-Commit: `cdb90f9`
+- Report: `docs/reports/MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-02.md`
+- Status: `PARTIAL` — reguläres statisches Pre-Rendering, 27 Quellen (S14 via PMC verifiziert, S22–S27 neu), 202 Keywords DE/EN, 49 Entitäten, 13 Intents, 117 Matches, 0 Validierungsfehler; 69 Unit-Tests, Chromium 97/97, Firefox 93+4 Skip, `npm audit` 0.
+- Offen: menschliche medizinische Fachprüfung, produktiver Vercel-404-Nachweis, WebKit (`libavif.so.16` fehlt); kein Main-Merge, kein Deployment.
