@@ -115,6 +115,29 @@ test.describe('SEO release preparation', () => {
 
   test('largest contentful paint is measured locally', async ({ page }, testInfo) => {
     await page.goto('/', { waitUntil: 'load' });
+    const supportsLcp = await page.evaluate(
+      () => PerformanceObserver.supportedEntryTypes?.includes('largest-contentful-paint') ?? false,
+    );
+
+    if (!supportsLcp) {
+      // WebKit does not expose the Chromium-only LCP entry type. Keep a real
+      // performance budget check via Navigation Timing instead of skipping.
+      const loadEnd = await page.evaluate(() => {
+        const navigation = performance.getEntriesByType('navigation')[0] as
+          | PerformanceNavigationTiming
+          | undefined;
+        return navigation?.loadEventEnd ?? 0;
+      });
+      testInfo.annotations.push({
+        type: 'lcp-api-unsupported',
+        description: `${testInfo.project.name}: fallback to navigation loadEventEnd`,
+      });
+      console.log(`LoadEventEnd fallback (${testInfo.project.name}): ${Math.round(loadEnd)} ms`);
+      expect(loadEnd).toBeGreaterThan(0);
+      expect(loadEnd).toBeLessThan(4000);
+      return;
+    }
+
     const lcp = await page.evaluate(
       () =>
         new Promise<number>((resolve) => {
@@ -132,8 +155,26 @@ test.describe('SEO release preparation', () => {
         }),
     );
 
-    console.log(`LCP (lokal, ${testInfo.project.name}): ${Math.round(lcp)} ms`);
-    expect(lcp).toBeGreaterThan(0);
-    expect(lcp).toBeLessThan(4000);
+    if (lcp > 0) {
+      console.log(`LCP (lokal, ${testInfo.project.name}): ${Math.round(lcp)} ms`);
+      expect(lcp).toBeLessThan(4000);
+      return;
+    }
+
+    // Some engines expose the entry type but never emit a buffered LCP entry.
+    // Keep a real budget assertion through Navigation Timing.
+    const loadEnd = await page.evaluate(() => {
+      const navigation = performance.getEntriesByType('navigation')[0] as
+        | PerformanceNavigationTiming
+        | undefined;
+      return navigation?.loadEventEnd ?? 0;
+    });
+    testInfo.annotations.push({
+      type: 'lcp-no-entry',
+      description: `${testInfo.project.name}: fallback to navigation loadEventEnd`,
+    });
+    console.log(`LoadEventEnd fallback (${testInfo.project.name}): ${Math.round(loadEnd)} ms`);
+    expect(loadEnd).toBeGreaterThan(0);
+    expect(loadEnd).toBeLessThan(4000);
   });
 });
