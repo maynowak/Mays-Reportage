@@ -165,5 +165,84 @@
       "S10",
       "S13"
     ]
+  },
+  {
+    "id": "regulation-authorisation",
+    "questionDe": "Welche regulatorischen Voraussetzungen gelten für Phagenpräparate?",
+    "questionEn": "What regulatory requirements apply to phage medicinal products?",
+    "clusters": [
+      "regulation",
+      "phage-therapy"
+    ],
+    "chapterIds": [
+      "militaer",
+      "faktencheck"
+    ],
+    "referenceIds": [
+      "S5",
+      "S6",
+      "S11",
+      "S14",
+      "S27"
+    ]
+  },
+  {
+    "id": "access-and-centres",
+    "questionDe": "Wo finde ich Anlaufstellen für eine Phagentherapie?",
+    "questionEn": "Where can I find centres for phage therapy?",
+    "clusters": [
+      "patient-information",
+      "geography",
+      "institutions"
+    ],
+    "chapterIds": [
+      "zentren",
+      "faktencheck"
+    ],
+    "referenceIds": [
+      "S6",
+      "S7",
+      "S8",
+      "S14",
+      "S22"
+    ]
+  },
+  {
+    "id": "phage-resistance",
+    "questionDe": "Können Bakterien gegen Phagen resistent werden?",
+    "questionEn": "Can bacteria become resistant to phages?",
+    "clusters": [
+      "clinical-research",
+      "phage-therapy"
+    ],
+    "chapterIds": [
+      "forschung",
+      "faktencheck"
+    ],
+    "referenceIds": [
+      "S3",
+      "S4",
+      "S18",
+      "S19"
+    ]
+  },
+  {
+    "id": "evidence-quality",
+    "questionDe": "Wie belastbar sind die Studien zur Phagentherapie?",
+    "questionEn": "How robust is the evidence for phage therapy?",
+    "clusters": [
+      "clinical-research",
+      "patient-information"
+    ],
+    "chapterIds": [
+      "forschung",
+      "faktencheck"
+    ],
+    "referenceIds": [
+      "S3",
+      "S18",
+      "S19",
+      "S20"
+    ]
   }
 ]

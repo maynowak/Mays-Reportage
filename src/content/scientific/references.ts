@@ -26,7 +26,7 @@ export const scientificReferences: ScientificReference[] = [
       en: ['bacteriophages', 'pond water', 'antibiotic resistance', 'phage isolation', 'Christine Rohde', 'DSMZ'],
     },
     searchIntents: {
-      de: ['wie-funktionieren-phagen', 'wo-wird-geforscht', 'reportagen-ueber-phagen'],
+      de: ['how-phages-work', 'where-is-research', 'phage-reportages'],
       en: ['how-phages-work', 'where-is-research', 'phage-reportages'],
     },
     editorialSummary: {
@@ -56,7 +56,7 @@ export const scientificReferences: ScientificReference[] = [
       en: ['phage therapy requests', 'Brussels military hospital', '260 requests', '15 treatments', 'magistral preparation'],
     },
     searchIntents: {
-      de: ['wo-wird-geforscht', 'voraussetzungen-heilversuch', 'behandlung-multiresistenter-erreger'],
+      de: ['where-is-research', 'individual-healing-attempt', 'treating-mdr-bacteria'],
       en: ['where-is-research', 'individual-healing-attempt', 'treating-mdr-bacteria'],
     },
     editorialSummary: {
@@ -86,8 +86,8 @@ export const scientificReferences: ScientificReference[] = [
       en: ['100 consecutive cases', '35 hospitals', '12 countries', '77.2 percent', '61.3 percent', 'phage-antibiotic combination', 'phage therapy'],
     },
     searchIntents: {
-      de: ['studien-zur-phagentherapie', 'behandlung-multiresistenter-erreger', 'wo-wird-geforscht', 'risiken-und-grenzen'],
-      en: ['phage-therapy-studies', 'treating-mdr-bacteria', 'where-is-research', 'risks-and-limits'],
+      de: ['studies', 'treating-mdr-bacteria', 'where-is-research', 'risks'],
+      en: ['studies', 'treating-mdr-bacteria', 'where-is-research', 'risks'],
     },
     editorialSummary: {
       de: 'Multizentrische retrospektive Fallserie: klinische Verbesserung bei 77,2 % und Erreger-Eradikation bei 61,3 % der dokumentierten Infektionen. Unkontrolliert; häufig Kombination mit Antibiotika.',
@@ -116,8 +116,8 @@ export const scientificReferences: ScientificReference[] = [
       en: ['consensus guideline', 'personalized phage therapy', 'more than 60 recommendations', 'AWMF', 'DGI'],
     },
     searchIntents: {
-      de: ['voraussetzungen-heilversuch', 'studien-zur-phagentherapie', 'risiken-und-grenzen'],
-      en: ['individual-healing-attempt', 'phage-therapy-studies', 'risks-and-limits'],
+      de: ['individual-healing-attempt', 'studies', 'risks'],
+      en: ['individual-healing-attempt', 'studies', 'risks'],
     },
     editorialSummary: {
       de: 'Konsensleitlinie mit mehr als 60 Empfehlungen zu Indikation, Diagnostik, Herstellung, Anwendung und Dokumentation; kein zugelassenes Standardverfahren.',
@@ -144,7 +144,7 @@ export const scientificReferences: ScientificReference[] = [
       en: ['EMA', 'quality requirements', 'phage medicinal products', 'consultation', 'authorisation'],
     },
     searchIntents: {
-      de: ['regulierung-zulassung', 'voraussetzungen-heilversuch'],
+      de: ['regulation-authorisation', 'individual-healing-attempt'],
       en: ['regulation-authorisation', 'individual-healing-attempt'],
     },
     editorialSummary: {
@@ -172,8 +172,8 @@ export const scientificReferences: ScientificReference[] = [
       en: ['PhagoFlow', 'G-BA', 'innovation fund', 'Bundeswehr hospital Berlin', 'research project'],
     },
     searchIntents: {
-      de: ['wo-wird-geforscht', 'studien-zur-phagentherapie', 'voraussetzungen-heilversuch'],
-      en: ['where-is-research', 'phage-therapy-studies', 'individual-healing-attempt'],
+      de: ['where-is-research', 'studies', 'individual-healing-attempt'],
+      en: ['where-is-research', 'studies', 'individual-healing-attempt'],
     },
     editorialSummary: {
       de: 'G-BA-Projektförderung und Beschluss vom 20.06.2025; Forschungs- und Versorgungsprojekt, keine allgemeine Marktzulassung.',
@@ -200,7 +200,7 @@ export const scientificReferences: ScientificReference[] = [
       en: ['Hirszfeld Institute', 'Wrocław', 'Phage Therapy Unit', 'bioethics committee', 'Poland'],
     },
     searchIntents: {
-      de: ['wo-wird-geforscht', 'behandlung-multiresistenter-erreger', 'voraussetzungen-heilversuch'],
+      de: ['where-is-research', 'treating-mdr-bacteria', 'individual-healing-attempt'],
       en: ['where-is-research', 'treating-mdr-bacteria', 'individual-healing-attempt'],
     },
     editorialSummary: {
@@ -227,7 +227,7 @@ export const scientificReferences: ScientificReference[] = [
       en: ['Phage Center Regensburg', 'phage matching', 'individual healing attempt', 'compassionate use', 'patient information'],
     },
     searchIntents: {
-      de: ['wo-wird-geforscht', 'voraussetzungen-heilversuch', 'was-tun-wenn-antibiotika-nicht-wirken'],
+      de: ['where-is-research', 'individual-healing-attempt', 'what-if-antibiotics-fail'],
       en: ['where-is-research', 'individual-healing-attempt', 'what-if-antibiotics-fail'],
     },
     editorialSummary: {
@@ -255,8 +255,8 @@ export const scientificReferences: ScientificReference[] = [
       en: ['What is good about viruses', 'ARD alpha', 'cystic fibrosis', 'phage therapy', 'authorisation'],
     },
     searchIntents: {
-      de: ['wie-funktionieren-phagen', 'reportagen-ueber-phagen', 'risiken-und-grenzen'],
-      en: ['how-phages-work', 'phage-reportages', 'risks-and-limits'],
+      de: ['how-phages-work', 'phage-reportages', 'risks'],
+      en: ['how-phages-work', 'phage-reportages', 'risks'],
     },
     editorialSummary: {
       de: 'Dokumentation über Viren und Phagentherapie bei Mukoviszidose; ordnet Nutzen und Zulassungsprobleme ein.',
@@ -283,7 +283,7 @@ export const scientificReferences: ScientificReference[] = [
       en: ['ARTE Re', 'hope for healing', 'Georgia', 'Tbilisi', 'Eliava Institute'],
     },
     searchIntents: {
-      de: ['reportagen-ueber-phagen', 'wo-wird-geforscht', 'behandlung-multiresistenter-erreger'],
+      de: ['phage-reportages', 'where-is-research', 'treating-mdr-bacteria'],
       en: ['phage-reportages', 'where-is-research', 'treating-mdr-bacteria'],
     },
     editorialSummary: {
@@ -311,7 +311,7 @@ export const scientificReferences: ScientificReference[] = [
       en: ['legal status phage therapy', 'Bundestag', 'individual healing attempt', 'medicinal products law', 'authorisation'],
     },
     searchIntents: {
-      de: ['regulierung-zulassung', 'voraussetzungen-heilversuch'],
+      de: ['regulation-authorisation', 'individual-healing-attempt'],
       en: ['regulation-authorisation', 'individual-healing-attempt'],
     },
     editorialSummary: {
@@ -339,8 +339,8 @@ export const scientificReferences: ScientificReference[] = [
       en: ['DZIF', 'common standards', 'phages', 'difficult-to-treat infections', '2026 guideline'],
     },
     searchIntents: {
-      de: ['studien-zur-phagentherapie', 'voraussetzungen-heilversuch', 'wo-wird-geforscht'],
-      en: ['phage-therapy-studies', 'individual-healing-attempt', 'where-is-research'],
+      de: ['studies', 'individual-healing-attempt', 'where-is-research'],
+      en: ['studies', 'individual-healing-attempt', 'where-is-research'],
     },
     editorialSummary: {
       de: 'DZIF-Kommunikation zu gemeinsamen Standards und zur Leitlinie 2026 für Phagen bei schwer behandelbaren Infektionen.',
@@ -367,7 +367,7 @@ export const scientificReferences: ScientificReference[] = [
       en: ['viruses against bacteria', 'Deutschlandfunk', 'bacteriophages', 'resistance'],
     },
     searchIntents: {
-      de: ['wie-funktionieren-phagen', 'reportagen-ueber-phagen'],
+      de: ['how-phages-work', 'phage-reportages'],
       en: ['how-phages-work', 'phage-reportages'],
     },
     editorialSummary: {
@@ -387,7 +387,7 @@ export const scientificReferences: ScientificReference[] = [
     authors: ['Willy', 'C.', 'Bröcker', 'V.'],
     institution: 'Bundesgesundheitsblatt',
     publicationDate: '2025-05',
-    url: 'https://link.springer.com/article/10.1007/s00103-025-04063-z',
+    url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12129867/',
     doi: '10.1007/s00103-025-04063-z',
     type: 'study',
     topics: ['phage-therapy', 'regulation', 'institutions', 'geography'],
@@ -397,18 +397,18 @@ export const scientificReferences: ScientificReference[] = [
       en: ['phage therapy in Germany', '2025 update', 'Bundesgesundheitsblatt', 'PhagoFlow', 'regulation'],
     },
     searchIntents: {
-      de: ['wo-wird-geforscht', 'regulierung-zulassung', 'studien-zur-phagentherapie'],
-      en: ['where-is-research', 'regulation-authorisation', 'phage-therapy-studies'],
+      de: ['where-is-research', 'regulation-authorisation', 'studies'],
+      en: ['where-is-research', 'regulation-authorisation', 'studies'],
     },
     editorialSummary: {
-      de: 'Übersichtsarbeit zum Stand der Phagentherapie in Deutschland (2025); Volltext war wegen Bot-Schutz nicht maschinell prüfbar, Metadaten über DOI bestätigt.',
-      en: 'Review of the status of phage therapy in Germany (2025); full text was not machine-readable due to bot protection, metadata confirmed via DOI.',
+      de: 'Übersichtsarbeit zum Stand der Phagentherapie in Deutschland (2025); Volltext über die PMC-Fassung zugänglich und geprüft. Die Arbeit beschreibt unter anderem 245 Testungen und 15 Behandlungen an der BG-Klinik Halle.',
+      en: 'Review of the status of phage therapy in Germany (2025); full text accessible and checked via the PMC version. It reports, among other things, 245 assessments and 15 treatments at BG Hospital Halle.',
     },
-    evidenceLevel: 'Übersichtsarbeit, Metadaten geprüft; Volltext nicht maschinell gelesen',
+    evidenceLevel: 'Übersichtsarbeit, peer-reviewed; PMC-Volltext geprüft',
     relatedChapterIds: ['militaer', 'zentren', 'faktencheck'],
     relatedReferenceIds: ['S6', 'S4', 'S2'],
-    verifiedAt: '2026-11-14',
-    verificationStatus: 'partially-verified',
+    verifiedAt: '2026-12-01',
+    verificationStatus: 'verified',
     medicalReviewStatus: 'requires-medical-review',
   },
   {
@@ -425,8 +425,8 @@ export const scientificReferences: ScientificReference[] = [
       en: ['antimicrobial resistance', 'AMR', 'WHO', '1 in 6 infections', '4.7 million deaths', 'antibiotics'],
     },
     searchIntents: {
-      de: ['was-tun-wenn-antibiotika-nicht-wirken', 'behandlung-multiresistenter-erreger', 'studien-zur-phagentherapie'],
-      en: ['what-if-antibiotics-fail', 'treating-mdr-bacteria', 'phage-therapy-studies'],
+      de: ['what-if-antibiotics-fail', 'treating-mdr-bacteria', 'studies'],
+      en: ['what-if-antibiotics-fail', 'treating-mdr-bacteria', 'studies'],
     },
     editorialSummary: {
       de: 'WHO-Faktenblatt: AMR als globale Gesundheitsbedrohung, resistenzbedingte Todesfälle und der Handlungsbedarf bei Diagnostik, Zugang und Prävention.',
@@ -453,8 +453,8 @@ export const scientificReferences: ScientificReference[] = [
       en: ['ECDC', 'antimicrobial resistance', 'EARS-Net', 'EU/EEA', 'surveillance'],
     },
     searchIntents: {
-      de: ['behandlung-multiresistenter-erreger', 'studien-zur-phagentherapie', 'was-tun-wenn-antibiotika-nicht-wirken'],
-      en: ['treating-mdr-bacteria', 'phage-therapy-studies', 'what-if-antibiotics-fail'],
+      de: ['treating-mdr-bacteria', 'studies', 'what-if-antibiotics-fail'],
+      en: ['treating-mdr-bacteria', 'studies', 'what-if-antibiotics-fail'],
     },
     editorialSummary: {
       de: 'ECDC-Themenseite zu Antibiotikaresistenz, Surveillance und europäischen Daten; Einordnung der Resistenzlage in der EU/EEA.',
@@ -481,7 +481,7 @@ export const scientificReferences: ScientificReference[] = [
       en: ['CDC', 'AR Threats Report', '9.7 million infections', '50,800 deaths', 'antimicrobial resistance'],
     },
     searchIntents: {
-      de: ['behandlung-multiresistenter-erreger', 'was-tun-wenn-antibiotika-nicht-wirken'],
+      de: ['treating-mdr-bacteria', 'what-if-antibiotics-fail'],
       en: ['treating-mdr-bacteria', 'what-if-antibiotics-fail'],
     },
     editorialSummary: {
@@ -511,8 +511,8 @@ export const scientificReferences: ScientificReference[] = [
       en: ['systematic review', 'phage therapy', 'safety', 'efficacy', 'difficult-to-treat infections'],
     },
     searchIntents: {
-      de: ['studien-zur-phagentherapie', 'risiken-und-grenzen', 'voraussetzungen-heilversuch'],
-      en: ['phage-therapy-studies', 'risks-and-limits', 'individual-healing-attempt'],
+      de: ['studies', 'risks', 'individual-healing-attempt'],
+      en: ['studies', 'risks', 'individual-healing-attempt'],
     },
     editorialSummary: {
       de: 'Systematische Übersicht zur Sicherheit und Wirksamkeit von Phagentherapie bei schwer behandelbaren Infektionen; Evidenz überwiegend aus Fallserien.',
@@ -541,8 +541,8 @@ export const scientificReferences: ScientificReference[] = [
       en: ['PhagoBurn', 'randomised controlled trial', 'burn wounds', 'Pseudomonas aeruginosa', 'phage cocktail'],
     },
     searchIntents: {
-      de: ['studien-zur-phagentherapie', 'risiken-und-grenzen', 'behandlung-multiresistenter-erreger'],
-      en: ['phage-therapy-studies', 'risks-and-limits', 'treating-mdr-bacteria'],
+      de: ['studies', 'risks', 'treating-mdr-bacteria'],
+      en: ['studies', 'risks', 'treating-mdr-bacteria'],
     },
     editorialSummary: {
       de: 'Erste randomisierte kontrollierte Phase-1/2-Studie zur Phagentherapie bei mit Pseudomonas aeruginosa infizierten Verbrennungswunden; zeigt Grenzen standardisierter Phagen-Cocktails.',
@@ -571,8 +571,8 @@ export const scientificReferences: ScientificReference[] = [
       en: ['inhaled phage therapy', 'cystic fibrosis', 'multidrug-resistant Pseudomonas aeruginosa', 'compassionate use', 'evolution'],
     },
     searchIntents: {
-      de: ['studien-zur-phagentherapie', 'behandlung-multiresistenter-erreger', 'risiken-und-grenzen'],
-      en: ['phage-therapy-studies', 'treating-mdr-bacteria', 'risks-and-limits'],
+      de: ['studies', 'treating-mdr-bacteria', 'risks'],
+      en: ['studies', 'treating-mdr-bacteria', 'risks'],
     },
     editorialSummary: {
       de: 'Kompassionsfallserie mit neun Erwachsenen mit Mukoviszidose: inhalierte, personalisierte Phagentherapie war mit geringerer Pseudomonas-Last und besserer Lungenfunktion assoziiert; unkontrolliert, kleine Stichprobe.',
@@ -599,8 +599,8 @@ export const scientificReferences: ScientificReference[] = [
       en: ['WHO Bacterial Priority Pathogens List', 'priority pathogens', 'antimicrobial resistance', 'research priorities', '24 pathogens'],
     },
     searchIntents: {
-      de: ['studien-zur-phagentherapie', 'behandlung-multiresistenter-erreger', 'was-tun-wenn-antibiotika-nicht-wirken'],
-      en: ['phage-therapy-studies', 'treating-mdr-bacteria', 'what-if-antibiotics-fail'],
+      de: ['studies', 'treating-mdr-bacteria', 'what-if-antibiotics-fail'],
+      en: ['studies', 'treating-mdr-bacteria', 'what-if-antibiotics-fail'],
     },
     editorialSummary: {
       de: 'WHO-Prioritätenliste 2024 für antibiotikaresistente bakterielle Erreger; ordnet Forschungs- und Public-Health-Bedarf ein.',
@@ -613,6 +613,171 @@ export const scientificReferences: ScientificReference[] = [
     verificationStatus: 'verified',
     medicalReviewStatus: 'requires-medical-review',
   },
+  {
+    id: 'S22',
+    originalTitle: 'Antibiotikaresistenz – Themenseite des Robert Koch-Instituts',
+    institution: 'Robert Koch-Institut (RKI)',
+    url: 'https://www.rki.de/DE/Themen/Infektionskrankheiten/Antibiotikaresistenz/antibiotikaresistenz-node.html',
+    type: 'institutional-publication',
+    topics: ['amr', 'mdr', 'hospital-infections', 'global-health', 'one-health'],
+    entities: ['rki', 'germany'],
+    keywords: {
+      de: ['Antibiotikaresistenz', 'RKI', 'Surveillance', 'nosokomiale Infektionen', 'One Health', 'Antibiotic Stewardship'],
+      en: ['antibiotic resistance', 'RKI', 'surveillance', 'nosocomial infections', 'One Health', 'antibiotic stewardship'],
+    },
+    searchIntents: {
+      de: ['what-if-antibiotics-fail', 'treating-mdr-bacteria', 'studies'],
+      en: ['what-if-antibiotics-fail', 'treating-mdr-bacteria', 'studies'],
+    },
+    editorialSummary: {
+      de: 'Nationale Informations- und Surveillanceseite des RKI zu Antibiotikaresistenz, nosokomialen Infektionen, Prävention und One Health. Keine individuelle Therapieempfehlung.',
+      en: 'National RKI information and surveillance page on antibiotic resistance, nosocomial infections, prevention and One Health. Not an individual treatment recommendation.',
+    },
+    evidenceLevel: 'Nationale Public-Health-Informationsseite',
+    relatedChapterIds: ['bedrohung', 'forschung', 'faktencheck'],
+    relatedReferenceIds: ['S15', 'S16', 'S17', 'S21'],
+    verifiedAt: '2026-12-01',
+    verificationStatus: 'verified',
+    medicalReviewStatus: 'requires-medical-review',
+  },
+  {
+    id: 'S23',
+    originalTitle: 'Antimicrobial resistance – WHO European Region',
+    institution: 'World Health Organization Europe (WHO Europe)',
+    url: 'https://www.who.int/europe/health-topics/antimicrobial-resistance',
+    type: 'institutional-publication',
+    topics: ['amr', 'mdr', 'global-health', 'one-health'],
+    entities: ['who-europe', 'europe'],
+    keywords: {
+      de: ['WHO Europe', 'Antibiotikaresistenz', 'europäische Region', 'AMR', 'öffentliche Gesundheit'],
+      en: ['WHO Europe', 'antimicrobial resistance', 'European Region', 'AMR', 'public health'],
+    },
+    searchIntents: {
+      de: ['what-if-antibiotics-fail', 'treating-mdr-bacteria'],
+      en: ['what-if-antibiotics-fail', 'treating-mdr-bacteria'],
+    },
+    editorialSummary: {
+      de: 'Regionaler WHO-Überblick zur Antibiotikaresistenz in der europäischen Region mit Einordnung von Surveillance, Prävention und länderübergreifender Zusammenarbeit.',
+      en: 'Regional WHO overview of antimicrobial resistance in the European Region, covering surveillance, prevention and cross-country cooperation.',
+    },
+    evidenceLevel: 'Regionale Public-Health-Informationsseite',
+    relatedChapterIds: ['bedrohung', 'forschung'],
+    relatedReferenceIds: ['S15', 'S16', 'S21'],
+    verifiedAt: '2026-12-01',
+    verificationStatus: 'verified',
+    medicalReviewStatus: 'requires-medical-review',
+  },
+  {
+    id: 'S24',
+    originalTitle: 'Bacteriophage Therapy of Difficult-to-treat Infections: a Retrospective, Observational Analysis of the First One Hundred Consecutive Cases Facilitated by a Belgian Consortium (BT100)',
+    institution: 'ClinicalTrials.gov / Belgian phage consortium',
+    publicationDate: '2022-08-12',
+    url: 'https://clinicaltrials.gov/study/NCT05498363',
+    type: 'institutional-publication',
+    topics: ['phage-therapy', 'clinical-trials', 'mdr', 'geography'],
+    entities: ['bt100', 'belgian-phage-consortium', 'belgium'],
+    keywords: {
+      de: ['BT100', 'Studienregister', '100 konsekutive Fälle', 'Belgien', 'retrospektive Beobachtungsstudie', 'Phagentherapie'],
+      en: ['BT100', 'clinical trial registry', '100 consecutive cases', 'Belgium', 'retrospective observational study', 'phage therapy'],
+    },
+    searchIntents: {
+      de: ['studies', 'treating-mdr-bacteria', 'where-is-research'],
+      en: ['studies', 'treating-mdr-bacteria', 'where-is-research'],
+    },
+    editorialSummary: {
+      de: 'Registereintrag zur retrospektiven Beobachtungsanalyse der ersten 100 Fälle des belgischen Konsortiums. Kein intervenierender randomisierter Studientyp; Ergebnisse werden über S3 berichtet.',
+      en: 'Registry entry for the retrospective observational analysis of the Belgian consortium’s first 100 cases. Not an interventional randomised trial; results are reported via S3.',
+    },
+    evidenceLevel: 'Studienregister-Eintrag; Ergebnisbericht über S3',
+    relatedChapterIds: ['forschung', 'zentren'],
+    relatedReferenceIds: ['S3', 'S18', 'S19'],
+    verifiedAt: '2026-12-01',
+    verificationStatus: 'verified',
+    medicalReviewStatus: 'not-required',
+  },
+  {
+    id: 'S25',
+    originalTitle: 'Bakteriophagen – Suche nach den vergessenen Viren',
+    institution: 'Deutschlandfunk',
+    url: 'https://www.deutschlandfunk.de/bakteriophagen-suche-nach-den-vergessenen-viren-100.html',
+    type: 'reportage',
+    topics: ['bacteriophages', 'phage-therapy', 'amr', 'patient-information'],
+    entities: ['bacteriophages', 'germany'],
+    keywords: {
+      de: ['Bakteriophagen', 'vergessene Viren', 'Deutschlandfunk', 'Antibiotikaresistenz', 'Phagenforschung'],
+      en: ['bacteriophages', 'forgotten viruses', 'Deutschlandfunk', 'antibiotic resistance', 'phage research'],
+    },
+    searchIntents: {
+      de: ['how-phages-work', 'phage-reportages', 'where-is-research'],
+      en: ['how-phages-work', 'phage-reportages', 'where-is-research'],
+    },
+    editorialSummary: {
+      de: 'Radio-Feature über die Wiederentdeckung der Bakteriophagen, ihre Spezifität und die Suche nach Alternativen zu versagenden Antibiotika. Ordnet Chancen und offene Fragen ein.',
+      en: 'Radio feature on the rediscovery of bacteriophages, their specificity and the search for alternatives to failing antibiotics. Contextualises opportunities and open questions.',
+    },
+    evidenceLevel: 'Wissenschaftsjournalismus (Radio)',
+    relatedChapterIds: ['bedrohung', 'biologie', 'teichwasser'],
+    relatedReferenceIds: ['S1', 'S9', 'S13', 'S26'],
+    verifiedAt: '2026-12-01',
+    verificationStatus: 'verified',
+    medicalReviewStatus: 'not-required',
+  },
+  {
+    id: 'S26',
+    originalTitle: 'Rettende Viren aus dem Slum – Kampf gegen resistente Keime',
+    institution: '3sat / Wissenschaftsdoku',
+    publicationDate: '2025-03-20',
+    url: 'https://www.3sat.de/wissen/wissenschaftsdoku/250320-sendung-rettende-viren-aus-dem-slum-kampf-gegen-resistente-keime-wido-100.html',
+    type: 'documentary',
+    topics: ['phage-therapy', 'mdr', 'patient-information', 'global-health'],
+    entities: ['bacteriophages', 'difficult-to-treat-infections'],
+    keywords: {
+      de: ['Rettende Viren aus dem Slum', '3sat', 'Wissenschaftsdoku', 'resistente Keime', 'Bakteriophagen', 'Phagentherapie'],
+      en: ['saving viruses from the slum', '3sat', 'science documentary', 'resistant germs', 'bacteriophages', 'phage therapy'],
+    },
+    searchIntents: {
+      de: ['phage-reportages', 'treating-mdr-bacteria', 'where-is-research'],
+      en: ['phage-reportages', 'treating-mdr-bacteria', 'where-is-research'],
+    },
+    editorialSummary: {
+      de: 'Wissenschaftsdokumentation über Bakteriophagen als mögliche Alternative bei resistenten Keimen; ordnet Forschung, individuelle Anwendung und Grenzen ein.',
+      en: 'Science documentary on bacteriophages as a possible alternative for resistant germs; contextualises research, individual use and limitations.',
+    },
+    evidenceLevel: 'Wissenschaftsjournalismus (TV)',
+    relatedChapterIds: ['forschung', 'zentren', 'faktencheck'],
+    relatedReferenceIds: ['S3', 'S9', 'S10', 'S25'],
+    verifiedAt: '2026-12-01',
+    verificationStatus: 'verified',
+    medicalReviewStatus: 'not-required',
+  },
+  {
+    id: 'S27',
+    originalTitle: 'Bakteriophagen statt Antibiotika – „Hier fehlt der politische Druck“',
+    institution: 'Deutschlandfunk',
+    url: 'https://www.deutschlandfunk.de/bakteriophagen-statt-antibiotika-hier-fehlt-der-politische-100.html',
+    type: 'reportage',
+    topics: ['phage-therapy', 'regulation', 'amr', 'patient-information'],
+    entities: ['germany', 'ema'],
+    keywords: {
+      de: ['Bakteriophagen statt Antibiotika', 'politischer Druck', 'Regulierung', 'Deutschlandfunk', 'Phagentherapie'],
+      en: ['phages instead of antibiotics', 'political pressure', 'regulation', 'Deutschlandfunk', 'phage therapy'],
+    },
+    searchIntents: {
+      de: ['regulation-authorisation', 'individual-healing-attempt', 'phage-reportages'],
+      en: ['regulation-authorisation', 'individual-healing-attempt', 'phage-reportages'],
+    },
+    editorialSummary: {
+      de: 'Radio-Interview über das Potenzial von Phagen und die politischen sowie regulatorischen Hürden in Deutschland. Keine Zulassungs- oder Wirksamkeitsgarantie.',
+      en: 'Radio interview on the potential of phages and the political and regulatory hurdles in Germany. No authorisation or efficacy guarantee.',
+    },
+    evidenceLevel: 'Wissenschaftsjournalismus/Interview (Radio)',
+    relatedChapterIds: ['militaer', 'faktencheck'],
+    relatedReferenceIds: ['S5', 'S11', 'S14'],
+    verifiedAt: '2026-12-01',
+    verificationStatus: 'verified',
+    medicalReviewStatus: 'not-required',
+  },
+
 ];
 
 export function getScientificReference(id: string): ScientificReference | undefined {

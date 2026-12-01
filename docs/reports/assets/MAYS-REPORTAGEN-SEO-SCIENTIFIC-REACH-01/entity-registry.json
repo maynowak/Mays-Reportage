@@ -403,5 +403,212 @@
       "S12",
       "S14"
     ]
+  },
+  {
+    "id": "rki",
+    "nameDe": "Robert Koch-Institut",
+    "nameEn": "Robert Koch Institute",
+    "type": "institution",
+    "aliases": [
+      "RKI"
+    ],
+    "relatedReferenceIds": [
+      "S22"
+    ]
+  },
+  {
+    "id": "who-europe",
+    "nameDe": "WHO Europa",
+    "nameEn": "WHO Europe",
+    "type": "institution",
+    "aliases": [
+      "WHO Regional Office for Europe"
+    ],
+    "relatedReferenceIds": [
+      "S23"
+    ]
+  },
+  {
+    "id": "europe",
+    "nameDe": "Europa",
+    "nameEn": "Europe",
+    "type": "place",
+    "aliases": [
+      "EU/EEA",
+      "europäische Region"
+    ],
+    "relatedReferenceIds": [
+      "S16",
+      "S23"
+    ]
+  },
+  {
+    "id": "bt100",
+    "nameDe": "BT100",
+    "nameEn": "BT100",
+    "type": "concept",
+    "aliases": [
+      "Belgian consortium first 100 cases"
+    ],
+    "relatedReferenceIds": [
+      "S3",
+      "S24"
+    ]
+  },
+  {
+    "id": "belgian-phage-consortium",
+    "nameDe": "Belgisches Phagen-Konsortium",
+    "nameEn": "Belgian phage consortium",
+    "type": "institution",
+    "aliases": [
+      "Belgian consortium"
+    ],
+    "relatedReferenceIds": [
+      "S3",
+      "S24"
+    ]
+  },
+  {
+    "id": "tbilisi",
+    "nameDe": "Tiflis",
+    "nameEn": "Tbilisi",
+    "type": "place",
+    "aliases": [],
+    "relatedReferenceIds": [
+      "S10"
+    ]
+  },
+  {
+    "id": "wroclaw",
+    "nameDe": "Wrocław",
+    "nameEn": "Wrocław",
+    "type": "place",
+    "aliases": [
+      "Breslau"
+    ],
+    "relatedReferenceIds": [
+      "S7"
+    ]
+  },
+  {
+    "id": "regensburg",
+    "nameDe": "Regensburg",
+    "nameEn": "Regensburg",
+    "type": "place",
+    "aliases": [],
+    "relatedReferenceIds": [
+      "S8"
+    ]
+  },
+  {
+    "id": "berlin",
+    "nameDe": "Berlin",
+    "nameEn": "Berlin",
+    "type": "place",
+    "aliases": [],
+    "relatedReferenceIds": [
+      "S6"
+    ]
+  },
+  {
+    "id": "braunschweig",
+    "nameDe": "Braunschweig",
+    "nameEn": "Braunschweig",
+    "type": "place",
+    "aliases": [],
+    "relatedReferenceIds": [
+      "S1"
+    ]
+  },
+  {
+    "id": "phage-bank",
+    "nameDe": "Phagenbank",
+    "nameEn": "phage bank",
+    "type": "concept",
+    "aliases": [
+      "phage library",
+      "Phagenbibliothek"
+    ],
+    "relatedReferenceIds": [
+      "S4",
+      "S8"
+    ]
+  },
+  {
+    "id": "phage-resistance",
+    "nameDe": "Phagenresistenz",
+    "nameEn": "phage resistance",
+    "type": "concept",
+    "aliases": [
+      "bacterial resistance to phages",
+      "Resistenz gegen Phagen"
+    ],
+    "relatedReferenceIds": [
+      "S3",
+      "S4",
+      "S18"
+    ]
+  },
+  {
+    "id": "immune-neutralisation",
+    "nameDe": "Immunneutralisierung",
+    "nameEn": "immune neutralisation",
+    "type": "concept",
+    "aliases": [
+      "neutralising antibodies",
+      "Antikörper gegen Phagen"
+    ],
+    "relatedReferenceIds": [
+      "S4",
+      "S18"
+    ]
+  },
+  {
+    "id": "antibiotic-stewardship",
+    "nameDe": "Antibiotic Stewardship",
+    "nameEn": "antibiotic stewardship",
+    "type": "concept",
+    "aliases": [
+      "rationaler Antibiotikaeinsatz"
+    ],
+    "relatedReferenceIds": [
+      "S22"
+    ]
+  },
+  {
+    "id": "one-health",
+    "nameDe": "One Health",
+    "nameEn": "One Health",
+    "type": "concept",
+    "aliases": [],
+    "relatedReferenceIds": [
+      "S22",
+      "S23"
+    ]
+  },
+  {
+    "id": "gmp",
+    "nameDe": "GMP-Qualität",
+    "nameEn": "GMP quality",
+    "type": "concept",
+    "aliases": [
+      "Good Manufacturing Practice"
+    ],
+    "relatedReferenceIds": [
+      "S5"
+    ]
+  },
+  {
+    "id": "ethics-committee",
+    "nameDe": "Ethikkommission",
+    "nameEn": "ethics committee",
+    "type": "concept",
+    "aliases": [
+      "Bioethik-Kommission"
+    ],
+    "relatedReferenceIds": [
+      "S7",
+      "S11"
+    ]
   }
 ]

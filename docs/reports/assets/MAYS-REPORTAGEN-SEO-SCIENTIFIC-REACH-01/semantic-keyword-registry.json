@@ -422,6 +422,273 @@
         "S8",
         "S12"
       ]
+    },
+    {
+      "id": "priority-pathogens",
+      "cluster": "antibiotic-resistance",
+      "de": [
+        "WHO-Prioritätenliste",
+        "prioritäre Krankheitserreger",
+        "kritische Resistenz",
+        "carbapenemresistente Bakterien"
+      ],
+      "en": [
+        "WHO priority pathogens",
+        "priority pathogens",
+        "critical resistance",
+        "carbapenem-resistant bacteria"
+      ],
+      "intents": [
+        "studies",
+        "treating-mdr-bacteria"
+      ],
+      "entities": [
+        "who",
+        "acinetobacter-baumannii",
+        "klebsiella-pneumoniae"
+      ],
+      "references": [
+        "S21",
+        "S15",
+        "S3"
+      ]
+    },
+    {
+      "id": "one-health",
+      "cluster": "antibiotic-resistance",
+      "de": [
+        "One Health",
+        "Antibiotic Stewardship",
+        "Resistenz in Umwelt und Tierhaltung",
+        "rationaler Antibiotikaeinsatz"
+      ],
+      "en": [
+        "One Health",
+        "antibiotic stewardship",
+        "resistance in environment and livestock",
+        "rational antibiotic use"
+      ],
+      "intents": [
+        "what-if-antibiotics-fail"
+      ],
+      "entities": [
+        "one-health",
+        "antibiotic-stewardship"
+      ],
+      "references": [
+        "S22",
+        "S23",
+        "S15"
+      ]
+    },
+    {
+      "id": "phage-bank",
+      "cluster": "diagnostics",
+      "de": [
+        "Phagenbank",
+        "Phagenbibliothek",
+        "Phagen-Matching",
+        "passenden Phagen finden"
+      ],
+      "en": [
+        "phage bank",
+        "phage library",
+        "phage matching",
+        "finding a matching phage"
+      ],
+      "intents": [
+        "individual-healing-attempt",
+        "access-and-centres"
+      ],
+      "entities": [
+        "phage-bank"
+      ],
+      "references": [
+        "S4",
+        "S8",
+        "S3"
+      ]
+    },
+    {
+      "id": "phage-resistance",
+      "cluster": "clinical-research",
+      "de": [
+        "Phagenresistenz",
+        "Resistenz gegen Phagen",
+        "Immunneutralisierung",
+        "Phagen-Cocktail"
+      ],
+      "en": [
+        "phage resistance",
+        "bacterial resistance to phages",
+        "immune neutralisation",
+        "phage cocktail"
+      ],
+      "intents": [
+        "phage-resistance",
+        "risks"
+      ],
+      "entities": [
+        "phage-resistance",
+        "immune-neutralisation"
+      ],
+      "references": [
+        "S3",
+        "S4",
+        "S18",
+        "S19"
+      ]
+    },
+    {
+      "id": "study-evidence",
+      "cluster": "clinical-research",
+      "de": [
+        "Fallserie",
+        "retrospektive Studie",
+        "unkontrollierte Studie",
+        "kleine Stichprobe",
+        "randomisierte kontrollierte Studie"
+      ],
+      "en": [
+        "case series",
+        "retrospective study",
+        "uncontrolled study",
+        "small sample",
+        "randomised controlled trial"
+      ],
+      "intents": [
+        "evidence-quality",
+        "studies"
+      ],
+      "entities": [],
+      "references": [
+        "S3",
+        "S18",
+        "S19",
+        "S20"
+      ]
+    },
+    {
+      "id": "access",
+      "cluster": "patient-information",
+      "de": [
+        "Anlaufstellen",
+        "Behandlung im Ausland",
+        "Kostenübernahme",
+        "ärztliche Anfrage",
+        "Compassionate Use"
+      ],
+      "en": [
+        "treatment centres",
+        "treatment abroad",
+        "cost coverage",
+        "physician referral",
+        "compassionate use"
+      ],
+      "intents": [
+        "access-and-centres",
+        "individual-healing-attempt"
+      ],
+      "entities": [
+        "phage-center-regensburg",
+        "hirszfeld-institute"
+      ],
+      "references": [
+        "S6",
+        "S7",
+        "S8",
+        "S14"
+      ]
+    },
+    {
+      "id": "quality-gmp",
+      "cluster": "regulation",
+      "de": [
+        "GMP",
+        "Qualitätskontrolle",
+        "Ethikkommission",
+        "Reinheit",
+        "Sterilität",
+        "Charge"
+      ],
+      "en": [
+        "GMP",
+        "quality control",
+        "ethics committee",
+        "purity",
+        "sterility",
+        "batch"
+      ],
+      "intents": [
+        "regulation-authorisation",
+        "individual-healing-attempt"
+      ],
+      "entities": [
+        "gmp",
+        "ethics-committee",
+        "ema"
+      ],
+      "references": [
+        "S4",
+        "S5",
+        "S7",
+        "S11"
+      ]
+    },
+    {
+      "id": "safety",
+      "cluster": "patient-information",
+      "de": [
+        "unerwünschte Ereignisse",
+        "Risiken der Phagentherapie",
+        "Gegenanzeigen",
+        "Aufklärung",
+        "Einwilligung"
+      ],
+      "en": [
+        "adverse events",
+        "risks of phage therapy",
+        "contraindications",
+        "informed consent",
+        "consent"
+      ],
+      "intents": [
+        "risks",
+        "individual-healing-attempt"
+      ],
+      "entities": [],
+      "references": [
+        "S3",
+        "S4",
+        "S18",
+        "S20"
+      ]
+    },
+    {
+      "id": "reportage-titles",
+      "cluster": "reference-reportages",
+      "de": [
+        "Suche nach den vergessenen Viren",
+        "Rettende Viren aus dem Slum",
+        "Bakteriophagen statt Antibiotika",
+        "Hoffnung auf Heilung"
+      ],
+      "en": [
+        "search for the forgotten viruses",
+        "saving viruses from the slum",
+        "phages instead of antibiotics",
+        "hope for healing"
+      ],
+      "intents": [
+        "phage-reportages"
+      ],
+      "entities": [],
+      "references": [
+        "S25",
+        "S26",
+        "S27",
+        "S10"
+      ]
     }
   ]
 }

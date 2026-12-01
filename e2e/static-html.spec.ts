@@ -107,6 +107,30 @@ test.describe('static HTML metadata (no JavaScript)', () => {
     expect(html).not.toContain('property="og:url" content="https://mays-reportage.vercel.app/"');
   });
 
+  test('reportage body is fully prerendered in the initial HTML', async ({ request }) => {
+    const html = await (await request.get('/reportagen/bakteriophagen')).text();
+
+    expect(html).toContain('<div id="root"><header>');
+    expect(html).toContain('<h1>Bakteriophagen gegen antibiotikaresistente Bakterien</h1>');
+    expect(html).toContain('<h2>Wenn Antibiotika nicht mehr greifen</h2>');
+    expect(html).toContain('<h2>Wie ein Phage ein Bakterium angreift</h2>');
+    expect(html).toContain('<strong>S21</strong>');
+    expect(html).toContain('<h2>Wissenschaftliches Glossar</h2>');
+    expect(html).toContain('<h2>Medizinischer Hinweis</h2>');
+    expect(html).not.toContain('<noscript>');
+  });
+
+  test('React replaces, rather than duplicates, the prerendered body', async ({ page }) => {
+    await page.goto('/reportagen/bakteriophagen');
+    await expect(page.locator('#root h1')).toHaveCount(1);
+    await expect(page.locator('h1')).toHaveCount(1);
+    await expect(page.getByRole('heading', { level: 1 })).toContainText(
+      'Bakteriophagen gegen antibiotikaresistente Bakterien',
+    );
+    await expect(page.locator('.source-list__item')).toHaveCount(14);
+    await expect(page.locator('.further-reading__item')).toHaveCount(13);
+  });
+
   test('the generated OG image is reachable', async ({ request }) => {
     const response = await request.get(`${SITE}/media/phagen/og-phagen.jpg`);
     expect(response.status()).toBe(200);

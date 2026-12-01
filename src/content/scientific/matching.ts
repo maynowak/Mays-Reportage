@@ -205,6 +205,18 @@ export function validateScientificRegistry(
     if (!reference.keywords.de.length || !reference.keywords.en.length) {
       errors.push(`${reference.id}: missing DE or EN keywords`);
     }
+    for (const locale of ['de', 'en'] as const) {
+      for (const intentId of reference.searchIntents[locale]) {
+        if (!intentIds.has(intentId)) {
+          errors.push(`${reference.id}: unknown search intent ${intentId} (${locale})`);
+        }
+      }
+    }
+    const deIntents = [...new Set(reference.searchIntents.de)].sort().join('|');
+    const enIntents = [...new Set(reference.searchIntents.en)].sort().join('|');
+    if (deIntents !== enIntents) {
+      errors.push(`${reference.id}: DE/EN search intents differ`);
+    }
     if (!reference.editorialSummary.de || !reference.editorialSummary.en) {
       errors.push(`${reference.id}: missing DE or EN editorial summary`);
     }

@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import vercel from '../../vercel.json';
+import notFound from '../../public/404.html?raw';
 import sitemap from '../../public/sitemap.xml?raw';
 import { buildStaticPages } from './static-meta';
 
@@ -66,18 +67,18 @@ describe('static page metadata (DE/EN)', () => {
     });
   });
 
-  it('embeds scientific citations, visible no-JS content and real lastmod dates', () => {
+  it('embeds scientific citations, full static body content and real lastmod dates', () => {
     const de = pages.find((page) => page.path === '/reportagen/bakteriophagen');
     const en = pages.find((page) => page.path === '/en/reportages/bacteriophages');
 
     expect(de?.lastModified).toBe('2026-12-01');
-    expect(de?.noscriptHtml).toContain('Bakteriophagen gegen antibiotikaresistente Bakterien');
-    expect(de?.noscriptHtml).toContain('Weiterführende wissenschaftliche Quellen');
-    expect(de?.noscriptHtml).toContain('S15');
-    expect(de?.noscriptHtml).toContain('Medizinischer Hinweis');
-    expect(en?.noscriptHtml).toContain('Further scientific reading');
+    expect(de?.bodyHtml).toContain('<h1>Bakteriophagen gegen antibiotikaresistente Bakterien</h1>');
+    expect(de?.bodyHtml).toContain('Weiterführende wissenschaftliche Quellen');
+    expect(de?.bodyHtml).toContain('S15');
+    expect(de?.bodyHtml).toContain('Medizinischer Hinweis');
+    expect(en?.bodyHtml).toContain('Further scientific reading');
     expect(Array.isArray(de?.jsonLd?.citation)).toBe(true);
-    expect((de?.jsonLd?.citation as unknown[]).length).toBe(21);
+    expect((de?.jsonLd?.citation as unknown[]).length).toBe(27);
     expect(de?.jsonLd?.dateModified).toBe('2026-12-01');
     expect(de?.jsonLd?.keywords).toContain('Bakteriophagen');
     expect(sitemap).toContain('<lastmod>2026-12-01</lastmod>');
@@ -125,16 +126,13 @@ describe('static page metadata (DE/EN)', () => {
       source: '/en',
       destination: '/en.html',
     });
-    expect(vercel.rewrites).toContainEqual({
-      source: '/en/(.*)',
-      destination: '/en.html',
-    });
+    expect(vercel.rewrites.every((rewrite) => !rewrite.source.includes('(.*)'))).toBe(true);
   });
 
-  it('keeps both Google verification files reachable through the SPA fallback exclusion', () => {
-    const fallback = vercel.rewrites.at(-1);
-    expect(fallback?.source).toContain('google426c8ebaa607666d\\.html');
-    expect(fallback?.source).toContain('googlea37c2005c0abca88\\.html');
+  it('ships a real noindex 404 page and no SPA catch-all rewrite', () => {
+    expect(notFound).toContain('name="robots" content="noindex,follow"');
+    expect(notFound).not.toContain('rel="canonical"');
+    expect(vercel.rewrites.every((rewrite) => !rewrite.source.includes('.*'))).toBe(true);
   });
 
   it('writes mutual hreflang pairs into the sitemap', () => {

@@ -34,7 +34,7 @@ describe('scientific reference registry', () => {
       'S8', 'S9', 'S10', 'S11', 'S12', 'S13', 'S14',
     ]);
     expect(new Set(ids).size).toBe(ids.length);
-    expect(scientificReferences.length).toBeGreaterThan(14);
+    expect(scientificReferences).toHaveLength(27);
     for (const reference of scientificReferences.slice(14)) {
       expect(['verified', 'partially-verified']).toContain(reference.verificationStatus);
       expect(reference.url).toMatch(/^https:\/\//);
@@ -68,6 +68,40 @@ describe('scientific reference registry', () => {
       chapters,
     );
     expect(validation.errors).toEqual([]);
+  });
+
+  it('uses only canonical search-intent IDs and keeps DE/EN intent lists aligned', () => {
+    const intentIds = new Set(searchIntents.map((intent) => intent.id));
+    for (const reference of scientificReferences) {
+      for (const intentId of reference.searchIntents.de) expect(intentIds.has(intentId)).toBe(true);
+      for (const intentId of reference.searchIntents.en) expect(intentIds.has(intentId)).toBe(true);
+      expect([...reference.searchIntents.de].sort()).toEqual([...reference.searchIntents.en].sort());
+    }
+  });
+
+  it('rejects dangling relations and duplicate URLs instead of silently accepting them', () => {
+    const broken = [
+      ...scientificReferences,
+      {
+        ...scientificReferences[0],
+        id: 'S99',
+        url: scientificReferences[0].url,
+        relatedReferenceIds: ['S999'],
+      },
+    ];
+    const validation = validateScientificRegistry(
+      broken,
+      scientificEntities,
+      scientificKeywords,
+      searchIntents,
+      chapters,
+    );
+    expect(validation.errors).toEqual(
+      expect.arrayContaining([
+        'duplicate reference url: https://www.deutschlandfunk.de/die-wiederentdeckung-alte-wirkstoffe-gegen-neue-resistenzen-100.html',
+        'S99: unknown related reference S999',
+      ]),
+    );
   });
 
   it('covers every keyword cluster and keeps DE/EN terms separate but paired', () => {
@@ -114,11 +148,28 @@ describe('semantic matching engine', () => {
     expect(cross.some((entry) => entry.id === 'phage-therapy')).toBe(true);
   });
 
-  it('links related references with evidence-based reasons', () => {
+  it('does not produce matches for clearly unrelated queries', () => {
+    expect(findReferencesForQuery('Zahnschmerzen', 'de')).toEqual([]);
+    expect(findReferencesForQuery('tax return', 'en')).toEqual([]);
+    expect(matchAcrossLanguages('Impfstoff')).toEqual([]);
+  });
+
+  it('ranks an explicit chapter link above an incidental term match', () => {
+    const s3 = scientificReferences.find((reference) => reference.id === 'S3')!;
+    const forschung = matchReferenceToChapter(s3, chapters.find((entry) => entry.id === 'forschung')!);
+    const teichwasser = matchReferenceToChapter(
+      s3,
+      chapters.find((entry) => entry.id === 'teichwasser')!,
+    );
+    expect(forschung.score).toBeGreaterThan(teichwasser.score);
+  });
+
+  it('links related references with evidence-based reasons without claiming efficacy', () => {
     const s3 = scientificReferences.find((reference) => reference.id === 'S3')!;
     const s4 = scientificReferences.find((reference) => reference.id === 'S4')!;
     const relation = matchReferences(s3, s4);
     expect(relation.score).toBeGreaterThan(0);
     expect(relation.reasons.length).toBeGreaterThan(0);
+    expect(relation.reasons.join(' ')).not.toMatch(/heilung|cure|wirksamkeitsnachweis/i);
   });
 });

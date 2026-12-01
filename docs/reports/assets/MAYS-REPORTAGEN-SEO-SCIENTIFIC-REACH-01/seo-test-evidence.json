@@ -1,29 +1,35 @@
 {
-  "task": "MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-01",
-  "baselineCommit": "b19893fb13691ec4d222954588ed85c4f8baa370",
+  "task": "MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-02",
+  "baselineTask": "MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-01",
+  "baselineCommit": "4b80b19",
+  "mainCommit": "b19893f",
   "generatedAt": "2026-12-01",
-  "unitTests": { "passed": 65, "failed": 0, "files": 9 },
+  "unitTests": { "passed": 69, "failed": 0, "files": 9 },
   "e2e": {
-    "chromium": { "passed": 95, "failed": 0, "skipped": 0 },
-    "firefox": { "passed": 91, "failed": 0, "skipped": 4 },
-    "webkit": { "passed": 0, "failed": 68, "skipped": 4, "status": "environment failure: browserType.launch target closed" }
+    "chromium": { "passed": 97, "failed": 0, "skipped": 0 },
+    "firefox": { "passed": 93, "failed": 0, "skipped": 4, "skipReason": "Chromium-only clipboard permission and screenshot capture" },
+    "webkit": { "passed": 0, "failed": 68, "skipped": 4, "status": "BLOCKED_ENVIRONMENT", "rootCause": "MiniBrowser: libavif.so.16 missing; no passwordless package installation available" }
   },
-  "build": { "status": "PASS", "staticRoutes": 14, "sitemapUrls": 14 },
+  "build": { "status": "PASS", "staticRoutes": 14, "sitemapUrls": 14, "regularPrerenderedReportage": true },
   "lint": "PASS",
   "typecheck": "PASS",
+  "securityAudit": { "command": "npm audit --omit=dev --audit-level=high", "vulnerabilities": 0 },
   "scientific": {
-    "references": 21,
+    "references": 27,
     "existingReferences": 14,
-    "newReferences": 7,
+    "newReferences": 13,
+    "verifiedReferences": 27,
+    "analysedReferenceReportages": 7,
     "keywordClusters": 14,
-    "keywordEntries": 14,
-    "uniqueKeywordsDe": 66,
-    "uniqueKeywordsEn": 66,
-    "entities": 32,
-    "searchIntents": 9,
-    "referenceMatches": 85,
+    "keywordEntries": 23,
+    "uniqueKeywordsDe": 101,
+    "uniqueKeywordsEn": 101,
+    "uniqueKeywordsTotal": 202,
+    "entities": 49,
+    "searchIntents": 13,
+    "referenceMatches": 117,
     "validationErrors": 0,
-    "jsonLdCitations": 21
+    "jsonLdCitations": 27
   },
   "seo": {
     "deTitle": "Antibiotikaresistente Bakterien: Was Phagentherapie leisten kann — Mays-Reportagen",
@@ -31,14 +37,17 @@
     "enTitle": "Antibiotic-Resistant Bacteria: The Potential of Phage Therapy — Mays-Reportagen",
     "enH1": "Bacteriophages against antibiotic-resistant bacteria",
     "visualTitlePreserved": "BACTERIA CAN BE FOUGHT.",
-    "noscriptContent": true,
+    "regularStaticHtml": true,
+    "noJavascriptContent": true,
+    "hydrationReplacesBody": true,
+    "soft404Remediated": true,
     "canonicalAndHreflang": true,
     "sitemapLastmodReportage": "2026-12-01"
   },
   "openFindings": [
-    "S14 full text is bot-protected; only metadata/DOI verified.",
-    "New editorial summaries require human medical review (REQUIRES_MEDICAL_REVIEW).",
-    "Soft-404 behavior for unknown paths remains an existing hosting/routing finding.",
-    "WebKit E2E could not run in this environment (browser launch target closed)."
+    "Medical review of editorial scientific summaries remains REQUIRES_MEDICAL_REVIEW; no human medical approval was performed.",
+    "WebKit E2E is blocked by a missing container library (libavif.so.16), not by application code.",
+    "No authorised Google Search Console data or search-volume data; no reach increase is claimed.",
+    "Actual HTTP 404 status must be verified on the Vercel preview/production host because local Vite preview uses SPA fallback."
   ]
 }

@@ -19,6 +19,7 @@ import {
   scientificKeywords,
   scientificReferences,
 } from './scientific';
+import { buildStaticReportageBody } from './static-reportage';
 
 export interface StaticPageMeta {
   path: string;
@@ -35,19 +36,12 @@ export interface StaticPageMeta {
   publishedTime?: string;
   section?: string;
   lastModified?: string;
-  noscriptHtml?: string;
+  /** Full static reportage body injected into #root before React mounts. */
+  bodyHtml?: string;
   noIndex?: boolean;
 }
 
 const STATIC_UPDATED_AT = '2026-11-24';
-
-function escapeHtml(value: string): string {
-  return value
-    .replaceAll('&', '&amp;')
-    .replaceAll('"', '&quot;')
-    .replaceAll('<', '&lt;')
-    .replaceAll('>', '&gt;');
-}
 
 function keywordsForLocale(locale: Locale): string[] {
   return [...new Set(scientificKeywords.flatMap((entry) => (locale === 'en' ? entry.en : entry.de)))];
@@ -69,48 +63,6 @@ function citations() {
     institution: reference.institution,
     type: reference.type,
   }));
-}
-
-function buildNoscriptReportage(reportage: import('./types').Reportage, locale: Locale): string {
-  const sourceIds = new Set(reportage.sources.map((source) => source.id));
-  const further = scientificReferences.filter((reference) => !sourceIds.has(reference.id));
-  const labels = {
-    sources: locale === 'en' ? 'Sources' : 'Quellen',
-    further: locale === 'en' ? 'Further scientific reading' : 'Weiterführende wissenschaftliche Quellen',
-    glossary: locale === 'en' ? 'Scientific glossary' : 'Wissenschaftliches Glossar',
-    note: locale === 'en' ? 'Medical note' : 'Medizinischer Hinweis',
-    open: locale === 'en' ? 'Open original source' : 'Originalquelle öffnen',
-    reviewPending: locale === 'en' ? 'Medical review pending' : 'Medizinische Fachprüfung ausstehend',
-  };
-  const sectionHtml = reportage.sections
-    .map(
-      (section) =>
-        `<section><h2>${escapeHtml(section.title)}</h2>${section.paragraphs
-          .map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`)
-          .join('')}</section>`,
-    )
-    .join('');
-  const sourceHtml = reportage.sources
-    .map(
-      (source) =>
-        `<li><strong>${escapeHtml(source.id)}</strong> ${escapeHtml(locale === 'en' ? source.labelEn : source.label)} — <a href="${escapeHtml(source.url)}" rel="noreferrer noopener">${labels.open}</a></li>`,
-    )
-    .join('');
-  const furtherHtml = further
-    .map(
-      (reference) =>
-        `<li><strong>${escapeHtml(reference.id)}</strong> ${escapeHtml(reference.originalTitle)} — ${escapeHtml(locale === 'en' ? reference.editorialSummary.en : reference.editorialSummary.de)} <a href="${escapeHtml(reference.url)}" rel="noreferrer noopener">${labels.open}</a>${reference.medicalReviewStatus === 'requires-medical-review' ? ` <em>(${labels.reviewPending})</em>` : ''}</li>`,
-    )
-    .join('');
-  const glossaryHtml = scientificKeywords
-    .slice(0, 14)
-    .map(
-      (entry) =>
-        `<dt>${escapeHtml(locale === 'en' ? entry.en[0] : entry.de[0])}</dt><dd>${escapeHtml(locale === 'en' ? entry.en.slice(1).join(', ') : entry.de.slice(1).join(', '))}</dd>`,
-    )
-    .join('');
-
-  return `<main><h1>${escapeHtml(reportage.title)}</h1><p>${escapeHtml(reportage.seoDescription ?? reportage.teaser)}</p><p>${escapeHtml(reportage.researchDate)}</p>${sectionHtml}<section id="quellen"><h2>${labels.sources}</h2><ol>${sourceHtml}</ol></section><section><h2>${labels.further}</h2><ul>${furtherHtml}</ul></section><section><h2>${labels.glossary}</h2><dl>${glossaryHtml}</dl></section><section><h2>${labels.note}</h2><p>${escapeHtml(reportage.medicalNote)}</p></section></main>`;
 }
 
 const OG_WIDTH = 1200;
@@ -182,7 +134,7 @@ function pagesForLocale(locale: Locale): StaticPageMeta[] {
         alternates: getReportageAlternates(reportage.id),
         priority: '0.9',
         lastModified: SCIENTIFIC_UPDATED_AT,
-        noscriptHtml: buildNoscriptReportage(reportage, locale),
+        bodyHtml: buildStaticReportageBody(reportage, locale),
         jsonLd: buildArticleJsonLd({
           title: reportage.title,
           description: seoDescription,

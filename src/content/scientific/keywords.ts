@@ -52,6 +52,24 @@ export const scientificEntities: ScientificEntity[] = [
   { id: 'poland', nameDe: 'Polen', nameEn: 'Poland', type: 'place', aliases: [], relatedReferenceIds: ['S7'] },
   { id: 'georgia', nameDe: 'Georgien', nameEn: 'Georgia', type: 'place', aliases: [], relatedReferenceIds: ['S10'] },
   { id: 'germany', nameDe: 'Deutschland', nameEn: 'Germany', type: 'place', aliases: [], relatedReferenceIds: ['S6', 'S11', 'S12', 'S14'] },
+  { id: 'rki', nameDe: 'Robert Koch-Institut', nameEn: 'Robert Koch Institute', type: 'institution', aliases: ['RKI'], relatedReferenceIds: ['S22'] },
+  { id: 'who-europe', nameDe: 'WHO Europa', nameEn: 'WHO Europe', type: 'institution', aliases: ['WHO Regional Office for Europe'], relatedReferenceIds: ['S23'] },
+  { id: 'europe', nameDe: 'Europa', nameEn: 'Europe', type: 'place', aliases: ['EU/EEA', 'europäische Region'], relatedReferenceIds: ['S16', 'S23'] },
+  { id: 'bt100', nameDe: 'BT100', nameEn: 'BT100', type: 'concept', aliases: ['Belgian consortium first 100 cases'], relatedReferenceIds: ['S3', 'S24'] },
+  { id: 'belgian-phage-consortium', nameDe: 'Belgisches Phagen-Konsortium', nameEn: 'Belgian phage consortium', type: 'institution', aliases: ['Belgian consortium'], relatedReferenceIds: ['S3', 'S24'] },
+  { id: 'tbilisi', nameDe: 'Tiflis', nameEn: 'Tbilisi', type: 'place', aliases: [], relatedReferenceIds: ['S10'] },
+  { id: 'wroclaw', nameDe: 'Wrocław', nameEn: 'Wrocław', type: 'place', aliases: ['Breslau'], relatedReferenceIds: ['S7'] },
+  { id: 'regensburg', nameDe: 'Regensburg', nameEn: 'Regensburg', type: 'place', aliases: [], relatedReferenceIds: ['S8'] },
+  { id: 'berlin', nameDe: 'Berlin', nameEn: 'Berlin', type: 'place', aliases: [], relatedReferenceIds: ['S6'] },
+  { id: 'braunschweig', nameDe: 'Braunschweig', nameEn: 'Braunschweig', type: 'place', aliases: [], relatedReferenceIds: ['S1'] },
+  { id: 'phage-bank', nameDe: 'Phagenbank', nameEn: 'phage bank', type: 'concept', aliases: ['phage library', 'Phagenbibliothek'], relatedReferenceIds: ['S4', 'S8'] },
+  { id: 'phage-resistance', nameDe: 'Phagenresistenz', nameEn: 'phage resistance', type: 'concept', aliases: ['bacterial resistance to phages', 'Resistenz gegen Phagen'], relatedReferenceIds: ['S3', 'S4', 'S18'] },
+  { id: 'immune-neutralisation', nameDe: 'Immunneutralisierung', nameEn: 'immune neutralisation', type: 'concept', aliases: ['neutralising antibodies', 'Antikörper gegen Phagen'], relatedReferenceIds: ['S4', 'S18'] },
+  { id: 'antibiotic-stewardship', nameDe: 'Antibiotic Stewardship', nameEn: 'antibiotic stewardship', type: 'concept', aliases: ['rationaler Antibiotikaeinsatz'], relatedReferenceIds: ['S22'] },
+  { id: 'one-health', nameDe: 'One Health', nameEn: 'One Health', type: 'concept', aliases: [], relatedReferenceIds: ['S22', 'S23'] },
+  { id: 'gmp', nameDe: 'GMP-Qualität', nameEn: 'GMP quality', type: 'concept', aliases: ['Good Manufacturing Practice'], relatedReferenceIds: ['S5'] },
+  { id: 'ethics-committee', nameDe: 'Ethikkommission', nameEn: 'ethics committee', type: 'concept', aliases: ['Bioethik-Kommission'], relatedReferenceIds: ['S7', 'S11'] },
+
 ];
 
 export const scientificKeywords: KeywordEntry[] = [
@@ -69,6 +87,16 @@ export const scientificKeywords: KeywordEntry[] = [
   { id: 'reportages', cluster: 'reference-reportages', de: ['Reportage über Bakteriophagen', 'Dokumentation Phagentherapie', 'Deutschlandfunk Phagen', 'ARTE Phagentherapie', 'ARD alpha Viren'], en: ['bacteriophage reportage', 'phage therapy documentary', 'Deutschlandfunk phages', 'ARTE phage therapy', 'ARD alpha viruses'], intents: ['phage-reportages'], entities: [], references: ['S1', 'S9', 'S10', 'S13'] },
   { id: 'geography', cluster: 'geography', de: ['Deutschland Phagentherapie', 'Belgien Phagentherapie', 'Polen Phagentherapie', 'Georgien Phagentherapie', 'Wrocław', 'Regensburg'], en: ['phage therapy Germany', 'phage therapy Belgium', 'phage therapy Poland', 'phage therapy Georgia', 'Wrocław', 'Regensburg'], intents: ['where-is-research'], entities: ['germany', 'belgium', 'poland', 'georgia'], references: ['S6', 'S7', 'S8', 'S10'] },
   { id: 'institutions', cluster: 'institutions', de: ['PhagoFlow', 'DZIF', 'Hirszfeld-Institut', 'Phage Center Regensburg', 'Königin-Astrid-Militärkrankenhaus'], en: ['PhagoFlow', 'DZIF', 'Hirszfeld Institute', 'Phage Center Regensburg', 'Queen Astrid Military Hospital'], intents: ['where-is-research'], entities: ['phagoflow', 'dzif', 'hirszfeld-institute', 'phage-center-regensburg', 'queen-astrid-hospital'], references: ['S6', 'S7', 'S8', 'S12'] },
+  { id: 'priority-pathogens', cluster: 'antibiotic-resistance', de: ['WHO-Prioritätenliste', 'prioritäre Krankheitserreger', 'kritische Resistenz', 'carbapenemresistente Bakterien'], en: ['WHO priority pathogens', 'priority pathogens', 'critical resistance', 'carbapenem-resistant bacteria'], intents: ['studies', 'treating-mdr-bacteria'], entities: ['who', 'acinetobacter-baumannii', 'klebsiella-pneumoniae'], references: ['S21', 'S15', 'S3'] },
+  { id: 'one-health', cluster: 'antibiotic-resistance', de: ['One Health', 'Antibiotic Stewardship', 'Resistenz in Umwelt und Tierhaltung', 'rationaler Antibiotikaeinsatz'], en: ['One Health', 'antibiotic stewardship', 'resistance in environment and livestock', 'rational antibiotic use'], intents: ['what-if-antibiotics-fail'], entities: ['one-health', 'antibiotic-stewardship'], references: ['S22', 'S23', 'S15'] },
+  { id: 'phage-bank', cluster: 'diagnostics', de: ['Phagenbank', 'Phagenbibliothek', 'Phagen-Matching', 'passenden Phagen finden'], en: ['phage bank', 'phage library', 'phage matching', 'finding a matching phage'], intents: ['individual-healing-attempt', 'access-and-centres'], entities: ['phage-bank'], references: ['S4', 'S8', 'S3'] },
+  { id: 'phage-resistance', cluster: 'clinical-research', de: ['Phagenresistenz', 'Resistenz gegen Phagen', 'Immunneutralisierung', 'Phagen-Cocktail'], en: ['phage resistance', 'bacterial resistance to phages', 'immune neutralisation', 'phage cocktail'], intents: ['phage-resistance', 'risks'], entities: ['phage-resistance', 'immune-neutralisation'], references: ['S3', 'S4', 'S18', 'S19'] },
+  { id: 'study-evidence', cluster: 'clinical-research', de: ['Fallserie', 'retrospektive Studie', 'unkontrollierte Studie', 'kleine Stichprobe', 'randomisierte kontrollierte Studie'], en: ['case series', 'retrospective study', 'uncontrolled study', 'small sample', 'randomised controlled trial'], intents: ['evidence-quality', 'studies'], entities: [], references: ['S3', 'S18', 'S19', 'S20'] },
+  { id: 'access', cluster: 'patient-information', de: ['Anlaufstellen', 'Behandlung im Ausland', 'Kostenübernahme', 'ärztliche Anfrage', 'Compassionate Use'], en: ['treatment centres', 'treatment abroad', 'cost coverage', 'physician referral', 'compassionate use'], intents: ['access-and-centres', 'individual-healing-attempt'], entities: ['phage-center-regensburg', 'hirszfeld-institute'], references: ['S6', 'S7', 'S8', 'S14'] },
+  { id: 'quality-gmp', cluster: 'regulation', de: ['GMP', 'Qualitätskontrolle', 'Ethikkommission', 'Reinheit', 'Sterilität', 'Charge'], en: ['GMP', 'quality control', 'ethics committee', 'purity', 'sterility', 'batch'], intents: ['regulation-authorisation', 'individual-healing-attempt'], entities: ['gmp', 'ethics-committee', 'ema'], references: ['S4', 'S5', 'S7', 'S11'] },
+  { id: 'safety', cluster: 'patient-information', de: ['unerwünschte Ereignisse', 'Risiken der Phagentherapie', 'Gegenanzeigen', 'Aufklärung', 'Einwilligung'], en: ['adverse events', 'risks of phage therapy', 'contraindications', 'informed consent', 'consent'], intents: ['risks', 'individual-healing-attempt'], entities: [], references: ['S3', 'S4', 'S18', 'S20'] },
+  { id: 'reportage-titles', cluster: 'reference-reportages', de: ['Suche nach den vergessenen Viren', 'Rettende Viren aus dem Slum', 'Bakteriophagen statt Antibiotika', 'Hoffnung auf Heilung'], en: ['search for the forgotten viruses', 'saving viruses from the slum', 'phages instead of antibiotics', 'hope for healing'], intents: ['phage-reportages'], entities: [], references: ['S25', 'S26', 'S27', 'S10'] },
+
 ];
 
 export const searchIntents: SearchIntent[] = [
@@ -81,4 +109,9 @@ export const searchIntents: SearchIntent[] = [
   { id: 'studies', questionDe: 'Welche Studien gibt es zur Phagentherapie?', questionEn: 'Which studies on phage therapy exist?', clusters: ['clinical-research'], chapterIds: ['forschung'], referenceIds: ['S3', 'S18', 'S19', 'S20'] },
   { id: 'risks', questionDe: 'Welche Risiken und Grenzen hat die Phagentherapie?', questionEn: 'What are the risks and limits of phage therapy?', clusters: ['regulation', 'clinical-research'], chapterIds: ['forschung', 'faktencheck'], referenceIds: ['S3', 'S4', 'S18', 'S19'] },
   { id: 'phage-reportages', questionDe: 'Welche Reportagen gibt es über Bakteriophagen?', questionEn: 'Which reportages about bacteriophages exist?', clusters: ['reference-reportages'], chapterIds: ['bedrohung'], referenceIds: ['S1', 'S9', 'S10', 'S13'] },
+  { id: 'regulation-authorisation', questionDe: 'Welche regulatorischen Voraussetzungen gelten für Phagenpräparate?', questionEn: 'What regulatory requirements apply to phage medicinal products?', clusters: ['regulation', 'phage-therapy'], chapterIds: ['militaer', 'faktencheck'], referenceIds: ['S5', 'S6', 'S11', 'S14', 'S27'] },
+  { id: 'access-and-centres', questionDe: 'Wo finde ich Anlaufstellen für eine Phagentherapie?', questionEn: 'Where can I find centres for phage therapy?', clusters: ['patient-information', 'geography', 'institutions'], chapterIds: ['zentren', 'faktencheck'], referenceIds: ['S6', 'S7', 'S8', 'S14', 'S22'] },
+  { id: 'phage-resistance', questionDe: 'Können Bakterien gegen Phagen resistent werden?', questionEn: 'Can bacteria become resistant to phages?', clusters: ['clinical-research', 'phage-therapy'], chapterIds: ['forschung', 'faktencheck'], referenceIds: ['S3', 'S4', 'S18', 'S19'] },
+  { id: 'evidence-quality', questionDe: 'Wie belastbar sind die Studien zur Phagentherapie?', questionEn: 'How robust is the evidence for phage therapy?', clusters: ['clinical-research', 'patient-information'], chapterIds: ['forschung', 'faktencheck'], referenceIds: ['S3', 'S18', 'S19', 'S20'] },
+
 ];

@@ -41,6 +41,17 @@
       ]
     },
     {
+      "referenceId": "S25",
+      "chapterId": "bedrohung",
+      "score": 68,
+      "reasons": [
+        "explicit chapter link: bedrohung",
+        "keyword: Bakteriophagen",
+        "keyword: Deutschlandfunk",
+        "entity: Deutschland"
+      ]
+    },
+    {
       "referenceId": "S13",
       "chapterId": "bedrohung",
       "score": 64,
@@ -49,6 +60,15 @@
         "keyword: Deutschlandfunk",
         "keyword: Bakteriophagen",
         "keyword: Resistenzen"
+      ]
+    },
+    {
+      "referenceId": "S22",
+      "chapterId": "bedrohung",
+      "score": 44,
+      "reasons": [
+        "explicit chapter link: bedrohung",
+        "entity: Deutschland"
       ]
     },
     {
@@ -79,6 +99,16 @@
       ]
     },
     {
+      "referenceId": "S27",
+      "chapterId": "bedrohung",
+      "score": 36,
+      "reasons": [
+        "keyword: Deutschlandfunk",
+        "keyword: Phagentherapie",
+        "entity: Deutschland"
+      ]
+    },
+    {
       "referenceId": "S16",
       "chapterId": "bedrohung",
       "score": 32,
@@ -103,6 +133,14 @@
       ]
     },
     {
+      "referenceId": "S23",
+      "chapterId": "bedrohung",
+      "score": 32,
+      "reasons": [
+        "explicit chapter link: bedrohung"
+      ]
+    },
+    {
       "referenceId": "S4",
       "chapterId": "bedrohung",
       "score": 32,
@@ -117,6 +155,15 @@
       "reasons": [
         "keyword: Phagen",
         "entity: Deutschland"
+      ]
+    },
+    {
+      "referenceId": "S26",
+      "chapterId": "bedrohung",
+      "score": 16,
+      "reasons": [
+        "keyword: Bakteriophagen",
+        "keyword: Phagentherapie"
       ]
     },
     {
@@ -137,6 +184,14 @@
     },
     {
       "referenceId": "S18",
+      "chapterId": "bedrohung",
+      "score": 8,
+      "reasons": [
+        "keyword: Phagentherapie"
+      ]
+    },
+    {
+      "referenceId": "S24",
       "chapterId": "bedrohung",
       "score": 8,
       "reasons": [
@@ -170,6 +225,15 @@
       ]
     },
     {
+      "referenceId": "S25",
+      "chapterId": "biologie",
+      "score": 40,
+      "reasons": [
+        "explicit chapter link: biologie",
+        "keyword: Bakteriophagen"
+      ]
+    },
+    {
       "referenceId": "S9",
       "chapterId": "biologie",
       "score": 32,
@@ -187,11 +251,27 @@
       ]
     },
     {
+      "referenceId": "S27",
+      "chapterId": "biologie",
+      "score": 12,
+      "reasons": [
+        "entity: Europäische Arzneimittel-Agentur"
+      ]
+    },
+    {
       "referenceId": "S12",
       "chapterId": "biologie",
       "score": 8,
       "reasons": [
         "keyword: Phagen"
+      ]
+    },
+    {
+      "referenceId": "S26",
+      "chapterId": "biologie",
+      "score": 8,
+      "reasons": [
+        "keyword: Bakteriophagen"
       ]
     },
     {
@@ -207,6 +287,26 @@
       ]
     },
     {
+      "referenceId": "S27",
+      "chapterId": "faktencheck",
+      "score": 52,
+      "reasons": [
+        "explicit chapter link: faktencheck",
+        "keyword: Phagentherapie",
+        "entity: Europäische Arzneimittel-Agentur"
+      ]
+    },
+    {
+      "referenceId": "S8",
+      "chapterId": "faktencheck",
+      "score": 52,
+      "reasons": [
+        "explicit chapter link: faktencheck",
+        "keyword: Heilversuch",
+        "entity: Regensburg"
+      ]
+    },
+    {
       "referenceId": "S11",
       "chapterId": "faktencheck",
       "score": 48,
@@ -214,6 +314,16 @@
         "explicit chapter link: faktencheck",
         "keyword: Heilversuch",
         "keyword: Zulassung"
+      ]
+    },
+    {
+      "referenceId": "S26",
+      "chapterId": "faktencheck",
+      "score": 48,
+      "reasons": [
+        "explicit chapter link: faktencheck",
+        "keyword: Bakteriophagen",
+        "keyword: Phagentherapie"
       ]
     },
     {
@@ -263,15 +373,6 @@
       ]
     },
     {
-      "referenceId": "S8",
-      "chapterId": "faktencheck",
-      "score": 40,
-      "reasons": [
-        "explicit chapter link: faktencheck",
-        "keyword: Heilversuch"
-      ]
-    },
-    {
       "referenceId": "S14",
       "chapterId": "faktencheck",
       "score": 32,
@@ -296,6 +397,23 @@
       ]
     },
     {
+      "referenceId": "S22",
+      "chapterId": "faktencheck",
+      "score": 32,
+      "reasons": [
+        "explicit chapter link: faktencheck"
+      ]
+    },
+    {
+      "referenceId": "S7",
+      "chapterId": "faktencheck",
+      "score": 28,
+      "reasons": [
+        "keyword: Wrocław",
+        "entity: Wrocław"
+      ]
+    },
+    {
       "referenceId": "S1",
       "chapterId": "faktencheck",
       "score": 16,
@@ -305,15 +423,23 @@
       ]
     },
     {
-      "referenceId": "S7",
+      "referenceId": "S13",
       "chapterId": "faktencheck",
-      "score": 16,
+      "score": 8,
       "reasons": [
-        "keyword: Wrocław"
+        "keyword: Bakteriophagen"
       ]
     },
     {
-      "referenceId": "S13",
+      "referenceId": "S24",
+      "chapterId": "faktencheck",
+      "score": 8,
+      "reasons": [
+        "keyword: Phagentherapie"
+      ]
+    },
+    {
+      "referenceId": "S25",
       "chapterId": "faktencheck",
       "score": 8,
       "reasons": [
@@ -344,6 +470,15 @@
       "reasons": [
         "explicit chapter link: forschung",
         "keyword: Antibiotika"
+      ]
+    },
+    {
+      "referenceId": "S24",
+      "chapterId": "forschung",
+      "score": 40,
+      "reasons": [
+        "explicit chapter link: forschung",
+        "keyword: retrospektive Beobachtungsstudie"
       ]
     },
     {
@@ -404,11 +539,50 @@
       ]
     },
     {
+      "referenceId": "S22",
+      "chapterId": "forschung",
+      "score": 32,
+      "reasons": [
+        "explicit chapter link: forschung"
+      ]
+    },
+    {
+      "referenceId": "S23",
+      "chapterId": "forschung",
+      "score": 32,
+      "reasons": [
+        "explicit chapter link: forschung"
+      ]
+    },
+    {
+      "referenceId": "S26",
+      "chapterId": "forschung",
+      "score": 32,
+      "reasons": [
+        "explicit chapter link: forschung"
+      ]
+    },
+    {
       "referenceId": "S4",
       "chapterId": "forschung",
       "score": 32,
       "reasons": [
         "explicit chapter link: forschung"
+      ]
+    },
+    {
+      "referenceId": "S7",
+      "chapterId": "militaer",
+      "score": 100,
+      "reasons": [
+        "explicit chapter link: militaer",
+        "keyword: Hirszfeld-Institut",
+        "keyword: Wrocław",
+        "keyword: Phage Therapy Unit",
+        "keyword: Bioethik-Kommission",
+        "entity: Hirszfeld-Institut",
+        "entity: Wrocław",
+        "topic: phage-therapy"
       ]
     },
     {
@@ -427,16 +601,16 @@
       ]
     },
     {
-      "referenceId": "S7",
+      "referenceId": "S6",
       "chapterId": "militaer",
       "score": 96,
       "reasons": [
         "explicit chapter link: militaer",
-        "keyword: Hirszfeld-Institut",
-        "keyword: Wrocław",
-        "keyword: Phage Therapy Unit",
-        "keyword: Bioethik-Kommission",
-        "entity: Hirszfeld-Institut",
+        "keyword: PhagoFlow",
+        "keyword: Bundeswehrkrankenhaus Berlin",
+        "entity: PhagoFlow",
+        "entity: Bundeswehrkrankenhaus Berlin",
+        "entity: Berlin",
         "topic: phage-therapy"
       ]
     },
@@ -483,26 +657,28 @@
       ]
     },
     {
-      "referenceId": "S6",
+      "referenceId": "S27",
       "chapterId": "militaer",
       "score": 84,
       "reasons": [
         "explicit chapter link: militaer",
-        "keyword: PhagoFlow",
-        "keyword: Bundeswehrkrankenhaus Berlin",
-        "entity: PhagoFlow",
-        "entity: Bundeswehrkrankenhaus Berlin",
+        "keyword: Regulierung",
+        "keyword: Phagentherapie",
+        "keyword: phage therapy",
+        "entity: Deutschland",
+        "entity: Europäische Arzneimittel-Agentur",
         "topic: phage-therapy"
       ]
     },
     {
       "referenceId": "S10",
       "chapterId": "militaer",
-      "score": 64,
+      "score": 76,
       "reasons": [
         "explicit chapter link: militaer",
         "keyword: Tiflis",
         "keyword: Eliava-Institut",
+        "entity: Tiflis",
         "entity: Eliava-Institut",
         "topic: phage-therapy"
       ]
@@ -538,6 +714,41 @@
         "explicit chapter link: militaer",
         "keyword: Konsensleitlinie",
         "keyword: mehr als 60 Empfehlungen",
+        "topic: phage-therapy"
+      ]
+    },
+    {
+      "referenceId": "S24",
+      "chapterId": "militaer",
+      "score": 48,
+      "reasons": [
+        "keyword: 100 konsekutive Fälle",
+        "keyword: Belgien",
+        "keyword: Phagentherapie",
+        "keyword: phage therapy",
+        "entity: Belgien",
+        "topic: phage-therapy"
+      ]
+    },
+    {
+      "referenceId": "S25",
+      "chapterId": "militaer",
+      "score": 32,
+      "reasons": [
+        "keyword: Bakteriophagen",
+        "keyword: Phagenforschung",
+        "entity: Deutschland",
+        "topic: phage-therapy"
+      ]
+    },
+    {
+      "referenceId": "S26",
+      "chapterId": "militaer",
+      "score": 28,
+      "reasons": [
+        "keyword: Bakteriophagen",
+        "keyword: Phagentherapie",
+        "keyword: phage therapy",
         "topic: phage-therapy"
       ]
     },
@@ -591,6 +802,22 @@
       ]
     },
     {
+      "referenceId": "S22",
+      "chapterId": "militaer",
+      "score": 12,
+      "reasons": [
+        "entity: Deutschland"
+      ]
+    },
+    {
+      "referenceId": "S23",
+      "chapterId": "militaer",
+      "score": 12,
+      "reasons": [
+        "entity: Europa"
+      ]
+    },
+    {
       "referenceId": "S19",
       "chapterId": "militaer",
       "score": 4,
@@ -619,11 +846,30 @@
       ]
     },
     {
+      "referenceId": "S25",
+      "chapterId": "teichwasser",
+      "score": 60,
+      "reasons": [
+        "explicit chapter link: teichwasser",
+        "keyword: Deutschlandfunk",
+        "entity: Deutschland"
+      ]
+    },
+    {
       "referenceId": "S8",
       "chapterId": "teichwasser",
       "score": 44,
       "reasons": [
         "explicit chapter link: teichwasser",
+        "entity: Deutschland"
+      ]
+    },
+    {
+      "referenceId": "S27",
+      "chapterId": "teichwasser",
+      "score": 28,
+      "reasons": [
+        "keyword: Deutschlandfunk",
         "entity: Deutschland"
       ]
     },
@@ -661,6 +907,14 @@
       ]
     },
     {
+      "referenceId": "S22",
+      "chapterId": "teichwasser",
+      "score": 12,
+      "reasons": [
+        "entity: Deutschland"
+      ]
+    },
+    {
       "referenceId": "S18",
       "chapterId": "teichwasser",
       "score": 8,
@@ -679,6 +933,7 @@
         "keyword: Tiflis",
         "keyword: Eliava-Institut",
         "entity: Georgien",
+        "entity: Tiflis",
         "entity: Eliava-Institut",
         "topic: phage-therapy",
         "topic: institutions"
@@ -697,6 +952,7 @@
         "entity: Gemeinsamer Bundesausschuss",
         "entity: PhagoFlow",
         "entity: Bundeswehrkrankenhaus Berlin",
+        "entity: Berlin",
         "topic: phage-therapy",
         "topic: institutions"
       ]
@@ -713,6 +969,7 @@
         "keyword: Bioethik-Kommission",
         "keyword: Polen",
         "entity: Hirszfeld-Institut",
+        "entity: Wrocław",
         "entity: Polen",
         "topic: phage-therapy",
         "topic: institutions"
@@ -730,9 +987,24 @@
         "keyword: Compassionate Use",
         "keyword: compassionate use",
         "entity: Phage Center Regensburg",
+        "entity: Regensburg",
         "entity: Deutschland",
         "topic: phage-therapy",
         "topic: institutions"
+      ]
+    },
+    {
+      "referenceId": "S24",
+      "chapterId": "zentren",
+      "score": 84,
+      "reasons": [
+        "explicit chapter link: zentren",
+        "keyword: Belgien",
+        "keyword: Phagentherapie",
+        "keyword: phage therapy",
+        "entity: Belgisches Phagen-Konsortium",
+        "entity: Belgien",
+        "topic: phage-therapy"
       ]
     },
     {
@@ -773,6 +1045,18 @@
         "entity: Belgien",
         "topic: phage-therapy",
         "topic: institutions"
+      ]
+    },
+    {
+      "referenceId": "S26",
+      "chapterId": "zentren",
+      "score": 60,
+      "reasons": [
+        "explicit chapter link: zentren",
+        "keyword: Bakteriophagen",
+        "keyword: Phagentherapie",
+        "keyword: phage therapy",
+        "topic: phage-therapy"
       ]
     },
     {
@@ -819,6 +1103,17 @@
       ]
     },
     {
+      "referenceId": "S27",
+      "chapterId": "zentren",
+      "score": 32,
+      "reasons": [
+        "keyword: Phagentherapie",
+        "keyword: phage therapy",
+        "entity: Deutschland",
+        "topic: phage-therapy"
+      ]
+    },
+    {
       "referenceId": "S12",
       "chapterId": "zentren",
       "score": 28,
@@ -841,6 +1136,16 @@
       ]
     },
     {
+      "referenceId": "S25",
+      "chapterId": "zentren",
+      "score": 24,
+      "reasons": [
+        "keyword: Bakteriophagen",
+        "entity: Deutschland",
+        "topic: phage-therapy"
+      ]
+    },
+    {
       "referenceId": "S18",
       "chapterId": "zentren",
       "score": 20,
@@ -857,6 +1162,14 @@
       "reasons": [
         "keyword: Bakteriophagen",
         "topic: phage-therapy"
+      ]
+    },
+    {
+      "referenceId": "S22",
+      "chapterId": "zentren",
+      "score": 12,
+      "reasons": [
+        "entity: Deutschland"
       ]
     },
     {

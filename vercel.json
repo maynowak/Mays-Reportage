@@ -56,14 +56,6 @@
     {
       "source": "/en",
       "destination": "/en.html"
-    },
-    {
-      "source": "/en/(.*)",
-      "destination": "/en.html"
-    },
-    {
-      "source": "/((?!google426c8ebaa607666d\\.html|googlea37c2005c0abca88\\.html).*)",
-      "destination": "/index.html"
     }
   ],
   "headers": [
@@ -112,6 +104,15 @@
         {
           "key": "Cache-Control",
           "value": "public, max-age=604800"
+        }
+      ]
+    },
+    {
+      "source": "/404.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
         }
       ]
     }

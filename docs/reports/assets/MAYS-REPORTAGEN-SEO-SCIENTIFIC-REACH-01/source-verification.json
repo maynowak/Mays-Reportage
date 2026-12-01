@@ -118,11 +118,11 @@
   },
   {
     "id": "S14",
-    "url": "https://link.springer.com/article/10.1007/s00103-025-04063-z",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12129867/",
     "doi": "10.1007/s00103-025-04063-z",
     "publicationDate": "2025-05",
-    "verificationStatus": "partially-verified",
-    "verifiedAt": "2026-11-14",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-01",
     "medicalReviewStatus": "requires-medical-review"
   },
   {
@@ -187,5 +187,59 @@
     "verificationStatus": "verified",
     "verifiedAt": "2026-12-01",
     "medicalReviewStatus": "requires-medical-review"
+  },
+  {
+    "id": "S22",
+    "url": "https://www.rki.de/DE/Themen/Infektionskrankheiten/Antibiotikaresistenz/antibiotikaresistenz-node.html",
+    "doi": null,
+    "publicationDate": null,
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-01",
+    "medicalReviewStatus": "requires-medical-review"
+  },
+  {
+    "id": "S23",
+    "url": "https://www.who.int/europe/health-topics/antimicrobial-resistance",
+    "doi": null,
+    "publicationDate": null,
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-01",
+    "medicalReviewStatus": "requires-medical-review"
+  },
+  {
+    "id": "S24",
+    "url": "https://clinicaltrials.gov/study/NCT05498363",
+    "doi": null,
+    "publicationDate": "2022-08-12",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-01",
+    "medicalReviewStatus": "not-required"
+  },
+  {
+    "id": "S25",
+    "url": "https://www.deutschlandfunk.de/bakteriophagen-suche-nach-den-vergessenen-viren-100.html",
+    "doi": null,
+    "publicationDate": null,
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-01",
+    "medicalReviewStatus": "not-required"
+  },
+  {
+    "id": "S26",
+    "url": "https://www.3sat.de/wissen/wissenschaftsdoku/250320-sendung-rettende-viren-aus-dem-slum-kampf-gegen-resistente-keime-wido-100.html",
+    "doi": null,
+    "publicationDate": "2025-03-20",
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-01",
+    "medicalReviewStatus": "not-required"
+  },
+  {
+    "id": "S27",
+    "url": "https://www.deutschlandfunk.de/bakteriophagen-statt-antibiotika-hier-fehlt-der-politische-100.html",
+    "doi": null,
+    "publicationDate": null,
+    "verificationStatus": "verified",
+    "verifiedAt": "2026-12-01",
+    "medicalReviewStatus": "not-required"
   }
 ]
