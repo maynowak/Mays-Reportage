@@ -1,0 +1,81 @@
+{
+  "task": "MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-02H2",
+  "generatedAt": "2026-12-01",
+  "decision": "STOP_BEFORE_DEPLOYMENT",
+  "approvedCommit": "5fe58c876437f40c7100d56ed69705d2cd8ea9be",
+  "worktree": "/tmp/opencode/mays-reportage-02h2",
+  "worktreeCleanAtCheckout": true,
+  "protectedUncommittedI18nFiles": [
+    "src/i18n/messages/de.ts",
+    "src/i18n/messages/en.ts",
+    "src/i18n/messages/types.ts"
+  ],
+  "protectedI18nFilesIncludedInDeployment": false,
+  "localCleanBuild": {
+    "command": "npm ci && npm run build",
+    "exitCode": 2,
+    "status": "FAIL",
+    "errors": [
+      "src/i18n/messages/de.ts(446,5): error TS2353: Object literal may only specify known properties, and 'tour' does not exist in type ...",
+      "src/i18n/messages/en.ts(451,5): error TS2353: Object literal may only specify known properties, and 'tour' does not exist in type ..."
+    ],
+    "rootCause": "The committed I18N message objects contain a `tour` block, but the committed messages type does not declare it. The local working tree only builds because of pre-existing uncommitted `@ts-expect-error`/type edits that are explicitly excluded from this deployment.",
+    "significance": "The approved commit cannot be built from a clean checkout without including or modifying the protected uncommitted I18N files."
+  },
+  "vercelProject": {
+    "scope": "maymilly",
+    "project": "mays-reportage",
+    "projectId": "prj_ffLDjZN3jnvpKADLoAVn18feQRqz",
+    "orgId": "team_yrHBsvD4DskH7V5U4ZWYddIj"
+  },
+  "productionBefore": {
+    "deploymentId": "dpl_9jDboV28Q6nfZj41vGiEJDJeSGvb",
+    "url": "mays-reportage-5aayfwypo-maymilly.vercel.app",
+    "target": "production",
+    "readyState": "READY",
+    "aliases": [
+      "mays-reportage.vercel.app",
+      "mays-reportage-maymilly.vercel.app",
+      "mays-reportage-git-main-maymilly.vercel.app"
+    ],
+    "gitBranch": "main",
+    "gitSha": "5c533d8bf15033ed62085bbb69bda57899ab064d"
+  },
+  "automaticPreviewAttempts": [
+    {
+      "deploymentId": "dpl_APcdgdWkmW3b5ifpEryotq2FD8tS",
+      "url": "mays-reportage-4mfxpdt82-maymilly.vercel.app",
+      "target": "preview",
+      "state": "ERROR",
+      "commit": "5fe58c876437f40c7100d56ed69705d2cd8ea9be",
+      "buildError": "Command \"npm run build\" exited with 2; same TS2353 `tour` type errors in de.ts/en.ts"
+    },
+    {
+      "deploymentId": "dpl_HBmPKEyaYr9oNb4ryBnXpi2vFNFw",
+      "url": "mays-reportage-hx381435t-maymilly.vercel.app",
+      "target": "preview",
+      "state": "ERROR",
+      "commit": "2fdc38f2f5c75529da513b45a4126c3c06afffab",
+      "buildError": "Command \"npm run build\" exited with 2"
+    }
+  ],
+  "controlledCliDeployment": {
+    "executed": false,
+    "reason": "Clean build failed before the approved one-shot preview deployment; no retry was attempted."
+  },
+  "productionAfter": {
+    "deploymentId": "dpl_9jDboV28Q6nfZj41vGiEJDJeSGvb",
+    "aliases": [
+      "mays-reportage.vercel.app",
+      "mays-reportage-maymilly.vercel.app",
+      "mays-reportage-git-main-maymilly.vercel.app"
+    ],
+    "unchanged": true
+  },
+  "originMain": "b19893fb13691ec4d222954588ed85c4f8baa370",
+  "searchConsoleMutation": false,
+  "mainMerge": false,
+  "productionDeployment": false,
+  "productionPromotion": false,
+  "nextRequiredAction": "Owner must decide whether to commit/fix the I18N `tour` type gap (currently protected uncommitted work) and approve a new commit before any preview deployment."
+}

@@ -91,3 +91,11 @@ The following tasks have been completed with reports in docs/reports/:
 - Report: `docs/reports/MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-02H.md`
 - Status: `PARTIAL` — WebKit im offiziellen Playwright-v1.65.1-noble-Container 93 PASS/4 Skips, Chromium 97/97, Firefox 93+4; 69 Unit-Tests, 27 Referenzen, 202 Keywords, 49 Entitäten, 13 Intents, 117 Matches, 0 Validierungsfehler; 14/14 lokale Routen HTTP 200.
 - Offen: autorisierte Vercel-Preview und produktiver 404-Nachweis, menschliche medizinische Fachprüfung der 14 markierten Aussagen; kein Deployment, kein Main-Merge.
+
+2026-12-01 · MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-02H2
+- Branch: `feature/mays-reportagen-seo-scientific-reach-01`
+- Freigegebener Commit: `5fe58c8`
+- Status: `BLOCKED` — sauberer Worktree-Build scheitert an TS2353 (`tour` in `seo` vs. Root-Typ); Vercel-Auto-Preview für `5fe58c8` ebenfalls ERROR.
+- Kein kontrolliertes CLI-Preview-Deployment, kein Retry, kein `--prod`, kein Main-Merge, keine Domain-/Promotion-Änderung.
+- Production-Isolation PASS: `dpl_9jDboV28Q6nfZj41vGiEJDJeSGvb` und Aliase unverändert; `origin/main` `b19893f`.
+- Nächster Schritt: separater I18N-Fix-Commit und neue Preview-Freigabe; 14 medizinische Aussagen bleiben `REQUIRES_MEDICAL_REVIEW`.
