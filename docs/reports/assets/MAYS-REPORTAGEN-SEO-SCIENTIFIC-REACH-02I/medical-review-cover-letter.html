@@ -1,0 +1,75 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><title>Anschreiben — Medizinische Fachprüfung</title><style>
+@page { size: A4; margin: 18mm 17mm 20mm 17mm; }
+* { box-sizing: border-box; }
+body { margin: 0; color: #15202b; background: #fff; font-family: "DejaVu Sans", Arial, sans-serif; font-size: 9.4pt; line-height: 1.48; }
+h1, h2, h3 { margin: 0; color: #102a43; }
+h1 { font-size: 24pt; line-height: 1.12; }
+h2 { font-size: 14pt; margin: 0 0 2mm; border-bottom: 1.5px solid #1e6f8c; padding-bottom: 1.4mm; }
+h3 { font-size: 10.4pt; margin: 0 0 1mm; }
+p { margin: 0 0 2.2mm; }
+a { color: #155e75; text-decoration: none; word-break: break-all; }
+.small { font-size: 8pt; color: #52606d; }
+.mono { font-family: "DejaVu Sans Mono", monospace; font-size: 7.5pt; }
+.cover { min-height: 245mm; display: flex; flex-direction: column; justify-content: space-between; page-break-after: always; }
+.cover .topline { display: flex; justify-content: space-between; border-bottom: 2px solid #1e6f8c; padding-bottom: 3mm; color: #52606d; font-size: 8pt; letter-spacing: .04em; }
+.cover .kicker { margin-top: 26mm; color: #1e6f8c; font-size: 9pt; letter-spacing: .12em; text-transform: uppercase; font-weight: 700; }
+.cover .subtitle { margin-top: 6mm; font-size: 12pt; color: #334e68; max-width: 150mm; }
+.cover .meta { margin-top: 18mm; display: grid; grid-template-columns: 42mm 1fr; gap: 2mm 5mm; font-size: 9pt; }
+.cover .meta dt { color: #52606d; }
+.cover .meta dd { margin: 0; font-weight: 600; }
+.notice { border-left: 4px solid #b7791f; background: #fffbeb; padding: 4mm 5mm; margin-top: 10mm; }
+.notice strong { color: #7b341e; }
+.page-break { page-break-before: always; }
+.lead { font-size: 10.2pt; color: #334e68; }
+.overview { width: 100%; border-collapse: collapse; margin-top: 4mm; font-size: 8.2pt; }
+.overview th, .overview td { border: 1px solid #cbd5e0; padding: 2mm; text-align: left; vertical-align: top; }
+.overview th { background: #e6f4f8; color: #102a43; }
+.entry { page-break-inside: avoid; margin-top: 7mm; border: 1px solid #b8c7d4; border-radius: 2mm; overflow: hidden; }
+.entry-head { background: #102a43; color: #fff; padding: 3mm 4mm; display: flex; justify-content: space-between; gap: 4mm; align-items: baseline; }
+.entry-head h2 { color: #fff; border: 0; padding: 0; margin: 0; font-size: 11.5pt; }
+.entry-head .id { font-family: "DejaVu Sans Mono", monospace; font-size: 13pt; font-weight: 700; color: #9ae6f4; }
+.entry-body { padding: 4mm; }
+.meta-grid { display: grid; grid-template-columns: 38mm 1fr; gap: 1.3mm 4mm; margin-bottom: 4mm; }
+.meta-grid dt { color: #52606d; font-size: 8pt; }
+.meta-grid dd { margin: 0; }
+.formulation { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; margin: 3mm 0; }
+.formulation > div { border: 1px solid #d9e2ec; background: #f8fafc; padding: 3mm; }
+.formulation h3 { color: #1e6f8c; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .05em; }
+.review { margin-top: 4mm; border-top: 1px dashed #9fb3c8; padding-top: 3mm; }
+.review-row { display: flex; flex-wrap: wrap; gap: 4mm 8mm; margin: 2mm 0; }
+.check { display: inline-flex; align-items: center; gap: 2mm; }
+.box { width: 4mm; height: 4mm; border: 1px solid #334e68; display: inline-block; background: #fff; }
+.lines { margin-top: 2mm; }
+.line { border-bottom: 1px solid #9fb3c8; height: 7mm; }
+.sig { display: grid; grid-template-columns: 1fr 1fr; gap: 8mm; margin-top: 8mm; }
+.sig .field { border-top: 1px solid #52606d; padding-top: 1.5mm; font-size: 8pt; color: #52606d; }
+.final { margin-top: 8mm; border: 1px solid #b8c7d4; padding: 5mm; page-break-inside: avoid; }
+.final h2 { border: 0; }
+.section { margin-top: 7mm; }
+ul { margin: 0 0 2mm 5mm; padding: 0; }
+li { margin-bottom: 1.2mm; }
+.footer-note { margin-top: 5mm; font-size: 7.7pt; color: #52606d; border-top: 1px solid #d9e2ec; padding-top: 2mm; }
+
+.letter { max-width: 165mm; margin: 0 auto; padding-top: 2mm; }
+.letter .sender { font-size: 8pt; color: #52606d; border-bottom: 1px solid #cbd5e0; padding-bottom: 2mm; margin-bottom: 6mm; }
+.letter .address { margin: 4mm 0 6mm; line-height: 1.5; }
+.letter .subject { font-weight: 700; margin: 8mm 0 6mm; }
+.letter p { font-size: 9.1pt; line-height: 1.46; }
+.letter .fields { margin-top: 6mm; border: 1px solid #b8c7d4; padding: 3mm; font-size: 8.5pt; }
+.letter .fieldline { border-bottom: 1px solid #9fb3c8; height: 6mm; }
+.letter .sig { margin-top: 7mm; }
+</style></head><body><div class="letter">
+<div class="sender">Mays-Reportagen · Redaktion Wissenschaft · [Kontakt einsetzen] · [E-Mail einsetzen]</div>
+<div class="address">An<br>[Name der unabhängigen medizinischen Fachperson]<br>[Fachgebiet / Institution]<br>[Anschrift einsetzen]</div>
+<p style="text-align:right">[Ort], 1. Dezember 2026</p>
+<p class="subject">Anfrage: Unabhängige medizinische Fachprüfung von 14 wissenschaftlichen Aussagen zur Phagentherapie</p>
+<p>Sehr geehrte Damen und Herren,</p>
+<p>wir bitten um eine unabhängige fachliche Prüfung der 14 markierten Aussagen aus der Reportage „Bakteriophagen gegen antibiotikaresistente Bakterien“. Das beigefügte Prüfdossier enthält zu jeder Aussage die deutsche und englische Formulierung, die Originalquelle mit DOI, das Evidenzniveau, die dokumentierten Einschränkungen und eine konkrete Prüffrage.</p>
+<p>Geprüft werden soll insbesondere, ob die Formulierungen durch die jeweilige Quelle gedeckt sind, ob Studiengrenzen und Bezugsgrößen korrekt dargestellt werden und ob medizinische Risiken oder regulatorische Missverständnisse entstehen könnten. Eine individuelle Therapieempfehlung ist nicht Gegenstand der Anfrage; das Dossier enthält keine Patientendaten.</p>
+<p>Bitte dokumentieren Sie pro Aussage Freigabe, Korrekturbedarf oder Ablehnung sowie Reviewer, Qualifikation und Prüfdatum. Ein Gesamtvotum ist am Ende des Dossiers vorgesehen. Bis zu Ihrer dokumentierten Rückmeldung bleiben alle Aussagen als <span class="mono">REQUIRES_MEDICAL_REVIEW</span> gekennzeichnet; eine Freigabe durch KI wird nicht behauptet.</p>
+<p>Für Rückfragen und die Abstimmung des Prüfumfangs stehen wir gerne zur Verfügung. Eine Vergütung, Vertraulichkeit und mögliche Interessenkonflikte sind vor Beginn separat zu klären.</p>
+<div class="fields"><strong>Rückmeldung / Prüfvereinbarung</strong><div class="fieldline"></div><div class="fieldline"></div><div class="fieldline"></div></div>
+<p style="margin-top:6mm">Mit freundlichen Grüßen</p>
+<div class="sig"><div class="field">[Name] · [Funktion]</div><div class="field">Mays-Reportagen</div></div>
+<p class="small" style="margin-top:7mm">Hinweis: Dieses Anschreiben ist ein vorbereiteter Entwurf. Es wurde keine externe Kontaktaufnahme vorgenommen. Versand erst nach ausdrücklicher Freigabe.</p>
+</div></body></html>

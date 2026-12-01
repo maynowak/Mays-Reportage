@@ -116,3 +116,10 @@ The following tasks have been completed with reports in docs/reports/:
 - Wissenschaftliche Baseline: 27 Referenzen, 202 Keywords, 49 Entitäten, 13 Intents, 117 Matches, 0 Fehler, 14 medizinische Aussagen `REQUIRES_MEDICAL_REVIEW`.
 - Production-Isolation PASS: `dpl_9jDboV28Q6nfZj41vGiEJDJeSGvb` und Aliase unverändert; kein Main-Merge, kein Production-Deployment, keine Promotion, keine Search-Console-Mutation.
 - Geschützte I18N-Hashes unverändert; Status `TECHNICALLY VERIFIED — MEDICAL REVIEW PENDING`.
+
+2026-12-01 · MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-02I
+- Branch: `feature/mays-reportagen-seo-scientific-reach-01`
+- Baseline: `3c0c3c7`; `origin/main` `b19893f`; Clean-Build-Evidence `58f6106` (77 Unit-Tests) und GitHub CI success übernommen.
+- 14 medizinische Aussagen aus der bestehenden 02H-Prüfliste in ein 18-seitiges PDF-Prüfdossier und ein 1-seitiges Anschreiben überführt; Felder für Freigabe, Korrektur, Reviewer, Qualifikation, Prüfdatum und Gesamtvotum.
+- Keine neue Recherche, keine externen Kontakte, keine Änderung wissenschaftlicher Inhalte, kein Deployment/Main-Merge/Promotion, keine Search-Console-Mutation.
+- Status `READY FOR HUMAN MEDICAL REVIEW`; alle 14 Aussagen bleiben `REQUIRES_MEDICAL_REVIEW`.

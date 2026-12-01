@@ -1,0 +1,460 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><title>Medizinisches Prüfdossier — MAYS-REPORTAGEN-02I</title><style>
+@page { size: A4; margin: 18mm 17mm 20mm 17mm; }
+* { box-sizing: border-box; }
+body { margin: 0; color: #15202b; background: #fff; font-family: "DejaVu Sans", Arial, sans-serif; font-size: 9.4pt; line-height: 1.48; }
+h1, h2, h3 { margin: 0; color: #102a43; }
+h1 { font-size: 24pt; line-height: 1.12; }
+h2 { font-size: 14pt; margin: 0 0 2mm; border-bottom: 1.5px solid #1e6f8c; padding-bottom: 1.4mm; }
+h3 { font-size: 10.4pt; margin: 0 0 1mm; }
+p { margin: 0 0 2.2mm; }
+a { color: #155e75; text-decoration: none; word-break: break-all; }
+.small { font-size: 8pt; color: #52606d; }
+.mono { font-family: "DejaVu Sans Mono", monospace; font-size: 7.5pt; }
+.cover { min-height: 245mm; display: flex; flex-direction: column; justify-content: space-between; page-break-after: always; }
+.cover .topline { display: flex; justify-content: space-between; border-bottom: 2px solid #1e6f8c; padding-bottom: 3mm; color: #52606d; font-size: 8pt; letter-spacing: .04em; }
+.cover .kicker { margin-top: 26mm; color: #1e6f8c; font-size: 9pt; letter-spacing: .12em; text-transform: uppercase; font-weight: 700; }
+.cover .subtitle { margin-top: 6mm; font-size: 12pt; color: #334e68; max-width: 150mm; }
+.cover .meta { margin-top: 18mm; display: grid; grid-template-columns: 42mm 1fr; gap: 2mm 5mm; font-size: 9pt; }
+.cover .meta dt { color: #52606d; }
+.cover .meta dd { margin: 0; font-weight: 600; }
+.notice { border-left: 4px solid #b7791f; background: #fffbeb; padding: 4mm 5mm; margin-top: 10mm; }
+.notice strong { color: #7b341e; }
+.page-break { page-break-before: always; }
+.lead { font-size: 10.2pt; color: #334e68; }
+.overview { width: 100%; border-collapse: collapse; margin-top: 3mm; font-size: 7.1pt; line-height: 1.22; }
+.overview th, .overview td { border: 1px solid #cbd5e0; padding: 1.05mm 1.4mm; text-align: left; vertical-align: top; }
+.overview th { background: #e6f4f8; color: #102a43; }
+.entry { page-break-inside: avoid; margin-top: 7mm; border: 1px solid #b8c7d4; border-radius: 2mm; overflow: hidden; }
+.entry-head { background: #102a43; color: #fff; padding: 3mm 4mm; display: flex; justify-content: space-between; gap: 4mm; align-items: baseline; }
+.entry-head h2 { color: #fff; border: 0; padding: 0; margin: 0; font-size: 11.5pt; }
+.entry-head .id { font-family: "DejaVu Sans Mono", monospace; font-size: 13pt; font-weight: 700; color: #9ae6f4; }
+.entry-body { padding: 4mm; }
+.meta-grid { display: grid; grid-template-columns: 38mm 1fr; gap: 1.3mm 4mm; margin-bottom: 4mm; }
+.meta-grid dt { color: #52606d; font-size: 8pt; }
+.meta-grid dd { margin: 0; }
+.formulation { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; margin: 3mm 0; }
+.formulation > div { border: 1px solid #d9e2ec; background: #f8fafc; padding: 3mm; }
+.formulation h3 { color: #1e6f8c; font-size: 8.5pt; text-transform: uppercase; letter-spacing: .05em; }
+.review { margin-top: 4mm; border-top: 1px dashed #9fb3c8; padding-top: 3mm; }
+.review-row { display: flex; flex-wrap: wrap; gap: 4mm 8mm; margin: 2mm 0; }
+.check { display: inline-flex; align-items: center; gap: 2mm; }
+.box { width: 4mm; height: 4mm; border: 1px solid #334e68; display: inline-block; background: #fff; }
+.lines { margin-top: 2mm; }
+.line { border-bottom: 1px solid #9fb3c8; height: 7mm; }
+.sig { display: grid; grid-template-columns: 1fr 1fr; gap: 8mm; margin-top: 8mm; }
+.sig .field { border-top: 1px solid #52606d; padding-top: 1.5mm; font-size: 8pt; color: #52606d; }
+.final { margin-top: 8mm; border: 1px solid #b8c7d4; padding: 5mm; page-break-inside: avoid; }
+.final h2 { border: 0; }
+.section { margin-top: 7mm; }
+ul { margin: 0 0 2mm 5mm; padding: 0; }
+li { margin-bottom: 1.2mm; }
+.footer-note { margin-top: 5mm; font-size: 7.7pt; color: #52606d; border-top: 1px solid #d9e2ec; padding-top: 2mm; }
+</style></head><body>
+<section class="cover">
+  <div>
+    <div class="topline"><span>MAYS-REPORTAGEN · WISSENSCHAFTLICHE QUALITÄTSSICHERUNG</span><span>VERTRAULICH · PRÜFEXEMPLAR</span></div>
+    <p class="kicker">Medizinisches Prüfdossier</p>
+    <h1>Wissenschaftliche Aussagen zur Phagentherapie</h1>
+    <p class="subtitle">14 markierte Aussagen aus der Reportage „Bakteriophagen gegen antibiotikaresistente Bakterien“ zur unabhängigen medizinischen Fachprüfung.</p>
+    <dl class="meta">
+      <dt>Dokument-ID</dt><dd>MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-02I</dd>
+      <dt>Version</dt><dd>1.0 · 1. Dezember 2026</dd>
+      <dt>Quellstand</dt><dd>Feature-Commit <span class="mono">3c0c3c7</span></dd>
+      <dt>Umfang</dt><dd>14 Aussagen · 14 Quellen</dd>
+      <dt>Status</dt><dd>REQUIRES_MEDICAL_REVIEW — keine Freigabe erteilt</dd>
+      <dt>Zweck</dt><dd>Vorbereitung einer menschlichen medizinischen Fachprüfung</dd>
+    </dl>
+    <div class="notice"><strong>Keine medizinische Freigabe durch KI.</strong> Dieses Dossier dokumentiert offene Prüffragen. Es ersetzt keine ärztliche, infektiologische, mikrobiologische oder regulatorische Fachprüfung. Bis zur dokumentierten menschlichen Freigabe bleiben alle Aussagen als <span class="mono">REQUIRES_MEDICAL_REVIEW</span> gekennzeichnet.</div>
+  </div>
+  <div class="small">Dieses Dokument enthält keine Patientendaten. Es dient ausschließlich der fachlichen Prüfung der redaktionellen Formulierungen und ihrer Quellen. Keine externe Kontaktaufnahme ohne Freigabe.</div>
+</section>
+<section class="page-break">
+  <h2>1. Zweck, Umfang und Grenzen</h2>
+  <p class="lead">Ziel ist die unabhängige Prüfung, ob die 14 markierten DE/EN-Formulierungen durch die jeweils genannte Originalquelle gedeckt sind und ob Evidenzniveau, Einschränkungen und medizinische Sicherheit angemessen dargestellt werden.</p>
+  <div class="section">
+    <h3>Prüfauftrag</h3>
+    <ul>
+      <li>Aussage-Quellen-Konsistenz: Deckt die Quelle die konkrete Formulierung?</li>
+      <li>Evidenzniveau und Studientyp: Fallserie, kontrollierte Studie, Leitlinie, Register oder institutionelle Information?</li>
+      <li>Bezugsgrößen, Erfolgszahlen und Nenner: Werden Zahlen ohne Heilversprechen und ohne Übertragung auf Einzelpersonen dargestellt?</li>
+      <li>Risiken, Grenzen und regulatorische Einordnung: Wird Forschung klar von zugelassener Behandlung unterschieden?</li>
+      <li>DE/EN-Konsistenz und Verständlichkeit für Betroffene.</li>
+    </ul>
+  </div>
+  <div class="section">
+    <h3>Nicht Gegenstand dieses Dossiers</h3>
+    <ul>
+      <li>Keine individuelle Therapieempfehlung, keine Patientenberatung und keine Heilversprechen.</li>
+      <li>Keine neue Literaturrecherche; verwendet wird die bestehende, dokumentierte Quellenprüfung.</li>
+      <li>Keine externe Kontaktaufnahme oder Veröffentlichung ohne gesonderte Freigabe.</li>
+    </ul>
+  </div>
+  <div class="section">
+    <h3>Bearbeitungshinweis</h3>
+    <p>Bitte pro Aussage eine Entscheidung treffen und die Felder zu Reviewer, Qualifikation und Prüfdatum ausfüllen. Korrekturen bitte konkret auf die DE- und/oder EN-Formulierung beziehen. Ein Gesamtvotum befindet sich am Ende des Dossiers.</p>
+  </div>
+  <div class="notice"><strong>Statusführung:</strong> „Freigegeben“ bedeutet ausschließlich die fachliche Freigabe der geprüften Formulierung. Es ist keine arzneimittelrechtliche Zulassung, keine Behandlungsempfehlung und keine Aussage zur individuellen Wirksamkeit.</div>
+</section>
+<section class="page-break">
+  <h2>2. Übersicht der 14 Prüfaussagen</h2>
+  <table class="overview">
+    <thead><tr><th>ID</th><th>Aussage / Quelle</th><th>Evidenzniveau</th><th>Status</th><th>Entscheidung</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">S2</td><td><strong>Processing Phage Therapy Requests in a Brussels Military Hospital: Lessons Identified</strong></td><td>Retrospektive Beobachtungsstudie, peer-reviewed</td><td class="mono">REQUIRES_MEDICAL_REVIEW</td><td>☐ frei<br>☐ Korrektur<br>☐ nein</td></tr><tr><td class="mono">S3</td><td><strong>Personalized bacteriophage therapy outcomes for 100 consecutive cases: a multicentre, multinational, retrospective observational study</strong></td><td>Retrospektive Beobachtungsstudie, peer-reviewed, unkontrolliert</td><td class="mono">REQUIRES_MEDICAL_REVIEW</td><td>☐ frei<br>☐ Korrektur<br>☐ nein</td></tr><tr><td class="mono">S4</td><td><strong>Consensus guideline for personalized bacteriophage therapy</strong></td><td>Konsensleitlinie, Fachexpertise</td><td class="mono">REQUIRES_MEDICAL_REVIEW</td><td>☐ frei<br>☐ Korrektur<br>☐ nein</td></tr><tr><td class="mono">S8</td><td><strong>Phage Center Regensburg – Patienteninformation und Unterstützung</strong></td><td>Institutionelle Patienteninformation</td><td class="mono">REQUIRES_MEDICAL_REVIEW</td><td>☐ frei<br>☐ Korrektur<br>☐ nein</td></tr><tr><td class="mono">S14</td><td><strong>Phagentherapie in Deutschland, Update 2025</strong></td><td>Peer-reviewed review; PMC full text checked</td><td class="mono">REQUIRES_MEDICAL_REVIEW</td><td>☐ frei<br>☐ Korrektur<br>☐ nein</td></tr><tr><td class="mono">S15</td><td><strong>Antimicrobial resistance – fact sheet</strong></td><td>Global public-health fact sheet</td><td class="mono">REQUIRES_MEDICAL_REVIEW</td><td>☐ frei<br>☐ Korrektur<br>☐ nein</td></tr><tr><td class="mono">S16</td><td><strong>Antimicrobial resistance (AMR) – topic page</strong></td><td>European public-health information</td><td class="mono">REQUIRES_MEDICAL_REVIEW</td><td>☐ frei<br>☐ Korrektur<br>☐ nein</td></tr><tr><td class="mono">S17</td><td><strong>Antimicrobial Resistance Threats Reports</strong></td><td>National public-health reporting</td><td class="mono">REQUIRES_MEDICAL_REVIEW</td><td>☐ frei<br>☐ Korrektur<br>☐ nein</td></tr><tr><td class="mono">S18</td><td><strong>Safety and efficacy of phage therapy in difficult-to-treat infections: a systematic review</strong></td><td>Systematic review</td><td class="mono">REQUIRES_MEDICAL_REVIEW</td><td>☐ frei<br>☐ Korrektur<br>☐ nein</td></tr><tr><td class="mono">S19</td><td><strong>Efficacy and tolerability of a cocktail of bacteriophages to treat burn wounds infected by Pseudomonas aeruginosa (PhagoBurn): a randomised, controlled, double-blind phase 1/2 trial</strong></td><td>Randomised controlled phase 1/2 trial</td><td class="mono">REQUIRES_MEDICAL_REVIEW</td><td>☐ frei<br>☐ Korrektur<br>☐ nein</td></tr><tr><td class="mono">S20</td><td><strong>Personalized inhaled bacteriophage therapy for treatment of multidrug-resistant Pseudomonas aeruginosa in cystic fibrosis</strong></td><td>Small uncontrolled compassionate case series</td><td class="mono">REQUIRES_MEDICAL_REVIEW</td><td>☐ frei<br>☐ Korrektur<br>☐ nein</td></tr><tr><td class="mono">S21</td><td><strong>WHO bacterial priority pathogens list, 2024</strong></td><td>Global prioritisation publication</td><td class="mono">REQUIRES_MEDICAL_REVIEW</td><td>☐ frei<br>☐ Korrektur<br>☐ nein</td></tr><tr><td class="mono">S22</td><td><strong>Antibiotikaresistenz – Themenseite des Robert Koch-Instituts</strong></td><td>National public-health information</td><td class="mono">REQUIRES_MEDICAL_REVIEW</td><td>☐ frei<br>☐ Korrektur<br>☐ nein</td></tr><tr><td class="mono">S23</td><td><strong>Antimicrobial resistance – WHO European Region</strong></td><td>Regional public-health information</td><td class="mono">REQUIRES_MEDICAL_REVIEW</td><td>☐ frei<br>☐ Korrektur<br>☐ nein</td></tr>
+    </tbody>
+  </table>
+  <p class="small" style="margin-top:4mm">Die Übersicht ist eine Arbeitsliste. Verbindlich sind die Einzelprüfungen ab Abschnitt 3.</p>
+</section><section class="page-break"><h2>3. Einzelprüfungen</h2><p class="lead">Bitte jede Aussage separat prüfen. Die Quellenangaben verweisen auf die im Repository dokumentierten Originalquellen.</p>
+<section class="entry">
+  <div class="entry-head"><div><span class="id">S2</span> <span class="small" style="color:#bcccdc">Aussage 1 von 14</span></div><h2>Processing Phage Therapy Requests in a Brussels Military Hospital: Lessons Identified</h2></div>
+  <div class="entry-body">
+    <dl class="meta-grid">
+      <dt>Originalquelle</dt><dd><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6466067/">Processing Phage Therapy Requests in a Brussels Military Hospital: Lessons Identified</a></dd>
+      <dt>DOI</dt><dd><a href="https://doi.org/10.3390/v11030265">10.3390/v11030265</a></dd>
+      <dt>Evidenzniveau</dt><dd>Retrospektive Beobachtungsstudie, peer-reviewed</dd>
+      <dt>Aktueller Status</dt><dd class="mono">REQUIRES_MEDICAL_REVIEW</dd>
+    </dl>
+    <div class="formulation">
+      <div><h3>Deutsche Formulierung</h3><p>Retrospektive Auswertung von 260 Therapieanfragen (2013–2018); 15 führten zu einer Behandlung. Zeigt die selektive Praxis individueller Phagentherapie.</p></div>
+      <div><h3>English formulation</h3><p>Retrospective analysis of 260 therapy requests (2013–2018); 15 resulted in treatment. Shows the selective practice of individual phage therapy.</p></div>
+    </div>
+    <div class="section" style="margin-top:2mm"><h3>Relevanter Befund</h3><p>Retrospektive Auswertung von 260 Therapieanfragen; 15 führten zu einer Behandlung.</p></div>
+    <div class="section" style="margin-top:2mm"><h3>Einschränkungen</h3><p>Einzelzentrum, retrospektiv, selektive Anfrage- und Behandlungsgruppe; keine allgemeine Zugangs- oder Wirksamkeitsaussage.</p></div>
+    <div class="section" style="margin-top:2mm"><h3>Offene medizinische Prüffrage</h3><p>Sind 15/260 und die selektive Praxis korrekt als Einzelfallkontext, nicht als Erfolgsquote, dargestellt?</p></div>
+    <div class="review">
+      <h3>Prüfentscheidung</h3>
+      <div class="review-row"><span class="check"><span class="box"></span> freigegeben</span><span class="check"><span class="box"></span> Korrektur erforderlich</span><span class="check"><span class="box"></span> nicht freigegeben</span></div>
+      <div class="lines"><div class="small">Korrekturbedarf / Begründung</div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+      <div class="sig"><div class="field">Reviewer (Name / Initialen)</div><div class="field">Qualifikation / Fachgebiet</div><div class="field">Prüfdatum</div><div class="field">Unterschrift</div></div>
+    </div>
+  </div>
+</section>
+<section class="entry">
+  <div class="entry-head"><div><span class="id">S3</span> <span class="small" style="color:#bcccdc">Aussage 2 von 14</span></div><h2>Personalized bacteriophage therapy outcomes for 100 consecutive cases: a multicentre, multinational, retrospective observational study</h2></div>
+  <div class="entry-body">
+    <dl class="meta-grid">
+      <dt>Originalquelle</dt><dd><a href="https://www.nature.com/articles/s41564-024-01705-x">Personalized bacteriophage therapy outcomes for 100 consecutive cases: a multicentre, multinational, retrospective observational study</a></dd>
+      <dt>DOI</dt><dd><a href="https://doi.org/10.1038/s41564-024-01705-x">10.1038/s41564-024-01705-x</a></dd>
+      <dt>Evidenzniveau</dt><dd>Retrospektive Beobachtungsstudie, peer-reviewed, unkontrolliert</dd>
+      <dt>Aktueller Status</dt><dd class="mono">REQUIRES_MEDICAL_REVIEW</dd>
+    </dl>
+    <div class="formulation">
+      <div><h3>Deutsche Formulierung</h3><p>Multizentrische retrospektive Fallserie: klinische Verbesserung bei 77,2 % und Erreger-Eradikation bei 61,3 % der dokumentierten Infektionen. Unkontrolliert; häufig Kombination mit Antibiotika.</p></div>
+      <div><h3>English formulation</h3><p>Multicentre retrospective case series: clinical improvement in 77.2% and pathogen eradication in 61.3% of documented infections. Uncontrolled; often combined with antibiotics.</p></div>
+    </div>
+    <div class="section" style="margin-top:2mm"><h3>Relevanter Befund</h3><p>Multizentrische retrospektive Fallserie mit 100 aufeinanderfolgenden Fällen aus 35 Kliniken in zwölf Ländern.</p></div>
+    <div class="section" style="margin-top:2mm"><h3>Einschränkungen</h3><p>Unkontrolliert, retrospektiv, häufig Kombination mit Antibiotika; keine Kausalität und keine individuelle Heilwahrscheinlichkeit.</p></div>
+    <div class="section" style="margin-top:2mm"><h3>Offene medizinische Prüffrage</h3><p>Sind 77,2 % klinische Verbesserung und 61,3 % Erreger-Eradikation mit korrektem Nenner und ohne Heilversprechen formuliert?</p></div>
+    <div class="review">
+      <h3>Prüfentscheidung</h3>
+      <div class="review-row"><span class="check"><span class="box"></span> freigegeben</span><span class="check"><span class="box"></span> Korrektur erforderlich</span><span class="check"><span class="box"></span> nicht freigegeben</span></div>
+      <div class="lines"><div class="small">Korrekturbedarf / Begründung</div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+      <div class="sig"><div class="field">Reviewer (Name / Initialen)</div><div class="field">Qualifikation / Fachgebiet</div><div class="field">Prüfdatum</div><div class="field">Unterschrift</div></div>
+    </div>
+  </div>
+</section>
+<section class="entry">
+  <div class="entry-head"><div><span class="id">S4</span> <span class="small" style="color:#bcccdc">Aussage 3 von 14</span></div><h2>Consensus guideline for personalized bacteriophage therapy</h2></div>
+  <div class="entry-body">
+    <dl class="meta-grid">
+      <dt>Originalquelle</dt><dd><a href="https://www.nature.com/articles/s41591-026-04654-6">Consensus guideline for personalized bacteriophage therapy</a></dd>
+      <dt>DOI</dt><dd><a href="https://doi.org/10.1038/s41591-026-04654-6">10.1038/s41591-026-04654-6</a></dd>
+      <dt>Evidenzniveau</dt><dd>Konsensleitlinie, Fachexpertise</dd>
+      <dt>Aktueller Status</dt><dd class="mono">REQUIRES_MEDICAL_REVIEW</dd>
+    </dl>
+    <div class="formulation">
+      <div><h3>Deutsche Formulierung</h3><p>Konsensleitlinie mit mehr als 60 Empfehlungen zu Indikation, Diagnostik, Herstellung, Anwendung und Dokumentation; kein zugelassenes Standardverfahren.</p></div>
+      <div><h3>English formulation</h3><p>Consensus guideline with more than 60 recommendations on indication, diagnostics, manufacturing, application and documentation; not an approved standard treatment.</p></div>
+    </div>
+    <div class="section" style="margin-top:2mm"><h3>Relevanter Befund</h3><p>Konsensleitlinie mit mehr als 60 Empfehlungen zu Indikation, Diagnostik, Herstellung, Anwendung und Dokumentation.</p></div>
+    <div class="section" style="margin-top:2mm"><h3>Einschränkungen</h3><p>Konsensbasierte Leitlinie, keine Marktzulassung und kein Nachweis individueller Wirksamkeit.</p></div>
+    <div class="section" style="margin-top:2mm"><h3>Offene medizinische Prüffrage</h3><p>Wird die Leitlinie klar von einer allgemeinen Zulassung oder Behandlungsgarantie unterschieden?</p></div>
+    <div class="review">
+      <h3>Prüfentscheidung</h3>
+      <div class="review-row"><span class="check"><span class="box"></span> freigegeben</span><span class="check"><span class="box"></span> Korrektur erforderlich</span><span class="check"><span class="box"></span> nicht freigegeben</span></div>
+      <div class="lines"><div class="small">Korrekturbedarf / Begründung</div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+      <div class="sig"><div class="field">Reviewer (Name / Initialen)</div><div class="field">Qualifikation / Fachgebiet</div><div class="field">Prüfdatum</div><div class="field">Unterschrift</div></div>
+    </div>
+  </div>
+</section>
+<section class="entry">
+  <div class="entry-head"><div><span class="id">S8</span> <span class="small" style="color:#bcccdc">Aussage 4 von 14</span></div><h2>Phage Center Regensburg – Patienteninformation und Unterstützung</h2></div>
+  <div class="entry-body">
+    <dl class="meta-grid">
+      <dt>Originalquelle</dt><dd><a href="https://phagecenter-regensburg.de/de/unterstuetzung.html">Phage Center Regensburg – Patienteninformation und Unterstützung</a></dd>
+      <dt>DOI</dt><dd>—</dd>
+      <dt>Evidenzniveau</dt><dd>Institutionelle Patienteninformation</dd>
+      <dt>Aktueller Status</dt><dd class="mono">REQUIRES_MEDICAL_REVIEW</dd>
+    </dl>
+    <div class="formulation">
+      <div><h3>Deutsche Formulierung</h3><p>Patienteninformation zu Phagen-Matching, individueller Herstellung und Heilversuchen in Regensburg; kein Standardverfahren.</p></div>
+      <div><h3>English formulation</h3><p>Patient information on phage matching, individual manufacturing and compassionate use in Regensburg; not a standard treatment.</p></div>
+    </div>
+    <div class="section" style="margin-top:2mm"><h3>Relevanter Befund</h3><p>Institutionelle Patienteninformation zu Phagen-Matching, individueller Herstellung und Heilversuchen.</p></div>
+    <div class="section" style="margin-top:2mm"><h3>Einschränkungen</h3><p>Institutionelle Information ohne kontrollierte Ergebnisdaten; Verfügbarkeit hängt von Einzelfallprüfung ab.</p></div>
+    <div class="section" style="margin-top:2mm"><h3>Offene medizinische Prüffrage</h3><p>Vermeidet die Zusammenfassung den Eindruck einer garantierten Aufnahme oder Behandlung?</p></div>
+    <div class="review">
+      <h3>Prüfentscheidung</h3>
+      <div class="review-row"><span class="check"><span class="box"></span> freigegeben</span><span class="check"><span class="box"></span> Korrektur erforderlich</span><span class="check"><span class="box"></span> nicht freigegeben</span></div>
+      <div class="lines"><div class="small">Korrekturbedarf / Begründung</div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+      <div class="sig"><div class="field">Reviewer (Name / Initialen)</div><div class="field">Qualifikation / Fachgebiet</div><div class="field">Prüfdatum</div><div class="field">Unterschrift</div></div>
+    </div>
+  </div>
+</section>
+<section class="entry">
+  <div class="entry-head"><div><span class="id">S14</span> <span class="small" style="color:#bcccdc">Aussage 5 von 14</span></div><h2>Phagentherapie in Deutschland, Update 2025</h2></div>
+  <div class="entry-body">
+    <dl class="meta-grid">
+      <dt>Originalquelle</dt><dd><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12129867/">Phagentherapie in Deutschland, Update 2025</a></dd>
+      <dt>DOI</dt><dd><a href="https://doi.org/10.1007/s00103-025-04063-z">10.1007/s00103-025-04063-z</a></dd>
+      <dt>Evidenzniveau</dt><dd>Peer-reviewed review; PMC full text checked</dd>
+      <dt>Aktueller Status</dt><dd class="mono">REQUIRES_MEDICAL_REVIEW</dd>
+    </dl>
+    <div class="formulation">
+      <div><h3>Deutsche Formulierung</h3><p>Übersichtsarbeit zum Stand der Phagentherapie in Deutschland (2025); Volltext über die PMC-Fassung zugänglich und geprüft. Die Arbeit beschreibt unter anderem 245 Testungen und 15 Behandlungen an der BG-Klinik Halle.</p></div>
+      <div><h3>English formulation</h3><p>Review of the status of phage therapy in Germany (2025); full text accessible and checked via the PMC version. It reports, among other things, 245 assessments and 15 treatments at BG Hospital Halle.</p></div>
+    </div>
+    <div class="section" style="margin-top:2mm"><h3>Relevanter Befund</h3><p>Review of German phage-therapy practice, including 245 assessments and 15 treatments at BG Hospital Halle</p></div>
+    <div class="section" style="margin-top:2mm"><h3>Einschränkungen</h3><p>Review, not a controlled trial; single-country practice; numbers describe documented activity, not general efficacy</p></div>
+    <div class="section" style="margin-top:2mm"><h3>Offene medizinische Prüffrage</h3><p>Ist die Aussage mit der Originalquelle, dem Evidenzniveau und den Einschränkungen vereinbar?</p></div>
+    <div class="review">
+      <h3>Prüfentscheidung</h3>
+      <div class="review-row"><span class="check"><span class="box"></span> freigegeben</span><span class="check"><span class="box"></span> Korrektur erforderlich</span><span class="check"><span class="box"></span> nicht freigegeben</span></div>
+      <div class="lines"><div class="small">Korrekturbedarf / Begründung</div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+      <div class="sig"><div class="field">Reviewer (Name / Initialen)</div><div class="field">Qualifikation / Fachgebiet</div><div class="field">Prüfdatum</div><div class="field">Unterschrift</div></div>
+    </div>
+  </div>
+</section>
+<section class="entry">
+  <div class="entry-head"><div><span class="id">S15</span> <span class="small" style="color:#bcccdc">Aussage 6 von 14</span></div><h2>Antimicrobial resistance – fact sheet</h2></div>
+  <div class="entry-body">
+    <dl class="meta-grid">
+      <dt>Originalquelle</dt><dd><a href="https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance">Antimicrobial resistance – fact sheet</a></dd>
+      <dt>DOI</dt><dd>—</dd>
+      <dt>Evidenzniveau</dt><dd>Global public-health fact sheet</dd>
+      <dt>Aktueller Status</dt><dd class="mono">REQUIRES_MEDICAL_REVIEW</dd>
+    </dl>
+    <div class="formulation">
+      <div><h3>Deutsche Formulierung</h3><p>WHO-Faktenblatt: AMR als globale Gesundheitsbedrohung, resistenzbedingte Todesfälle und der Handlungsbedarf bei Diagnostik, Zugang und Prävention.</p></div>
+      <div><h3>English formulation</h3><p>WHO fact sheet: AMR as a global health threat, resistance-associated deaths and the need for diagnostics, access and prevention.</p></div>
+    </div>
+    <div class="section" style="margin-top:2mm"><h3>Relevanter Befund</h3><p>Global AMR burden and policy framing</p></div>
+    <div class="section" style="margin-top:2mm"><h3>Einschränkungen</h3><p>Population-level estimates; not a phage-therapy efficacy source</p></div>
+    <div class="section" style="margin-top:2mm"><h3>Offene medizinische Prüffrage</h3><p>Ist die Aussage mit der Originalquelle, dem Evidenzniveau und den Einschränkungen vereinbar?</p></div>
+    <div class="review">
+      <h3>Prüfentscheidung</h3>
+      <div class="review-row"><span class="check"><span class="box"></span> freigegeben</span><span class="check"><span class="box"></span> Korrektur erforderlich</span><span class="check"><span class="box"></span> nicht freigegeben</span></div>
+      <div class="lines"><div class="small">Korrekturbedarf / Begründung</div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+      <div class="sig"><div class="field">Reviewer (Name / Initialen)</div><div class="field">Qualifikation / Fachgebiet</div><div class="field">Prüfdatum</div><div class="field">Unterschrift</div></div>
+    </div>
+  </div>
+</section>
+<section class="entry">
+  <div class="entry-head"><div><span class="id">S16</span> <span class="small" style="color:#bcccdc">Aussage 7 von 14</span></div><h2>Antimicrobial resistance (AMR) – topic page</h2></div>
+  <div class="entry-body">
+    <dl class="meta-grid">
+      <dt>Originalquelle</dt><dd><a href="https://www.ecdc.europa.eu/en/antimicrobial-resistance">Antimicrobial resistance (AMR) – topic page</a></dd>
+      <dt>DOI</dt><dd>—</dd>
+      <dt>Evidenzniveau</dt><dd>European public-health information</dd>
+      <dt>Aktueller Status</dt><dd class="mono">REQUIRES_MEDICAL_REVIEW</dd>
+    </dl>
+    <div class="formulation">
+      <div><h3>Deutsche Formulierung</h3><p>ECDC-Themenseite zu Antibiotikaresistenz, Surveillance und europäischen Daten; Einordnung der Resistenzlage in der EU/EEA.</p></div>
+      <div><h3>English formulation</h3><p>ECDC topic page on antimicrobial resistance, surveillance and European data; contextualises the EU/EEA resistance situation.</p></div>
+    </div>
+    <div class="section" style="margin-top:2mm"><h3>Relevanter Befund</h3><p>EU/EEA surveillance and prevention context</p></div>
+    <div class="section" style="margin-top:2mm"><h3>Einschränkungen</h3><p>Surveillance context; no individual treatment recommendation</p></div>
+    <div class="section" style="margin-top:2mm"><h3>Offene medizinische Prüffrage</h3><p>Ist die Aussage mit der Originalquelle, dem Evidenzniveau und den Einschränkungen vereinbar?</p></div>
+    <div class="review">
+      <h3>Prüfentscheidung</h3>
+      <div class="review-row"><span class="check"><span class="box"></span> freigegeben</span><span class="check"><span class="box"></span> Korrektur erforderlich</span><span class="check"><span class="box"></span> nicht freigegeben</span></div>
+      <div class="lines"><div class="small">Korrekturbedarf / Begründung</div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+      <div class="sig"><div class="field">Reviewer (Name / Initialen)</div><div class="field">Qualifikation / Fachgebiet</div><div class="field">Prüfdatum</div><div class="field">Unterschrift</div></div>
+    </div>
+  </div>
+</section>
+<section class="entry">
+  <div class="entry-head"><div><span class="id">S17</span> <span class="small" style="color:#bcccdc">Aussage 8 von 14</span></div><h2>Antimicrobial Resistance Threats Reports</h2></div>
+  <div class="entry-body">
+    <dl class="meta-grid">
+      <dt>Originalquelle</dt><dd><a href="https://www.cdc.gov/antimicrobial-resistance/data-research/threats/index.html">Antimicrobial Resistance Threats Reports</a></dd>
+      <dt>DOI</dt><dd>—</dd>
+      <dt>Evidenzniveau</dt><dd>National public-health reporting</dd>
+      <dt>Aktueller Status</dt><dd class="mono">REQUIRES_MEDICAL_REVIEW</dd>
+    </dl>
+    <div class="formulation">
+      <div><h3>Deutsche Formulierung</h3><p>CDC-Bericht 2026 zu resistenten bakteriellen und fungalen Erregern in den USA; Belastungszahlen und Priorisierung nach Bedrohungsstufe.</p></div>
+      <div><h3>English formulation</h3><p>CDC 2026 report on resistant bacterial and fungal pathogens in the US; burden estimates and threat-level prioritisation.</p></div>
+    </div>
+    <div class="section" style="margin-top:2mm"><h3>Relevanter Befund</h3><p>US burden estimates and threat prioritisation</p></div>
+    <div class="section" style="margin-top:2mm"><h3>Einschränkungen</h3><p>US-specific burden; not transferable as individual prognosis</p></div>
+    <div class="section" style="margin-top:2mm"><h3>Offene medizinische Prüffrage</h3><p>Ist die Aussage mit der Originalquelle, dem Evidenzniveau und den Einschränkungen vereinbar?</p></div>
+    <div class="review">
+      <h3>Prüfentscheidung</h3>
+      <div class="review-row"><span class="check"><span class="box"></span> freigegeben</span><span class="check"><span class="box"></span> Korrektur erforderlich</span><span class="check"><span class="box"></span> nicht freigegeben</span></div>
+      <div class="lines"><div class="small">Korrekturbedarf / Begründung</div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+      <div class="sig"><div class="field">Reviewer (Name / Initialen)</div><div class="field">Qualifikation / Fachgebiet</div><div class="field">Prüfdatum</div><div class="field">Unterschrift</div></div>
+    </div>
+  </div>
+</section>
+<section class="entry">
+  <div class="entry-head"><div><span class="id">S18</span> <span class="small" style="color:#bcccdc">Aussage 9 von 14</span></div><h2>Safety and efficacy of phage therapy in difficult-to-treat infections: a systematic review</h2></div>
+  <div class="entry-body">
+    <dl class="meta-grid">
+      <dt>Originalquelle</dt><dd><a href="https://pubmed.ncbi.nlm.nih.gov/35248167/">Safety and efficacy of phage therapy in difficult-to-treat infections: a systematic review</a></dd>
+      <dt>DOI</dt><dd><a href="https://doi.org/10.1016/S1473-3099(21)00612-5">10.1016/S1473-3099(21)00612-5</a></dd>
+      <dt>Evidenzniveau</dt><dd>Systematic review</dd>
+      <dt>Aktueller Status</dt><dd class="mono">REQUIRES_MEDICAL_REVIEW</dd>
+    </dl>
+    <div class="formulation">
+      <div><h3>Deutsche Formulierung</h3><p>Systematische Übersicht zur Sicherheit und Wirksamkeit von Phagentherapie bei schwer behandelbaren Infektionen; Evidenz überwiegend aus Fallserien.</p></div>
+      <div><h3>English formulation</h3><p>Systematic review of the safety and efficacy of phage therapy in difficult-to-treat infections; evidence largely from case series.</p></div>
+    </div>
+    <div class="section" style="margin-top:2mm"><h3>Relevanter Befund</h3><p>Published clinical data on difficult-to-treat infections</p></div>
+    <div class="section" style="margin-top:2mm"><h3>Einschränkungen</h3><p>Evidence largely from case series; heterogeneous reporting; limited controlled data</p></div>
+    <div class="section" style="margin-top:2mm"><h3>Offene medizinische Prüffrage</h3><p>Ist die Aussage mit der Originalquelle, dem Evidenzniveau und den Einschränkungen vereinbar?</p></div>
+    <div class="review">
+      <h3>Prüfentscheidung</h3>
+      <div class="review-row"><span class="check"><span class="box"></span> freigegeben</span><span class="check"><span class="box"></span> Korrektur erforderlich</span><span class="check"><span class="box"></span> nicht freigegeben</span></div>
+      <div class="lines"><div class="small">Korrekturbedarf / Begründung</div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+      <div class="sig"><div class="field">Reviewer (Name / Initialen)</div><div class="field">Qualifikation / Fachgebiet</div><div class="field">Prüfdatum</div><div class="field">Unterschrift</div></div>
+    </div>
+  </div>
+</section>
+<section class="entry">
+  <div class="entry-head"><div><span class="id">S19</span> <span class="small" style="color:#bcccdc">Aussage 10 von 14</span></div><h2>Efficacy and tolerability of a cocktail of bacteriophages to treat burn wounds infected by Pseudomonas aeruginosa (PhagoBurn): a randomised, controlled, double-blind phase 1/2 trial</h2></div>
+  <div class="entry-body">
+    <dl class="meta-grid">
+      <dt>Originalquelle</dt><dd><a href="https://pubmed.ncbi.nlm.nih.gov/30292481/">Efficacy and tolerability of a cocktail of bacteriophages to treat burn wounds infected by Pseudomonas aeruginosa (PhagoBurn): a randomised, controlled, double-blind phase 1/2 trial</a></dd>
+      <dt>DOI</dt><dd><a href="https://doi.org/10.1016/S1473-3099(18)30482-1">10.1016/S1473-3099(18)30482-1</a></dd>
+      <dt>Evidenzniveau</dt><dd>Randomised controlled phase 1/2 trial</dd>
+      <dt>Aktueller Status</dt><dd class="mono">REQUIRES_MEDICAL_REVIEW</dd>
+    </dl>
+    <div class="formulation">
+      <div><h3>Deutsche Formulierung</h3><p>Erste randomisierte kontrollierte Phase-1/2-Studie zur Phagentherapie bei mit Pseudomonas aeruginosa infizierten Verbrennungswunden; zeigt Grenzen standardisierter Phagen-Cocktails.</p></div>
+      <div><h3>English formulation</h3><p>First randomised controlled phase 1/2 trial of phage therapy for Pseudomonas aeruginosa-infected burn wounds; shows limits of standardised phage cocktails.</p></div>
+    </div>
+    <div class="section" style="margin-top:2mm"><h3>Relevanter Befund</h3><p>Burn wounds infected with Pseudomonas aeruginosa</p></div>
+    <div class="section" style="margin-top:2mm"><h3>Einschränkungen</h3><p>Small trial; specific product/indication; not a general phage-therapy efficacy result</p></div>
+    <div class="section" style="margin-top:2mm"><h3>Offene medizinische Prüffrage</h3><p>Ist die Aussage mit der Originalquelle, dem Evidenzniveau und den Einschränkungen vereinbar?</p></div>
+    <div class="review">
+      <h3>Prüfentscheidung</h3>
+      <div class="review-row"><span class="check"><span class="box"></span> freigegeben</span><span class="check"><span class="box"></span> Korrektur erforderlich</span><span class="check"><span class="box"></span> nicht freigegeben</span></div>
+      <div class="lines"><div class="small">Korrekturbedarf / Begründung</div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+      <div class="sig"><div class="field">Reviewer (Name / Initialen)</div><div class="field">Qualifikation / Fachgebiet</div><div class="field">Prüfdatum</div><div class="field">Unterschrift</div></div>
+    </div>
+  </div>
+</section>
+<section class="entry">
+  <div class="entry-head"><div><span class="id">S20</span> <span class="small" style="color:#bcccdc">Aussage 11 von 14</span></div><h2>Personalized inhaled bacteriophage therapy for treatment of multidrug-resistant Pseudomonas aeruginosa in cystic fibrosis</h2></div>
+  <div class="entry-body">
+    <dl class="meta-grid">
+      <dt>Originalquelle</dt><dd><a href="https://www.nature.com/articles/s41591-025-03678-8">Personalized inhaled bacteriophage therapy for treatment of multidrug-resistant Pseudomonas aeruginosa in cystic fibrosis</a></dd>
+      <dt>DOI</dt><dd><a href="https://doi.org/10.1038/s41591-025-03678-8">10.1038/s41591-025-03678-8</a></dd>
+      <dt>Evidenzniveau</dt><dd>Small uncontrolled compassionate case series</dd>
+      <dt>Aktueller Status</dt><dd class="mono">REQUIRES_MEDICAL_REVIEW</dd>
+    </dl>
+    <div class="formulation">
+      <div><h3>Deutsche Formulierung</h3><p>Kompassionsfallserie mit neun Erwachsenen mit Mukoviszidose: inhalierte, personalisierte Phagentherapie war mit geringerer Pseudomonas-Last und besserer Lungenfunktion assoziiert; unkontrolliert, kleine Stichprobe.</p></div>
+      <div><h3>English formulation</h3><p>Compassionate case series of nine adults with cystic fibrosis: inhaled personalized phage therapy was associated with lower Pseudomonas burden and improved lung function; uncontrolled, small sample.</p></div>
+    </div>
+    <div class="section" style="margin-top:2mm"><h3>Relevanter Befund</h3><p>Nine adults with cystic fibrosis and multidrug-resistant Pseudomonas aeruginosa</p></div>
+    <div class="section" style="margin-top:2mm"><h3>Einschränkungen</h3><p>Uncontrolled, small sample; association only; no causal proof</p></div>
+    <div class="section" style="margin-top:2mm"><h3>Offene medizinische Prüffrage</h3><p>Ist die Aussage mit der Originalquelle, dem Evidenzniveau und den Einschränkungen vereinbar?</p></div>
+    <div class="review">
+      <h3>Prüfentscheidung</h3>
+      <div class="review-row"><span class="check"><span class="box"></span> freigegeben</span><span class="check"><span class="box"></span> Korrektur erforderlich</span><span class="check"><span class="box"></span> nicht freigegeben</span></div>
+      <div class="lines"><div class="small">Korrekturbedarf / Begründung</div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+      <div class="sig"><div class="field">Reviewer (Name / Initialen)</div><div class="field">Qualifikation / Fachgebiet</div><div class="field">Prüfdatum</div><div class="field">Unterschrift</div></div>
+    </div>
+  </div>
+</section>
+<section class="entry">
+  <div class="entry-head"><div><span class="id">S21</span> <span class="small" style="color:#bcccdc">Aussage 12 von 14</span></div><h2>WHO bacterial priority pathogens list, 2024</h2></div>
+  <div class="entry-body">
+    <dl class="meta-grid">
+      <dt>Originalquelle</dt><dd><a href="https://www.who.int/publications/i/item/9789240093461">WHO bacterial priority pathogens list, 2024</a></dd>
+      <dt>DOI</dt><dd>—</dd>
+      <dt>Evidenzniveau</dt><dd>Global prioritisation publication</dd>
+      <dt>Aktueller Status</dt><dd class="mono">REQUIRES_MEDICAL_REVIEW</dd>
+    </dl>
+    <div class="formulation">
+      <div><h3>Deutsche Formulierung</h3><p>WHO-Prioritätenliste 2024 für antibiotikaresistente bakterielle Erreger; ordnet Forschungs- und Public-Health-Bedarf ein.</p></div>
+      <div><h3>English formulation</h3><p>WHO 2024 priority list of antibiotic-resistant bacterial pathogens; frames research and public-health needs.</p></div>
+    </div>
+    <div class="section" style="margin-top:2mm"><h3>Relevanter Befund</h3><p>24 pathogens across 15 families</p></div>
+    <div class="section" style="margin-top:2mm"><h3>Einschränkungen</h3><p>Research/policy prioritisation; not a treatment recommendation</p></div>
+    <div class="section" style="margin-top:2mm"><h3>Offene medizinische Prüffrage</h3><p>Ist die Aussage mit der Originalquelle, dem Evidenzniveau und den Einschränkungen vereinbar?</p></div>
+    <div class="review">
+      <h3>Prüfentscheidung</h3>
+      <div class="review-row"><span class="check"><span class="box"></span> freigegeben</span><span class="check"><span class="box"></span> Korrektur erforderlich</span><span class="check"><span class="box"></span> nicht freigegeben</span></div>
+      <div class="lines"><div class="small">Korrekturbedarf / Begründung</div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+      <div class="sig"><div class="field">Reviewer (Name / Initialen)</div><div class="field">Qualifikation / Fachgebiet</div><div class="field">Prüfdatum</div><div class="field">Unterschrift</div></div>
+    </div>
+  </div>
+</section>
+<section class="entry">
+  <div class="entry-head"><div><span class="id">S22</span> <span class="small" style="color:#bcccdc">Aussage 13 von 14</span></div><h2>Antibiotikaresistenz – Themenseite des Robert Koch-Instituts</h2></div>
+  <div class="entry-body">
+    <dl class="meta-grid">
+      <dt>Originalquelle</dt><dd><a href="https://www.rki.de/DE/Themen/Infektionskrankheiten/Antibiotikaresistenz/antibiotikaresistenz-node.html">Antibiotikaresistenz – Themenseite des Robert Koch-Instituts</a></dd>
+      <dt>DOI</dt><dd>—</dd>
+      <dt>Evidenzniveau</dt><dd>National public-health information</dd>
+      <dt>Aktueller Status</dt><dd class="mono">REQUIRES_MEDICAL_REVIEW</dd>
+    </dl>
+    <div class="formulation">
+      <div><h3>Deutsche Formulierung</h3><p>Nationale Informations- und Surveillanceseite des RKI zu Antibiotikaresistenz, nosokomialen Infektionen, Prävention und One Health. Keine individuelle Therapieempfehlung.</p></div>
+      <div><h3>English formulation</h3><p>National RKI information and surveillance page on antibiotic resistance, nosocomial infections, prevention and One Health. Not an individual treatment recommendation.</p></div>
+    </div>
+    <div class="section" style="margin-top:2mm"><h3>Relevanter Befund</h3><p>Surveillance, prevention and One Health framing</p></div>
+    <div class="section" style="margin-top:2mm"><h3>Einschränkungen</h3><p>No individual clinical guidance</p></div>
+    <div class="section" style="margin-top:2mm"><h3>Offene medizinische Prüffrage</h3><p>Ist die Aussage mit der Originalquelle, dem Evidenzniveau und den Einschränkungen vereinbar?</p></div>
+    <div class="review">
+      <h3>Prüfentscheidung</h3>
+      <div class="review-row"><span class="check"><span class="box"></span> freigegeben</span><span class="check"><span class="box"></span> Korrektur erforderlich</span><span class="check"><span class="box"></span> nicht freigegeben</span></div>
+      <div class="lines"><div class="small">Korrekturbedarf / Begründung</div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+      <div class="sig"><div class="field">Reviewer (Name / Initialen)</div><div class="field">Qualifikation / Fachgebiet</div><div class="field">Prüfdatum</div><div class="field">Unterschrift</div></div>
+    </div>
+  </div>
+</section>
+<section class="entry">
+  <div class="entry-head"><div><span class="id">S23</span> <span class="small" style="color:#bcccdc">Aussage 14 von 14</span></div><h2>Antimicrobial resistance – WHO European Region</h2></div>
+  <div class="entry-body">
+    <dl class="meta-grid">
+      <dt>Originalquelle</dt><dd><a href="https://www.who.int/europe/health-topics/antimicrobial-resistance">Antimicrobial resistance – WHO European Region</a></dd>
+      <dt>DOI</dt><dd>—</dd>
+      <dt>Evidenzniveau</dt><dd>Regional public-health information</dd>
+      <dt>Aktueller Status</dt><dd class="mono">REQUIRES_MEDICAL_REVIEW</dd>
+    </dl>
+    <div class="formulation">
+      <div><h3>Deutsche Formulierung</h3><p>Regionaler WHO-Überblick zur Antibiotikaresistenz in der europäischen Region mit Einordnung von Surveillance, Prävention und länderübergreifender Zusammenarbeit.</p></div>
+      <div><h3>English formulation</h3><p>Regional WHO overview of antimicrobial resistance in the European Region, covering surveillance, prevention and cross-country cooperation.</p></div>
+    </div>
+    <div class="section" style="margin-top:2mm"><h3>Relevanter Befund</h3><p>European Region surveillance and cooperation</p></div>
+    <div class="section" style="margin-top:2mm"><h3>Einschränkungen</h3><p>Policy/surveillance context only</p></div>
+    <div class="section" style="margin-top:2mm"><h3>Offene medizinische Prüffrage</h3><p>Ist die Aussage mit der Originalquelle, dem Evidenzniveau und den Einschränkungen vereinbar?</p></div>
+    <div class="review">
+      <h3>Prüfentscheidung</h3>
+      <div class="review-row"><span class="check"><span class="box"></span> freigegeben</span><span class="check"><span class="box"></span> Korrektur erforderlich</span><span class="check"><span class="box"></span> nicht freigegeben</span></div>
+      <div class="lines"><div class="small">Korrekturbedarf / Begründung</div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+      <div class="sig"><div class="field">Reviewer (Name / Initialen)</div><div class="field">Qualifikation / Fachgebiet</div><div class="field">Prüfdatum</div><div class="field">Unterschrift</div></div>
+    </div>
+  </div>
+</section></section>
+<section class="page-break">
+  <h2>4. Gesamtvotum und Freigabe</h2>
+  <p class="lead">Bitte nach Prüfung aller 14 Aussagen ausfüllen. Das Gesamtvotum ersetzt nicht die Einzelentscheidungen.</p>
+  <div class="final">
+    <h3>Gesamtentscheidung</h3>
+    <div class="review-row"><span class="check"><span class="box"></span> alle geprüften Aussagen freigegeben</span><span class="check"><span class="box"></span> Freigabe mit Korrekturen</span><span class="check"><span class="box"></span> nicht freigegeben</span></div>
+    <div class="lines"><div class="small">Bedingungen / offene Auflagen</div><div class="line"></div><div class="line"></div><div class="line"></div><div class="line"></div></div>
+    <div class="sig"><div class="field">Reviewer (Name)</div><div class="field">Qualifikation / Fachgebiet</div><div class="field">Institution (optional)</div><div class="field">Prüfdatum</div><div class="field">Unterschrift</div><div class="field">Kontakt für Rückfragen</div></div>
+  </div>
+  <div class="section">
+    <h3>Dokumentenhistorie</h3>
+    <table class="overview"><thead><tr><th>Version</th><th>Datum</th><th>Änderung</th><th>Bearbeitung</th></tr></thead><tbody>
+      <tr><td>1.0</td><td>1. Dezember 2026</td><td>Erstellung aus der bestehenden Medical-Review-Evidence; keine neue Recherche</td><td>KI-gestützte Dokumentvorbereitung</td></tr>
+    </tbody></table>
+  </div>
+  <div class="footer-note">Dieses Dossier ist ein Prüfexemplar. Es enthält keine medizinische Fachfreigabe. Die 14 Aussagen bleiben bis zur dokumentierten menschlichen Prüfung <span class="mono">REQUIRES_MEDICAL_REVIEW</span>. Keine externe Kontaktaufnahme ohne Freigabe. Keine Patientendaten.</div>
+</section></body></html>
