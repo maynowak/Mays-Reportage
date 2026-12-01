@@ -123,3 +123,11 @@ The following tasks have been completed with reports in docs/reports/:
 - 14 medizinische Aussagen aus der bestehenden 02H-Prüfliste in ein 18-seitiges PDF-Prüfdossier und ein 1-seitiges Anschreiben überführt; Felder für Freigabe, Korrektur, Reviewer, Qualifikation, Prüfdatum und Gesamtvotum.
 - Keine neue Recherche, keine externen Kontakte, keine Änderung wissenschaftlicher Inhalte, kein Deployment/Main-Merge/Promotion, keine Search-Console-Mutation.
 - Status `READY FOR HUMAN MEDICAL REVIEW`; alle 14 Aussagen bleiben `REQUIRES_MEDICAL_REVIEW`.
+
+2026-12-01 · MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-03
+- Branch: `feature/mays-reportagen-seo-scientific-reach-01`; Main-Merge nach `f006792` (fast-forward).
+- Production: automatisches Vercel-Git-Deployment `dpl_G91Uz6PNky3imbkkgzi53hGJ5ezt`, Target production, READY, Aliase `mays-reportage.vercel.app` etc.
+- Release Gate: Main-CI Run `46699164266` success; Clean Build `f006792` mit npm ci/verify/build PASS, 77 Unit-Tests.
+- SEO Release Scope: medizinische Fachprüfung als generelles SEO-Gate durch Owner aufgehoben; historische `REQUIRES_MEDICAL_REVIEW`-Kennzeichnung nicht verfälscht, keine neue medizinische Freigabe behauptet.
+- Production-Abnahme: 14/14 HTTP 200, unbekannte Pfade 404, gültige Seiten index,follow, Preview-noindex nicht übernommen, 27 Referenzen, JSON-LD, React/Mobile ohne Fehler, Baselines 27/202/49/13/117/0.
+- GSC: kein autorisierter Zugang, `SITEMAP_SUBMISSION: ACCESS_REQUIRED`, `GOOGLE_INDEXING: PENDING`; keine erfundenen Daten. Rollback-Referenz `dpl_9jDboV28Q6nfZj41vGiEJDJeSGvb`.

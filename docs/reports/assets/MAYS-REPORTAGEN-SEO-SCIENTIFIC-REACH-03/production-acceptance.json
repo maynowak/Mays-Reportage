@@ -1,0 +1,122 @@
+{
+  "task": "MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-03",
+  "generatedAt": "2026-12-01",
+  "mainCommit": "f0067928b5475edf05e6f170212b8a665c90bb67",
+  "productionDeployment": {
+    "id": "dpl_G91Uz6PNky3imbkkgzi53hGJ5ezt",
+    "url": "https://mays-reportage-3prpyoeo1-maymilly.vercel.app",
+    "productionUrl": "https://mays-reportage.vercel.app",
+    "target": "production",
+    "readyState": "READY",
+    "sourceCommit": "f0067928b5475edf05e6f170212b8a665c90bb67",
+    "sourceBranch": "main",
+    "aliases": [
+      "mays-reportage.vercel.app",
+      "mays-reportage-maymilly.vercel.app",
+      "mays-reportage-git-main-maymilly.vercel.app"
+    ],
+    "automatic": true,
+    "manualDeployment": false,
+    "rollbackReference": {
+      "id": "dpl_9jDboV28Q6nfZj41vGiEJDJeSGvb",
+      "target": "production",
+      "readyState": "READY",
+      "note": "Previous production deployment; rollback only via an explicit owner decision."
+    }
+  },
+  "githubCi": {
+    "mainRunId": 46699164266,
+    "headSha": "f0067928b5475edf05e6f170212b8a665c90bb67",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "cleanBuild": {
+    "commit": "f0067928b5475edf05e6f170212b8a665c90bb67",
+    "worktree": "/home/dci-student/projects/mays-reportage-03rc",
+    "npmCi": "PASS",
+    "npmRunVerify": "PASS",
+    "npmRunBuild": "PASS",
+    "unitTests": { "passed": 77, "failed": 0, "files": 11 },
+    "staticRoutes": 14
+  },
+  "productionHttp": {
+    "validRoutes": 14,
+    "validRoutesHttp200": 14,
+    "unknownPathStatus": 404,
+    "unknownEnglishPathStatus": 404,
+    "notFoundNoIndexMeta": true,
+    "notFoundNoCanonical": true,
+    "validPagesRobots": "index,follow",
+    "productionXRobotsTag": null,
+    "previewNoIndexLeaked": false,
+    "trailingSlashRedirects": {
+      "/reportagen/bakteriophagen/": 308,
+      "/en/reportages/bacteriophages/": 308
+    }
+  },
+  "productionSeo": {
+    "canonicalHost": "mays-reportage.vercel.app",
+    "canonicalPresentAllRoutes": true,
+    "hreflangDeEn": true,
+    "sitemapUrls": 14,
+    "robotsTxtAllowsCrawling": true,
+    "googleVerificationFilesHttp200": true,
+    "initialHtmlReferences": 27,
+    "initialHtmlRootElements": 1,
+    "noscriptFallback": false,
+    "jsonLdParsedAllRoutes": true,
+    "reportageJsonLdType": "NewsArticle",
+    "reportageJsonLdCitations": 27,
+    "reportageJsonLdDateModified": "2026-12-01",
+    "googlebotStatus": 200,
+    "googlebotRobots": "index,follow",
+    "googlebot404Status": 404
+  },
+  "reactAcceptance": {
+    "deH1Count": 1,
+    "enH1Count": 1,
+    "deSources": 14,
+    "enSources": 14,
+    "deFurtherReading": 13,
+    "enFurtherReading": 13,
+    "glossaryPresent": true,
+    "medicalNotePresent": true,
+    "consoleErrors": 0,
+    "failedRequests": 0,
+    "mobileOverflow": false,
+    "tourBannerLive": true,
+    "tourCollapseLive": true
+  },
+  "scientificBaseline": {
+    "references": 27,
+    "uniqueKeywords": 202,
+    "entities": 49,
+    "searchIntents": 13,
+    "chapterMatches": 117,
+    "validationErrors": 0,
+    "medicalReviewStatements": 14,
+    "medicalReviewGateForSeoRelease": "LIFTED_BY_OWNER",
+    "historicalMedicalStatus": "REQUIRES_MEDICAL_REVIEW"
+  },
+  "googleSearchConsole": {
+    "authorizedAccess": false,
+    "sitemapSubmission": "ACCESS_REQUIRED",
+    "indexingRequest": "PENDING",
+    "manualUrls": [
+      "https://mays-reportage.vercel.app/reportagen/bakteriophagen",
+      "https://mays-reportage.vercel.app/en/reportages/bacteriophages"
+    ],
+    "sitemapUrl": "https://mays-reportage.vercel.app/sitemap.xml"
+  },
+  "productionIsolation": {
+    "mainMerge": true,
+    "productionDeployment": true,
+    "productionPromotion": true,
+    "domainChange": false,
+    "secretChange": false,
+    "projectConfigChange": false,
+    "searchConsoleMutation": false,
+    "protectedI18nHashesUnchanged": true
+  },
+  "status": "RELEASED_TO_PRODUCTION_GOOGLE_INDEXING_REACH_MONITORING_READY"
+}
