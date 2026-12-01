@@ -107,3 +107,12 @@ The following tasks have been completed with reports in docs/reports/:
 - CI-Gate: bestehender Verify-/Browser-Job läuft nun auch auf `feature/**`-Pushes; kein redundanter Workflow.
 - Production-Isolation PASS: `dpl_9jDboV28Q6nfZj41vGiEJDJeSGvb` und Aliase unverändert, `origin/main` `b19893f`; kein Preview-/Production-Deployment, kein Main-Merge, keine Promotion.
 - 14 medizinische Aussagen bleiben `REQUIRES_MEDICAL_REVIEW`; geschützte I18N-Hashes unverändert.
+
+2026-12-01 · MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-02H4
+- Branch: `feature/mays-reportagen-seo-scientific-reach-01`
+- Baseline: `58f6106`; `origin/main`: `b19893f`; GitHub CI Run `46679114562` success.
+- Einmaliges Preview-Deployment: `dpl_CYrNYww6kG9PQWBCPNknzsAt8FjG` (`https://mays-reportage-7iqipqr1r-maymilly.vercel.app`), Target preview, READY, keine Aliase, keine Production-URL.
+- Live-Abnahme: 14/14 Routen HTTP 200, unbekannte Pfade HTTP 404, 404/Preview `noindex`, Canonical/hreflang/Sitemap/JSON-LD PASS, 27 Referenzen im initialen HTML, React ohne Console-Fehler, Mobile ohne Overflow, Tour live funktionsfähig.
+- Wissenschaftliche Baseline: 27 Referenzen, 202 Keywords, 49 Entitäten, 13 Intents, 117 Matches, 0 Fehler, 14 medizinische Aussagen `REQUIRES_MEDICAL_REVIEW`.
+- Production-Isolation PASS: `dpl_9jDboV28Q6nfZj41vGiEJDJeSGvb` und Aliase unverändert; kein Main-Merge, kein Production-Deployment, keine Promotion, keine Search-Console-Mutation.
+- Geschützte I18N-Hashes unverändert; Status `TECHNICALLY VERIFIED — MEDICAL REVIEW PENDING`.

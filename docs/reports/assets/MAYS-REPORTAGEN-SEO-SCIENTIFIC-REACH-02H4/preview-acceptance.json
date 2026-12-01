@@ -1,0 +1,102 @@
+{
+  "task": "MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-02H4",
+  "generatedAt": "2026-12-01",
+  "baseline": {
+    "remoteHead": "58f6106f5288d0e40270414163e7458aaa9290b6",
+    "originMain": "b19893fb13691ec4d222954588ed85c4f8baa370",
+    "githubCi": {
+      "runId": 46679114562,
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "headSha": "58f6106f5288d0e40270414163e7458aaa9290b6"
+    },
+    "cleanBuildEvidence": "PASS"
+  },
+  "deployment": {
+    "id": "dpl_CYrNYww6kG9PQWBCPNknzsAt8FjG",
+    "url": "https://mays-reportage-7iqipqr1r-maymilly.vercel.app",
+    "target": "preview",
+    "readyState": "READY",
+    "productionUrl": null,
+    "aliases": [],
+    "deploymentProtection": [],
+    "sourceCommit": "58f6106f5288d0e40270414163e7458aaa9290b6",
+    "sourceWorktree": "/home/dci-student/projects/mays-reportage-02h3-final",
+    "deployedOnce": true
+  },
+  "httpAcceptance": {
+    "validRoutes": 14,
+    "validRoutesHttp200": 14,
+    "unknownPathStatus": 404,
+    "unknownEnglishPathStatus": 404,
+    "notFoundNoIndexHeader": true,
+    "notFoundNoIndexMeta": true,
+    "notFoundNoCanonical": true,
+    "previewXRobotsTagAllRoutes": "noindex",
+    "trailingSlashRedirects": {
+      "/reportagen/bakteriophagen/": 308,
+      "/en/reportages/bacteriophages/": 308
+    }
+  },
+  "seoAcceptance": {
+    "canonicalHost": "mays-reportage.vercel.app",
+    "canonicalPresentAllRoutes": true,
+    "hreflangDeEnPresent": true,
+    "sitemapUrls": 14,
+    "sitemapCanonicalHostConsistent": true,
+    "jsonLdParsedAllRoutes": true,
+    "reportageJsonLdType": "NewsArticle",
+    "reportageJsonLdCitations": 27,
+    "reportageJsonLdDateModified": "2026-12-01",
+    "reportageJsonLdKeywords": true,
+    "reportageJsonLdAbout": 9,
+    "reportageJsonLdMentions": 40
+  },
+  "staticAndReactAcceptance": {
+    "initialHtmlReferences": 27,
+    "initialHtmlRootElements": 1,
+    "noscriptFallback": false,
+    "initialHtmlChaptersAndGlossary": true,
+    "reactH1Count": 1,
+    "reactSourceItems": 14,
+    "reactFurtherReadingItems": 13,
+    "doiLinks": 7,
+    "glossaryPresent": true,
+    "medicalNotePresent": true,
+    "languageSwitchPresent": true,
+    "consoleErrors": 0,
+    "failedRequests": 0,
+    "mobileOverflow": false,
+    "englishH1Count": 1,
+    "englishLanguageAttribute": "en"
+  },
+  "scientificBaseline": {
+    "references": 27,
+    "uniqueKeywords": 202,
+    "entities": 49,
+    "searchIntents": 13,
+    "chapterMatches": 117,
+    "validationErrors": 0,
+    "medicalReviewStatements": 14
+  },
+  "productionIsolation": {
+    "productionDeploymentId": "dpl_9jDboV28Q6nfZj41vGiEJDJeSGvb",
+    "productionTarget": "production",
+    "productionReadyState": "READY",
+    "productionAliasesUnchanged": true,
+    "originMain": "b19893fb13691ec4d222954588ed85c4f8baa370",
+    "mainMerge": false,
+    "productionDeployment": false,
+    "productionPromotion": false,
+    "searchConsoleMutation": false
+  },
+  "protectedI18nHashes": {
+    "de.ts": "be9217f91a360d4236932f586c5b2427618222accebd9de1ed77fc0731558e9f",
+    "en.ts": "76d74e14ca42197a75653b24a25345f01a5d348180c92d1edbfd18895e165b18",
+    "types.ts": "be003706e623f36c5d91da1c32270c8c570c231ec47fbbd425128249904bd582",
+    "unchanged": true
+  },
+  "medicalContentReview": "REQUIRES_MEDICAL_REVIEW",
+  "status": "TECHNICALLY_VERIFIED_MEDICAL_REVIEW_PENDING"
+}
