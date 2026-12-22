@@ -3,7 +3,7 @@
 Current workspace: Git checkout at `/home/dci-student/projects/Mays-Reportage` (branch `main`)
 Remote: `maynowak/Mays-Reportage`; letzter Push-Stand: `git log -1 origin/main`
 Reports: `docs/reports/`, evidence in `docs/reports/assets/<TASK-ID>/`
-Last updated: 2026-11-24
+Last updated: 2026-12-21
 
 | Task ID | Report | Status |
 | --- | --- | --- |
@@ -40,3 +40,4 @@ SEO-INDEXING-01 workstream reports:
 | MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-02H3 | [MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-02H3.md](docs/reports/MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-02H3.md) | READY FOR NEW PREVIEW APPROVAL — I18N-`tour`/`dashboard`-Vertrag korrigiert, DemoBanner-Consumer saniert, 77 Unit-Tests, Clean-Worktree `80441c6` mit npm ci/verify/build PASS, Chromium 97/97, Firefox 93+4, WebKit 93+4; keine Production-Mutation |
 | MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-02H4 | [MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-02H4.md](docs/reports/MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-02H4.md) | TECHNICALLY VERIFIED — MEDICAL REVIEW PENDING — Preview `dpl_CYrNYww6kG9PQWBCPNknzsAt8FjG` READY, 14/14 HTTP 200, unbekannte Pfade 404, Preview-`noindex`, 27 Referenzen statisch, React/Tour/Mobile PASS; Production unverändert, 14 medizinische Aussagen offen |
 | MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-02I | [MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-02I.md](docs/reports/MAYS-REPORTAGEN-SEO-SCIENTIFIC-REACH-02I.md) | READY FOR HUMAN MEDICAL REVIEW — 14/14 Aussagen mit DE/EN, Quelle/DOI, Evidenz, Einschränkungen und Prüffeldern als 18-seitiges PDF-Dossier plus 1-seitiges Anschreiben; keine externe Kontaktaufnahme, kein Deployment, keine KI-Freigabe |
+| MAYS-REPORTAGE-DEPENDENCY-SECURITY-01 | [MAYS-REPORTAGE-DEPENDENCY-SECURITY-01.md](docs/reports/MAYS-REPORTAGE-DEPENDENCY-SECURITY-01.md) | YELLOW — lokal ACCEPTANCE PASS: `npm audit` 1 critical/7 moderate → 0/0/0/0, `cross-spawn 7.1.2`, `typescript-eslint 8.76.0`, `minimatch 11.0.20`; 77/77 Unit-Tests, Chromium/Firefox 190 passed/4 skipped, SEO 14/14 erhalten; WebKit/P5 NOT_AVAILABLE; signierter lokaler Checkpoint, Owner-Integration ausstehend |
